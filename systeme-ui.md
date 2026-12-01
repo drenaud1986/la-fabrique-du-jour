@@ -115,17 +115,17 @@ Dans le prototype, carnet, favoris, matériel et progression sont conservés dan
 
 ## 6. Ressources graphiques
 
-Les neuf fichiers JPEG du dossier `assets/` sont les photographies de démonstration :
+Les neuf fichiers WebP du dossier `assets/` (1200 × 900 px, qualité 80) sont les photographies de démonstration :
 
-- `creation-argile.jpg` — porte-bague modelé.
-- `creation-boite-origami.jpg` — boîte en papier plié.
-- `creation-bracelet.jpg` — bracelet de perles.
-- `creation-carte-pop-up.jpg` — carte pliée à relief.
-- `creation-feutrine.jpg` — pochette en feutrine.
-- `creation-fleurs-papier.jpg` — fleurs en papier.
-- `creation-marque-page.jpg` — marque-page.
-- `creation-pompon.jpg` — pompon décoratif.
-- `materiel-atelier.jpg` — fournitures courantes.
+- `creation-argile.webp` — porte-bague modelé.
+- `creation-boite-origami.webp` — boîte en papier plié.
+- `creation-bracelet.webp` — bracelet de perles.
+- `creation-carte-pop-up.webp` — carte pliée à relief.
+- `creation-feutrine.webp` — pochette en feutrine.
+- `creation-fleurs-papier.webp` — fleurs en papier.
+- `creation-marque-page.webp` — marque-page.
+- `creation-pompon.webp` — pompon décoratif.
+- `materiel-atelier.webp` — fournitures courantes.
 
 Le prototype utilise des photos générées pour montrer le rendu. Avant intégration finale, associer chaque visuel au tutoriel réellement validé et produire des images optimisées (WebP/AVIF, tailles responsive). Les photos explicatives des étapes restent à fournir; l’image de résultat est actuellement étiquetée comme simple repère. `assets/app-icon.svg` fournit l’icône de la PWA. Aucun pictogramme externe n’est nécessaire pour la maquette; les symboles utilisés sont accompagnés de texte.
 
@@ -133,7 +133,7 @@ Le prototype utilise des photos générées pour montrer le rendu. Avant intégr
 
 - `index.html` — prototype navigable et système visuel appliqué à toutes les vues.
 - `manifest.webmanifest` et `sw.js` — métadonnées et cache PWA de démonstration.
-- `assets/` — photographies locales de démonstration.
+- `assets/` — photographies locales de démonstration (WebP) et icônes; `assets/icons/` contient les icônes PNG générées depuis `app-icon.svg` et `app-icon-maskable.svg`.
 - `direction-artistique.md` — exploration des trois directions et décision Soft Creative.
 - `mission-02-validation.md` et `product-ux.md` — contexte des parcours et validations UX précédentes.
 

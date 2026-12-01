@@ -11,6 +11,7 @@ const mime = {
   '.svg': 'image/svg+xml',
   '.jpg': 'image/jpeg',
   '.png': 'image/png',
+  '.webp': 'image/webp',
   '.css': 'text/css; charset=utf-8'
 };
 

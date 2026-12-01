@@ -38,7 +38,8 @@ Puis ouvrir `http://127.0.0.1:4174/`. L’ouverture directe de `index.html` fonc
 ## Structure
 
 - `index.html` contient les écrans, styles et comportements du prototype.
-- `assets/` contient les photos de démonstration et l’icône PWA.
+- `assets/` contient les photos de démonstration en WebP et les icônes sources SVG (`app-icon.svg`, `app-icon-maskable.svg` à fond plein pour Android).
+- `assets/icons/` contient les icônes PNG : 192 et 512 px (standard et « maskable »), `apple-touch-icon.png` (180 px, iPhone/iPad) et `favicon-32.png`. Les régénérer si le SVG change.
 - `manifest.webmanifest` décrit l’installation de l’application.
 - `sw.js` met en cache la coque du prototype et les images.
 - `serve.js` sert les fichiers statiques en local sur `127.0.0.1`.

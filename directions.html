@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf6f0">
+  <title>Trois directions artistiques — La Fabrique du Jour</title>
+  <style>
+    * { box-sizing:border-box }
+    body { margin:0; background:#f3eee8; color:#2e2930; font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif }
+    button { font:inherit; cursor:pointer }
+    .page { max-width:1180px; margin:auto; padding:clamp(1rem,4vw,3rem) }
+    .intro { display:grid; grid-template-columns:1fr auto; align-items:end; gap:1rem; margin-bottom:1.4rem }
+    .eyebrow { color:#746777; text-transform:uppercase; letter-spacing:.12em; font-size:.76rem; font-weight:800; margin:0 0 .35rem }
+    h1 { font:700 clamp(2rem,5vw,3.5rem)/1.05 Georgia,"Times New Roman",serif; letter-spacing:-.04em; margin:0; color:#402848 }
+    .intro p:not(.eyebrow) { max-width:54ch; margin:.7rem 0 0; color:#625c64 }
+    .recommend { border:1px solid #d9ccdc; background:#f1e9f4; color:#402848; border-radius:999px; padding:.55rem .85rem; font-size:.84rem; font-weight:750; white-space:nowrap }
+    .tabs { display:flex; gap:.55rem; flex-wrap:wrap; padding:.45rem; border:1px solid #ddd4de; border-radius:18px; background:#fff; margin:1.2rem 0 }
+    .tabs button { min-height:48px; flex:1; min-width:190px; padding:.6rem .9rem; border:0; border-radius:13px; background:transparent; color:#544b58; text-align:left; font-weight:750 }
+    .tabs button[aria-selected="true"] { background:#402848; color:white }
+    .proposal { display:grid; grid-template-columns:minmax(0,1fr) minmax(300px,390px); gap:clamp(1.5rem,5vw,4rem); align-items:start }
+    .brief { padding:.3rem 0 }
+    .brief h2 { font:700 clamp(1.75rem,3vw,2.3rem)/1.1 Georgia,"Times New Roman",serif; margin:.15rem 0 .65rem; letter-spacing:-.035em }
+    .brief .description { max-width:55ch; color:#5e5862 }
+    .palette { display:flex; gap:.45rem; flex-wrap:wrap; margin:1rem 0 .45rem }
+    .swatch { width:42px; height:42px; border-radius:50%; border:2px solid rgba(20,20,20,.08); position:relative }
+    .swatch::after { content:attr(data-hex); position:absolute; top:46px; left:50%; transform:translateX(-50%); white-space:nowrap; font-size:.62rem; color:#625b64 }
+    .palette-wrap { margin-bottom:2rem; padding-bottom:.3rem }
+    .specs { display:grid; grid-template-columns:1fr 1fr; gap:.7rem }
+    .spec { padding:.8rem .9rem; background:rgba(255,255,255,.7); border:1px solid #e0d9e1; border-radius:14px }
+    .spec strong { display:block; font-size:.77rem; text-transform:uppercase; letter-spacing:.07em; color:#756a79; margin-bottom:.2rem }
+    .spec span { display:block; font-size:.92rem; color:#302837 }
+    .pros { padding-left:1.15rem; color:#514a55 }
+    .pros li { margin:.35rem 0 }
+    .phone { width:100%; border:1px solid #d7ceda; border-radius:30px; overflow:hidden; box-shadow:0 22px 60px rgba(39,28,41,.18); background:#fff; padding:0; }
+    .preview-head { min-height:55px; padding:.8rem 1rem; display:flex; align-items:center; justify-content:space-between; gap:.6rem; font-weight:800; font-size:.93rem }
+    .avatar { border:1px solid currentColor; border-radius:50%; width:34px; height:34px; display:grid; place-items:center; font-size:.83rem; font-weight:800 }
+    .phone-body { padding:1rem; min-height:650px }
+    .mini-label { font-size:.72rem; text-transform:uppercase; letter-spacing:.11em; font-weight:850; margin:0 0 .4rem }
+    .phone h3 { margin:.2rem 0 .35rem; line-height:1.08 }
+    .hero-photo { width:100%; aspect-ratio:4/3; object-fit:cover; display:block }
+    .hero-meta { display:flex; flex-wrap:wrap; gap:.4rem; margin:.75rem 0 }
+    .hero-meta span { display:inline-flex; align-items:center; min-height:32px; padding:.25rem .55rem; font-size:.77rem; font-weight:750 }
+    .cta { width:100%; min-height:48px; border:0; font-weight:800; margin-top:.45rem }
+    .secondary { width:100%; min-height:42px; border:0; background:transparent; margin-top:.25rem; font-weight:700 }
+    .mini-category { display:grid; grid-template-columns:repeat(3,1fr); gap:.5rem; margin:1.1rem 0 }
+    .mini-category div { min-height:64px; display:grid; place-items:center; text-align:center; font-size:.72rem; font-weight:750 }
+    .next-card { display:flex; align-items:center; gap:.7rem; padding:.65rem; font-size:.82rem; font-weight:700 }
+    .next-card img { width:58px; height:58px; object-fit:cover }
+    .hidden { display:none }
+    /* A · Creative lifestyle éditorial */
+    [data-theme="a"] .preview-head { background:#fffdf9; color:#402848; border-bottom:1px solid #e5dce4 }
+    [data-theme="a"] .phone-body { background:#fffdf9; color:#302837 }
+    [data-theme="a"] .mini-label { color:#775968 }
+    [data-theme="a"] .phone h3 { color:#402848; font:700 1.58rem/1.05 Georgia,"Times New Roman",serif; letter-spacing:-.035em }
+    [data-theme="a"] .hero-photo { border-radius:18px; margin-bottom:.85rem }
+    [data-theme="a"] .hero-meta span { background:#f3eaf5; color:#493351; border-radius:999px }
+    [data-theme="a"] .cta { background:#402848; color:white; border-radius:999px }
+    [data-theme="a"] .secondary { color:#402848; text-decoration:underline; text-underline-offset:3px }
+    [data-theme="a"] .mini-category div { border-radius:14px; background:#f7f0f8 }
+    [data-theme="a"] .mini-category div:nth-child(2) { background:#eaf3ee }
+    [data-theme="a"] .mini-category div:nth-child(3) { background:#fff0eb }
+    [data-theme="a"] .next-card { border-top:1px solid #e5dce4; color:#402848 }
+    [data-theme="a"] .next-card img { border-radius:12px }
+    /* B · Colorful studio */
+    [data-theme="b"] .phone { border:3px solid #22232a; border-radius:24px; box-shadow:9px 9px 0 #22232a, 0 22px 55px rgba(32,32,38,.15) }
+    [data-theme="b"] .preview-head { background:#2852e8; color:#fff; border-bottom:3px solid #22232a }
+    [data-theme="b"] .phone-body { background:#fff9e9; color:#202026 }
+    [data-theme="b"] .mini-label { color:#2852e8 }
+    [data-theme="b"] .phone h3 { color:#202026; font:900 1.65rem/.98 "Trebuchet MS",system-ui,sans-serif; letter-spacing:-.045em }
+    [data-theme="b"] .hero-photo { border:3px solid #202026; border-radius:8px; margin-bottom:.75rem }
+    [data-theme="b"] .hero-meta span { background:#ddf05b; color:#202026; border:2px solid #202026; border-radius:7px; box-shadow:2px 2px 0 #202026 }
+    [data-theme="b"] .cta { background:#f06a3b; color:#202026; border:3px solid #202026; border-radius:9px; box-shadow:4px 4px 0 #202026; text-transform:uppercase; letter-spacing:.03em }
+    [data-theme="b"] .secondary { background:transparent; color:#2852e8; text-decoration:underline; text-decoration-thickness:2px }
+    [data-theme="b"] .mini-category div { background:#ddf05b; border:2px solid #202026; border-radius:8px }
+    [data-theme="b"] .mini-category div:nth-child(2) { background:#b9c9ff }
+    [data-theme="b"] .mini-category div:nth-child(3) { background:#ffc8ad }
+    [data-theme="b"] .next-card { border:2px solid #202026; background:white; box-shadow:3px 3px 0 #202026; color:#202026 }
+    [data-theme="b"] .next-card img { border:2px solid #202026; border-radius:5px }
+    /* C · Soft creative */
+    [data-theme="c"] .phone { border:1px solid #e7dff0; border-radius:34px; background:#fffcfa }
+    [data-theme="c"] .preview-head { background:#f7effa; color:#49384f }
+    [data-theme="c"] .phone-body { background:#fffcfa; color:#39343d; padding:1.05rem }
+    [data-theme="c"] .mini-label { color:#695071 }
+    [data-theme="c"] .phone h3 { color:#49384f; font:750 1.48rem/1.13 "Trebuchet MS",system-ui,sans-serif; letter-spacing:-.025em }
+    [data-theme="c"] .hero-photo { border-radius:26px; margin-bottom:.85rem }
+    [data-theme="c"] .hero-meta span { background:#efe7f5; color:#49384f; border-radius:14px }
+    [data-theme="c"] .cta { background:#655075; color:white; border-radius:17px }
+    [data-theme="c"] .secondary { color:#5f5267; border-radius:15px }
+    [data-theme="c"] .mini-category div { background:#e8ddf2; border-radius:20px }
+    [data-theme="c"] .mini-category div:nth-child(2) { background:#e2eee2 }
+    [data-theme="c"] .mini-category div:nth-child(3) { background:#ffddd0 }
+    [data-theme="c"] .next-card { border-radius:19px; background:#f5eff7; color:#49384f }
+    [data-theme="c"] .next-card img { border-radius:17px }
+    @media (max-width:780px) { .intro { grid-template-columns:1fr; align-items:start } .recommend { justify-self:start } .proposal { grid-template-columns:1fr; } .phone { max-width:390px; justify-self:center } .phone-body { min-height:0 } }
+    @media (prefers-reduced-motion:reduce) { *,*::before,*::after { transition:none !important; animation:none !important } }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="intro">
+      <div><p class="eyebrow">La Fabrique du Jour · mission 03</p><h1>Trois façons de donner envie de créer.</h1><p>Un même rendez-vous quotidien, trois personnalités visuelles. Choisis un onglet pour comparer la palette, les composants et l’accueil mobile.</p></div>
+      <span class="recommend">Recommandation actuelle · A</span>
+    </header>
+    <nav class="tabs" aria-label="Choisir une direction artistique" role="tablist">
+      <button id="tab-a" role="tab" aria-controls="proposal" aria-selected="true" data-choice="a">A · Creative Lifestyle</button>
+      <button id="tab-b" role="tab" aria-controls="proposal" aria-selected="false" data-choice="b">B · Colorful Studio</button>
+      <button id="tab-c" role="tab" aria-controls="proposal" aria-selected="false" data-choice="c">C · Soft Creative</button>
+    </nav>
+    <section class="proposal" id="proposal" data-theme="a" aria-live="polite">
+      <article class="brief">
+        <p class="eyebrow" id="direction-label">Direction A</p>
+        <h2 id="direction-title">Creative Lifestyle éditorial</h2>
+        <p class="description" id="direction-description">Un mini-magazine d’atelier : les photos font naître l’envie, la mise en page éditoriale rassure et le bouton principal mène vite à la fabrication. Une personnalité préado, chaleureuse et simple.</p>
+        <div class="palette-wrap"><p class="eyebrow">Palette</p><div class="palette" id="palette"></div></div>
+        <div class="specs">
+          <div class="spec"><strong>Typographie</strong><span id="type-spec">Georgia pour les titres · système sans sérif pour lire et agir</span></div>
+          <div class="spec"><strong>Composants</strong><span id="component-spec">Photos généreuses, cartes éditoriales, boutons pilule</span></div>
+          <div class="spec"><strong>Iconographie</strong><span id="icon-spec">Libellés clairs, étoiles et flèches discrètes</span></div>
+          <div class="spec"><strong>Ambiance</strong><span id="mood-spec">Inspirante, tactile, personnelle</span></div>
+        </div>
+        <ul class="pros" id="pros"><li>La création du jour devient le sujet principal.</li><li>Les couleurs vives restent des accents pour laisser respirer les photos.</li><li>Direction recommandée pour rejoindre le retour de Lucie sans style enfantin.</li></ul>
+      </article>
+      <aside class="phone" aria-label="Aperçu mobile de la direction choisie">
+        <div class="preview-head"><span id="brand-mark">La Fabrique du Jour</span><span class="avatar" aria-hidden="true">★</span></div>
+        <div class="phone-body">
+          <p class="mini-label" id="hero-label">L’idée du jour · aujourd’hui</p>
+          <img class="hero-photo" id="hero-photo" src="assets/creation-feutrine.jpg" alt="Pochette artisanale en feutrine, création du jour">
+          <h3 id="hero-title">Mini pochette en feutrine</h3>
+          <div class="hero-meta"><span id="time-chip">◷ 20 min</span><span id="level-chip">Facile</span><span id="material-chip">Feutrine</span></div>
+          <button class="cta" id="primary-cta">Découvrir la création</button>
+          <button class="secondary" id="secondary-cta">Voir les idées des jours passés</button>
+          <div class="mini-category"><div id="cat-1">Papier</div><div id="cat-2">Modelage</div><div id="cat-3">Bijoux</div></div>
+          <div class="next-card"><img id="next-photo" src="assets/creation-argile.jpg" alt=""><span>Pour plus tard<br><span id="next-title">Porte-bague en argile</span></span><span aria-hidden="true">☆</span></div>
+        </div>
+      </aside>
+    </section>
+  </main>
+  <script>
+    const directions={
+      a:{title:'Creative Lifestyle éditorial',description:'Un mini-magazine d’atelier : les photos font naître l’envie, la mise en page éditoriale rassure et le bouton principal mène vite à la fabrication. Une personnalité préado, chaleureuse et simple.',colors:[['#FFFDF9','Crème'],['#402848','Prune'],['#EF705B','Corail'],['#EBE2F6','Lilas'],['#DDECE4','Sauge'],['#FFE5A5','Beurre']],type:'Georgia pour les titres · système sans sérif pour lire et agir',components:'Photos généreuses, cartes éditoriales, boutons pilule',icons:'Libellés clairs, étoiles et flèches discrètes',mood:'Inspirante, tactile, personnelle',pros:['La création du jour devient le sujet principal.','Les couleurs vives restent des accents pour laisser respirer les photos.','Direction recommandée pour rejoindre le retour de Lucie sans style enfantin.'],image:'assets/creation-feutrine.jpg',alt:'Pochette artisanale en feutrine, création du jour',title:'Mini pochette en feutrine',time:'◷ 20 min',level:'Facile',material:'Feutrine',cta:'Découvrir la création',secondary:'Voir les idées des jours passés',next:'Porte-bague en argile',nextImg:'assets/creation-argile.jpg'},
+      b:{title:'Colorful Studio',description:'Un atelier plein d’élan : aplats francs, labels contrastés et boutons solides. L’énergie vient des couleurs et des créations réelles, avec une hiérarchie courte pour ne pas surcharger l’écran.',colors:[['#FFF9E9','Ivoire'],['#2852E8','Cobalt'],['#F06A3B','Mandarine'],['#DDF05B','Citron'],['#202026','Encre'],['#B9C9FF','Bleu doux']],type:'Trebuchet MS très gras pour les titres · system-ui pour le corps',components:'Bords nets, cadres visibles, boutons avec relief franc',icons:'Symboles simples et labels directs',mood:'Énergique, expressive, atelier',pros:['La nouvelle idée se repère en un regard.','La personnalité est forte et mémorisable.','À doser pour que les couleurs ne concurrencent pas la photo.'],image:'assets/creation-argile.jpg',alt:'Porte-bague en argile colorée, création du jour',title:'Porte-bague en argile',time:'◷ 20 min',level:'Facile',material:'Argile',cta:'Je me lance !',secondary:'Toutes les idées du studio',next:'Bracelet de perles',nextImg:'assets/creation-bracelet.jpg'},
+      c:{title:'Soft Creative',description:'Un cocon doux et contemporain : surfaces pastel affirmées, formes arrondies et typographie souple. Les gestes sont faciles à trouver, et l’espace calme met l’accent sur le plaisir de fabriquer.',colors:[['#FFF8F1','Oat'],['#49384F','Prune douce'],['#E8DDF7','Lavande'],['#FFD8C8','Pêche'],['#DDEBDD','Vert tendre'],['#5C5660','Gris'],],type:'Trebuchet MS arrondi pour les titres · system-ui pour le corps',components:'Cartes généreuses, coins doux, boutons arrondis',icons:'Petits symboles ronds toujours accompagnés d’un mot',mood:'Chaleureuse, rassurante, douce',pros:['L’interface paraît accueillante sans consignes intimidantes.','Les surfaces pastel délimitent doucement les groupes.','Veiller à garder du contraste pour éviter un rendu trop pâle ou trop jeune.'],image:'assets/creation-bracelet.jpg',alt:'Bracelet de perles colorées, création du jour',title:'Bracelet de perles et couleurs',time:'◷ 20 min',level:'Facile',material:'Perles',cta:'Fabriquer ce bracelet',secondary:'Revoir les idées récentes',next:'Marque-page à messages',nextImg:'assets/creation-marque-page.jpg'}
+    };
+    const el=id=>document.getElementById(id);
+    function show(choice){const d=directions[choice];el('proposal').dataset.theme=choice;document.querySelectorAll('[role="tab"]').forEach(t=>t.setAttribute('aria-selected',String(t.dataset.choice===choice)));el('direction-label').textContent=`Direction ${choice.toUpperCase()}`;el('direction-title').textContent=d.title;el('direction-description').textContent=d.description;el('type-spec').textContent=d.type;el('component-spec').textContent=d.components;el('icon-spec').textContent=d.icons;el('mood-spec').textContent=d.mood;el('pros').innerHTML=d.pros.map(x=>`<li>${x}</li>`).join('');el('palette').innerHTML=d.colors.map(([hex,name])=>`<span class="swatch" title="${name} ${hex}" aria-label="${name} ${hex}" data-hex="${hex}" style="background:${hex}"></span>`).join('');el('hero-photo').src=d.image;el('hero-photo').alt=d.alt;el('hero-title').textContent=choice==='a'?'Mini pochette en feutrine':choice==='b'?'Porte-bague en argile':'Bracelet de perles et couleurs';el('time-chip').textContent=d.time;el('level-chip').textContent=d.level;el('material-chip').textContent=d.material;el('primary-cta').textContent=d.cta;el('secondary-cta').textContent=d.secondary;el('next-title').textContent=d.next;el('next-photo').src=d.nextImg;el('brand-mark').textContent=choice==='b'?'Studio du Jour':'La Fabrique du Jour';el('cat-1').textContent=choice==='b'?'Papier pop':'Papier';el('cat-2').textContent=choice==='c'?'Modelage doux':'Modelage';el('cat-3').textContent='Bijoux'}
+    document.querySelectorAll('[role="tab"]').forEach(tab=>tab.addEventListener('click',()=>show(tab.dataset.choice)));
+    document.querySelector('[role="tablist"]').addEventListener('keydown',event=>{if(!['ArrowLeft','ArrowRight'].includes(event.key))return;const tabs=[...document.querySelectorAll('[role="tab"]')];const current=tabs.indexOf(document.activeElement);const next=(current+(event.key==='ArrowRight'?1:tabs.length-1))%tabs.length;tabs[next].focus();show(tabs[next].dataset.choice)});
+    show('a');
+  </script>
+</body>
+</html>

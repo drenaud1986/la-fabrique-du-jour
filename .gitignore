@@ -1,0 +1,10 @@
+# Journaux du serveur local
+*.log
+
+# Fichiers système
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Réglages locaux de Claude Code
+.claude/settings.local.json

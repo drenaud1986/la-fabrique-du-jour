@@ -1,0 +1,13 @@
+{
+  "name": "La Fabrique du Jour",
+  "short_name": "Fabrique du Jour",
+  "lang": "fr",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FFF8F1",
+  "theme_color": "#FFF8F1",
+  "description": "Chaque jour, une nouvelle idée créative à découvrir, fabriquer et garder dans son carnet.",
+  "icons": [
+    { "src": "assets/app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

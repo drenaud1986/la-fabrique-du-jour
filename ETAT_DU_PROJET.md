@@ -1,0 +1,39 @@
+# État du projet — 1er décembre 2026
+
+## Où en est le projet
+
+Le projet est au stade du prototype haute fidélité navigable. La recherche et les parcours ont été définis, testés selon le retour rapporté, puis déclinés dans la direction visuelle choisie par Lucie. Cette étape porte sur l’interface et ses comportements de démonstration; elle ne constitue pas encore une application de production.
+
+## Parcours présents
+
+- Accueil et création du jour avec photo, durée, difficulté, coût, matériel, favoris et accès aux jours passés.
+- Exploration avec recherche, catégories, filtres et état sans résultat.
+- Fiche activité avec informations pratiques et rappel de sécurité.
+- Tutoriel à étapes, progression conservée et reprise ultérieure.
+- Fin d’activité avec photo et note facultatives.
+- Matériel, carnet privé, favoris, collections/défi et archive des sept jours précédents.
+- Réglages accessibles depuis l’en-tête : profil enfant (nom affiché, fille/garçon/non précisé, âge, icône), statistiques, Français/English, import/export de sauvegarde, installation PWA si le navigateur la propose, retour d’expérience et crédits David RENAUD.
+
+## Limites du prototype
+
+- Toutes les données restent dans le navigateur. Effacer ses données de site peut supprimer le carnet et les réglages.
+- Le transfert demande d’exporter un fichier JSON sur le premier téléphone puis de l’importer sur le second; il n’y a pas de synchronisation cloud.
+- Le formulaire de retour ne contacte pas directement le créateur : il ouvre le partage du téléphone ou télécharge un fichier texte.
+- Le bouton Installer dépend de l’événement d’installation envoyé par le navigateur. L’ouverture directe du fichier HTML ne fournit pas cette fonction; utiliser le site en ligne HTTPS ou le serveur localhost.
+- La sélection de la création du jour boucle sur huit projets de démonstration; ce n’est pas un calendrier éditorial.
+- Les photos sont des images de maquette. Les associer à des réalisations et étapes réellement vérifiées avant une diffusion.
+- L’interface anglaise est une traduction de démonstration. La relire avec un locuteur anglophone avant publication.
+
+## Vérification de reprise recommandée
+
+Après avoir démarré `serve.js`, ouvrir le prototype dans un navigateur et parcourir :
+
+1. Le bouton Réglages, l’enregistrement du profil et sa persistance après actualisation.
+2. Les statistiques après un tutoriel terminé, avec ou sans ajout au carnet.
+3. Un export JSON, puis l’import de ce même fichier après confirmation.
+4. Le formulaire de retour sur téléphone (partage natif) et sur navigateur sans partage (fichier texte).
+5. Le changement Français/English sur toutes les pages et les textes accessibles.
+6. La présence du bouton Installer uniquement lorsque le navigateur autorise l’installation.
+7. Le rendu mobile étroit, le focus clavier, les images et la barre de navigation.
+
+Ces points sont une liste de reprise pour Claude Code; les changements récents des réglages doivent encore être parcourus manuellement dans un navigateur.

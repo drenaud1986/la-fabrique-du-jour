@@ -1,0 +1,1012 @@
+La Fabrique du Jour — prompts des images (liste complète)
+Enregistrer chaque image dans images-a-importer avec le nom indiqué (extension .png, .jpg ou .webp), puis lancer outils/importer-images.html.
+Les 8 premières créations ont déjà une photo de résultat : seules leurs étapes sont à générer.
+Pour une même création, garder la même conversation avec l’IA pour que les images se ressemblent.
+
+==== Mini pochette en feutrine (pocket) ====
+
+pocket-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Mini felt pouch": hands cutting two identical shapes from pink felt. Keep the same materials, colors and table as the other images of this craft.
+
+pocket-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Mini felt pouch": hands gluing the sides of two felt pieces together. Keep the same materials, colors and table as the other images of this craft.
+
+pocket-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Mini felt pouch": hands decorating a felt pouch with a cut-out felt letter. Keep the same materials, colors and table as the other images of this craft.
+
+pocket-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Mini felt pouch": hands slipping a folded note into a finished felt pouch. Keep the same materials, colors and table as the other images of this craft.
+
+==== Porte-bague en argile (clay) ====
+
+clay-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Clay ring holder": hands rolling a small ball of white air-dry clay. Keep the same materials, colors and table as the other images of this craft.
+
+clay-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Clay ring holder": hands flattening the base of a clay ball so it stands. Keep the same materials, colors and table as the other images of this craft.
+
+clay-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Clay ring holder": hands pinching the top of the clay into a soft point and smoothing it. Keep the same materials, colors and table as the other images of this craft.
+
+clay-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Clay ring holder": a clay ring holder drying next to its clay packet. Keep the same materials, colors and table as the other images of this craft.
+
+==== Marque-page à messages (bookmark) ====
+
+bookmark-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Message bookmark": hands cutting a long strip of thick cream paper. Keep the same materials, colors and table as the other images of this craft.
+
+bookmark-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Message bookmark": hands drawing a flower design with markers on the bookmark. Keep the same materials, colors and table as the other images of this craft.
+
+bookmark-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Message bookmark": hands punching a hole at the top of the bookmark. Keep the same materials, colors and table as the other images of this craft.
+
+bookmark-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Message bookmark": hands tying a yellow ribbon through the bookmark hole. Keep the same materials, colors and table as the other images of this craft.
+
+==== Bracelet de perles et couleurs (bracelet) ====
+
+bracelet-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Colorful bead bracelet": hands cutting a piece of elastic cord. Keep the same materials, colors and table as the other images of this craft.
+
+bracelet-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Colorful bead bracelet": hands taping one end of the cord to the table. Keep the same materials, colors and table as the other images of this craft.
+
+bracelet-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Colorful bead bracelet": hands threading colorful beads onto the elastic cord. Keep the same materials, colors and table as the other images of this craft.
+
+bracelet-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Colorful bead bracelet": hands tying a double knot on a finished bead bracelet. Keep the same materials, colors and table as the other images of this craft.
+
+==== Fleurs en papier récupéré (flower) ====
+
+flower-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Recycled paper flowers": hands cutting circles from an old sheet of printed paper. Keep the same materials, colors and table as the other images of this craft.
+
+flower-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Recycled paper flowers": hands cutting a spiral into a paper circle. Keep the same materials, colors and table as the other images of this craft.
+
+flower-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Recycled paper flowers": hands rolling a paper spiral into a rose shape. Keep the same materials, colors and table as the other images of this craft.
+
+flower-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Recycled paper flowers": hands gluing the base of a rolled paper flower. Keep the same materials, colors and table as the other images of this craft.
+
+==== Carte pop-up surprise (card) ====
+
+card-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Pop-up surprise card": hands folding a sheet of paper in half to make a card. Keep the same materials, colors and table as the other images of this craft.
+
+card-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Pop-up surprise card": hands cutting two small parallel slits on the fold. Keep the same materials, colors and table as the other images of this craft.
+
+card-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Pop-up surprise card": hands pushing the tab inward and gluing a drawing onto it. Keep the same materials, colors and table as the other images of this craft.
+
+card-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Pop-up surprise card": hands writing a message inside the decorated pop-up card. Keep the same materials, colors and table as the other images of this craft.
+
+==== Petite boîte origami (box) ====
+
+box-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Little origami box": a square sheet of patterned paper placed color side down. Keep the same materials, colors and table as the other images of this craft.
+
+box-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Little origami box": hands folding the paper in half both ways and opening it. Keep the same materials, colors and table as the other images of this craft.
+
+box-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Little origami box": hands folding the corners to the center and folding the edges up. Keep the same materials, colors and table as the other images of this craft.
+
+box-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Little origami box": hands gently opening a finished origami box and adjusting the folds. Keep the same materials, colors and table as the other images of this craft.
+
+==== Porte-clé pompon tout doux (pompon) ====
+
+pompon-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Soft pom-pom keychain": hands wrapping yarn around two fingers many times. Keep the same materials, colors and table as the other images of this craft.
+
+pompon-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Soft pom-pom keychain": hands sliding a thread under the yarn loops and tying it tight. Keep the same materials, colors and table as the other images of this craft.
+
+pompon-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Soft pom-pom keychain": hands cutting the yarn loops on each side. Keep the same materials, colors and table as the other images of this craft.
+
+pompon-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Soft pom-pom keychain": hands attaching the pom-pom to a key ring and trimming it. Keep the same materials, colors and table as the other images of this craft.
+
+==== Étoile de Noël en papier plié (etoile-papier) ====
+
+etoile-papier-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Folded paper Christmas star": a finished 3D folded paper Christmas star in soft cream and blush pink paper, hanging by a thin ribbon in front of a window
+
+etoile-papier-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 5 of the craft "Folded paper Christmas star": two square sheets of pastel paper and child-safe scissors on the table, hands cutting the second square. Keep the same materials, colors and table as the other images of this craft.
+
+etoile-papier-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 5 of the craft "Folded paper Christmas star": hands folding a paper square diagonally, fold lines visible in a star pattern. Keep the same materials, colors and table as the other images of this craft.
+
+etoile-papier-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 5 of the craft "Folded paper Christmas star": hands cutting short slits along the folds of a paper square from the edges. Keep the same materials, colors and table as the other images of this craft.
+
+etoile-papier-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 5 of the craft "Folded paper Christmas star": hands overlapping and gluing the flaps of a paper square to form raised star points. Keep the same materials, colors and table as the other images of this craft.
+
+etoile-papier-etape-5.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 5 of 5 of the craft "Folded paper Christmas star": hands gluing two 3D paper stars back to back with a ribbon loop between them. Keep the same materials, colors and table as the other images of this craft.
+
+==== Flocons de neige découpés (flocons-papier) ====
+
+flocons-papier-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Cut-out paper snowflakes": several delicate white paper snowflakes taped on a sunny window pane, soft winter light
+
+flocons-papier-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Cut-out paper snowflakes": hands cutting a circle out of white paper. Keep the same materials, colors and table as the other images of this craft.
+
+flocons-papier-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Cut-out paper snowflakes": hands folding the paper circle into a small triangle. Keep the same materials, colors and table as the other images of this craft.
+
+flocons-papier-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Cut-out paper snowflakes": hands cutting small notches into the folded paper triangle with a pencil sketch visible. Keep the same materials, colors and table as the other images of this craft.
+
+flocons-papier-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Cut-out paper snowflakes": hands unfolding a lacy paper snowflake above the table. Keep the same materials, colors and table as the other images of this craft.
+
+==== Carte de vœux à volets (carte-voeux) ====
+
+carte-voeux-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Greeting card with shutters": a handmade greeting card with two little paper shutters opened, revealing a small drawn heart inside, colored marker decorations, no text
+
+carte-voeux-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Greeting card with shutters": hands folding a thick sheet of cream paper in half. Keep the same materials, colors and table as the other images of this craft.
+
+carte-voeux-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Greeting card with shutters": hands cutting an H-shaped opening on the front of a card to make two shutters. Keep the same materials, colors and table as the other images of this craft.
+
+carte-voeux-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Greeting card with shutters": hands decorating little card shutters with colorful markers. Keep the same materials, colors and table as the other images of this craft.
+
+carte-voeux-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Greeting card with shutters": hands opening the two shutters of a card to reveal a small drawn heart, no text. Keep the same materials, colors and table as the other images of this craft.
+
+==== Cœur en origami (coeur-origami) ====
+
+coeur-origami-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Origami heart": three small origami hearts in pink, coral and lavender paper resting on an open book
+
+coeur-origami-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Origami heart": hands folding a pink paper square in half, crease lines visible. Keep the same materials, colors and table as the other images of this craft.
+
+coeur-origami-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Origami heart": hands folding the bottom edge of the paper to the center line. Keep the same materials, colors and table as the other images of this craft.
+
+coeur-origami-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Origami heart": hands folding both sides of the paper upward along the middle. Keep the same materials, colors and table as the other images of this craft.
+
+coeur-origami-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Origami heart": hands shaping the top corners of a nearly finished origami heart. Keep the same materials, colors and table as the other images of this craft.
+
+==== Guirlande de fanions (guirlande-fanions) ====
+
+guirlande-fanions-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Paper bunting": a pastel paper bunting garland hanging across a bright bedroom wall
+
+guirlande-fanions-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Paper bunting": hands drawing a triangle template on thin card with a pencil. Keep the same materials, colors and table as the other images of this craft.
+
+guirlande-fanions-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Paper bunting": a stack of cut pastel paper triangles, hands cutting one more. Keep the same materials, colors and table as the other images of this craft.
+
+guirlande-fanions-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Paper bunting": hands folding the top of a paper flag over a string and gluing it. Keep the same materials, colors and table as the other images of this craft.
+
+guirlande-fanions-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Paper bunting": a long row of paper flags drying on the table along a string. Keep the same materials, colors and table as the other images of this craft.
+
+==== Lanterne en papier découpé (lanterne-papier) ====
+
+lanterne-papier-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Cut paper lantern": a small slatted paper lantern in coral paper glowing softly from an LED tea light, cozy evening table
+
+lanterne-papier-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Cut paper lantern": hands folding a sheet of coral paper in half lengthwise. Keep the same materials, colors and table as the other images of this craft.
+
+lanterne-papier-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Cut paper lantern": hands drawing evenly spaced pencil lines from the fold with a ruler. Keep the same materials, colors and table as the other images of this craft.
+
+lanterne-papier-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Cut paper lantern": hands cutting along the pencil lines of the folded paper. Keep the same materials, colors and table as the other images of this craft.
+
+lanterne-papier-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Cut paper lantern": hands rolling the cut paper into a lantern shape and gluing the edge. Keep the same materials, colors and table as the other images of this craft.
+
+==== Cocotte à questions (cocotte-papier) ====
+
+cocotte-papier-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Paper fortune teller": a colorful paper fortune teller with pastel color spots, held open by a child's fingers
+
+cocotte-papier-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 5 of the craft "Paper fortune teller": hands folding a paper square diagonally with crease lines visible. Keep the same materials, colors and table as the other images of this craft.
+
+cocotte-papier-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 5 of the craft "Paper fortune teller": hands folding the four corners of the paper to the center. Keep the same materials, colors and table as the other images of this craft.
+
+cocotte-papier-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 5 of the craft "Paper fortune teller": fingers slipped under the flaps to shape a paper fortune teller. Keep the same materials, colors and table as the other images of this craft.
+
+cocotte-papier-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 5 of the craft "Paper fortune teller": hands coloring the outer flaps of a fortune teller with pastel markers, no writing. Keep the same materials, colors and table as the other images of this craft.
+
+cocotte-papier-etape-5.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 5 of 5 of the craft "Paper fortune teller": two pairs of hands playing with a pastel paper fortune teller. Keep the same materials, colors and table as the other images of this craft.
+
+==== Marque-page coin monstre (marque-page-monstre) ====
+
+marque-page-monstre-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Monster corner bookmark": a funny mint green paper monster corner bookmark with white paper teeth biting the corner of a book page
+
+marque-page-monstre-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 5 of the craft "Monster corner bookmark": hands folding a mint green paper square into a triangle. Keep the same materials, colors and table as the other images of this craft.
+
+marque-page-monstre-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 5 of the craft "Monster corner bookmark": hands folding the bottom corners of the triangle up to the top point. Keep the same materials, colors and table as the other images of this craft.
+
+marque-page-monstre-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 5 of the craft "Monster corner bookmark": hands folding one layer of the top point down to form a pocket. Keep the same materials, colors and table as the other images of this craft.
+
+marque-page-monstre-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 5 of the craft "Monster corner bookmark": hands tucking the side corners into the paper pocket. Keep the same materials, colors and table as the other images of this craft.
+
+marque-page-monstre-etape-5.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 5 of 5 of the craft "Monster corner bookmark": hands gluing small white paper teeth and eyes onto the corner bookmark. Keep the same materials, colors and table as the other images of this craft.
+
+==== Mini carnet cousu (carnet-cousu) ====
+
+carnet-cousu-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Little stitched notebook": a small handmade notebook with a pastel card cover and visible coral thread binding on the spine
+
+carnet-cousu-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Little stitched notebook": hands nesting folded sheets of paper inside a folded card cover. Keep the same materials, colors and table as the other images of this craft.
+
+carnet-cousu-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Little stitched notebook": hands marking three pencil dots along the folded spine. Keep the same materials, colors and table as the other images of this craft.
+
+carnet-cousu-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Little stitched notebook": hands pulling coral thread through the spine with a blunt needle. Keep the same materials, colors and table as the other images of this craft.
+
+carnet-cousu-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Little stitched notebook": hands tying a small knot inside the notebook and decorating the cover. Keep the same materials, colors and table as the other images of this craft.
+
+==== Enveloppes pliées (enveloppes-pliees) ====
+
+enveloppes-pliees-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Folded envelopes": a few handmade envelopes in pastel patterned paper with small drawn hearts as seals
+
+enveloppes-pliees-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Folded envelopes": a square sheet of patterned paper placed as a diamond on the table. Keep the same materials, colors and table as the other images of this craft.
+
+enveloppes-pliees-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Folded envelopes": hands folding the side points of the paper to the center. Keep the same materials, colors and table as the other images of this craft.
+
+enveloppes-pliees-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Folded envelopes": hands gluing the edges of the folded bottom flap. Keep the same materials, colors and table as the other images of this craft.
+
+enveloppes-pliees-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Folded envelopes": hands closing a handmade envelope with a little drawn heart. Keep the same materials, colors and table as the other images of this craft.
+
+==== Mosaïque en papier déchiré (mosaique-papier) ====
+
+mosaique-papier-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Torn paper mosaic": a torn paper mosaic of a fox made of small orange, cream and sage green paper pieces
+
+mosaique-papier-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Torn paper mosaic": hands drawing a simple fox outline in pencil on thick paper. Keep the same materials, colors and table as the other images of this craft.
+
+mosaique-papier-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Torn paper mosaic": small piles of torn colored paper sorted by color, hands tearing more. Keep the same materials, colors and table as the other images of this craft.
+
+mosaique-papier-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Torn paper mosaic": hands gluing small orange paper pieces inside the pencil outline. Keep the same materials, colors and table as the other images of this craft.
+
+mosaique-papier-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Torn paper mosaic": hands filling the background of the mosaic with sage green pieces. Keep the same materials, colors and table as the other images of this craft.
+
+==== Planeur en papier (planeur-papier) ====
+
+planeur-papier-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Paper glider": a decorated paper glider with little drawn stars on the wings, gliding above a garden lawn
+
+planeur-papier-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Paper glider": hands folding a sheet of paper in half lengthwise. Keep the same materials, colors and table as the other images of this craft.
+
+planeur-papier-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Paper glider": hands folding the top corners of the paper to the center line. Keep the same materials, colors and table as the other images of this craft.
+
+planeur-papier-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Paper glider": hands folding the edges again to make a pointed nose. Keep the same materials, colors and table as the other images of this craft.
+
+planeur-papier-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Paper glider": hands lowering the wings of a paper glider and drawing stars on them. Keep the same materials, colors and table as the other images of this craft.
+
+==== Papillons en accordéon (papillons-accordeon) ====
+
+papillons-accordeon-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Accordion butterflies": three accordion-folded paper butterflies in lavender, peach and mint perched on a small houseplant
+
+papillons-accordeon-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Accordion butterflies": hands cutting two pastel paper rectangles of different sizes. Keep the same materials, colors and table as the other images of this craft.
+
+papillons-accordeon-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Accordion butterflies": hands folding a decorated paper rectangle like an accordion. Keep the same materials, colors and table as the other images of this craft.
+
+papillons-accordeon-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Accordion butterflies": hands pinching two folded papers together with a pipe cleaner. Keep the same materials, colors and table as the other images of this craft.
+
+papillons-accordeon-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Accordion butterflies": hands twisting pipe cleaner antennae on a paper butterfly. Keep the same materials, colors and table as the other images of this craft.
+
+==== Éventail décoré (eventail-decore) ====
+
+eventail-decore-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Decorated hand fan": an open hand-decorated paper fan with wavy pastel patterns and a wooden stick handle
+
+eventail-decore-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Decorated hand fan": hands drawing wavy patterns across a whole sheet of paper. Keep the same materials, colors and table as the other images of this craft.
+
+eventail-decore-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Decorated hand fan": hands folding the decorated paper into narrow accordion pleats. Keep the same materials, colors and table as the other images of this craft.
+
+eventail-decore-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Decorated hand fan": hands wrapping tape around the pinched bottom of the folded paper. Keep the same materials, colors and table as the other images of this craft.
+
+eventail-decore-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Decorated hand fan": hands taping one wooden craft stick on each side as a handle. Keep the same materials, colors and table as the other images of this craft.
+
+==== Tangram en carton (tangram-carton) ====
+
+tangram-carton-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Cardboard tangram": seven colorful cardboard tangram pieces arranged into a sitting cat shape on a wooden table
+
+tangram-carton-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Cardboard tangram": hands drawing a square on thin cardboard with a ruler and pencil. Keep the same materials, colors and table as the other images of this craft.
+
+tangram-carton-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Cardboard tangram": hands drawing straight tangram lines inside the square. Keep the same materials, colors and table as the other images of this craft.
+
+tangram-carton-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Cardboard tangram": hands coloring triangle shapes in different pastel colors. Keep the same materials, colors and table as the other images of this craft.
+
+tangram-carton-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Cardboard tangram": hands arranging cut tangram pieces into a cat shape. Keep the same materials, colors and table as the other images of this craft.
+
+==== Cadre photo en carton (cadre-carton) ====
+
+cadre-carton-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Cardboard photo frame": a handmade painted cardboard photo frame in sage green with little dots, holding a child's drawing, standing on a shelf
+
+cadre-carton-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Cardboard photo frame": hands cutting two cardboard rectangles of the same size. Keep the same materials, colors and table as the other images of this craft.
+
+cadre-carton-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Cardboard photo frame": a cardboard rectangle with a window cut out in the middle. Keep the same materials, colors and table as the other images of this craft.
+
+cadre-carton-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Cardboard photo frame": hands painting a cardboard frame sage green with a brush. Keep the same materials, colors and table as the other images of this craft.
+
+cadre-carton-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Cardboard photo frame": hands gluing the painted frame onto its back on three sides, a drawing ready to slide in. Keep the same materials, colors and table as the other images of this craft.
+
+==== Boîte à secrets en rouleau (boite-secrets) ====
+
+boite-secrets-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Cardboard tube secret box": a small pillow box made from a cardboard tube covered in pastel patterned paper, with a tiny note peeking out
+
+boite-secrets-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Cardboard tube secret box": hands gently flattening a cardboard tube. Keep the same materials, colors and table as the other images of this craft.
+
+boite-secrets-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Cardboard tube secret box": hands folding one end of the tube inward in a curved shape. Keep the same materials, colors and table as the other images of this craft.
+
+boite-secrets-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Cardboard tube secret box": hands wrapping the tube in patterned paper. Keep the same materials, colors and table as the other images of this craft.
+
+boite-secrets-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Cardboard tube secret box": hands opening the curved lid of a finished pillow box. Keep the same materials, colors and table as the other images of this craft.
+
+==== Boule de Noël en feutrine (boule-noel-feutrine) ====
+
+boule-noel-feutrine-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Felt Christmas ornament": a round felt Christmas ornament in cream and dusty pink with a small felt star and buttons, hanging from a pine branch
+
+boule-noel-feutrine-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Felt Christmas ornament": hands cutting a circle out of cream felt. Keep the same materials, colors and table as the other images of this craft.
+
+boule-noel-feutrine-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Felt Christmas ornament": small felt stars and hearts cut out on the table. Keep the same materials, colors and table as the other images of this craft.
+
+boule-noel-feutrine-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Felt Christmas ornament": hands gluing a felt star and tiny buttons on a felt circle. Keep the same materials, colors and table as the other images of this craft.
+
+boule-noel-feutrine-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Felt Christmas ornament": hands pressing two felt circles together with a ribbon loop. Keep the same materials, colors and table as the other images of this craft.
+
+==== Bonhomme de neige chaussette (bonhomme-chaussette) ====
+
+bonhomme-chaussette-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Sock snowman": a cute sock snowman with button eyes, a felt carrot nose and a little striped scarf, standing on a wooden table
+
+bonhomme-chaussette-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Sock snowman": hands cutting the toe off a white sock. Keep the same materials, colors and table as the other images of this craft.
+
+bonhomme-chaussette-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Sock snowman": hands filling a white sock with rice using a cup. Keep the same materials, colors and table as the other images of this craft.
+
+bonhomme-chaussette-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Sock snowman": hands tying a rubber band around the middle of a rice-filled sock. Keep the same materials, colors and table as the other images of this craft.
+
+bonhomme-chaussette-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Sock snowman": hands gluing button eyes and tying a felt scarf on a sock snowman. Keep the same materials, colors and table as the other images of this craft.
+
+==== Citrouille en papier (lanterne-citrouille) ====
+
+lanterne-citrouille-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Paper pumpkin": a round orange paper strip pumpkin with a green paper stem and leaf, autumn leaves around
+
+lanterne-citrouille-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Paper pumpkin": hands cutting long strips of orange paper. Keep the same materials, colors and table as the other images of this craft.
+
+lanterne-citrouille-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Paper pumpkin": orange paper strips crossed in a star shape and glued in the center. Keep the same materials, colors and table as the other images of this craft.
+
+lanterne-citrouille-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Paper pumpkin": hands gathering the paper strips upward into a ball shape. Keep the same materials, colors and table as the other images of this craft.
+
+lanterne-citrouille-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Paper pumpkin": hands adding a green paper stem and leaf to a paper pumpkin. Keep the same materials, colors and table as the other images of this craft.
+
+==== Œufs de Pâques en carton (oeufs-carton) ====
+
+oeufs-carton-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Cardboard Easter eggs": pastel decorated cardboard Easter eggs with stripes and dots hanging from a blossoming branch in a vase
+
+oeufs-carton-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Cardboard Easter eggs": hands cutting egg shapes from thin cardboard. Keep the same materials, colors and table as the other images of this craft.
+
+oeufs-carton-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Cardboard Easter eggs": hands decorating a cardboard egg with stripes and dots. Keep the same materials, colors and table as the other images of this craft.
+
+oeufs-carton-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Cardboard Easter eggs": hands punching a hole at the top of a cardboard egg. Keep the same materials, colors and table as the other images of this craft.
+
+oeufs-carton-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Cardboard Easter eggs": hands tying cardboard eggs onto a branch with string. Keep the same materials, colors and table as the other images of this craft.
+
+==== Bouquet de tulipes en papier (tulipes-papier) ====
+
+tulipes-papier-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Paper tulip bouquet": a bouquet of origami paper tulips in pink, coral and lavender with green paper leaves, tied with a paper band
+
+tulipes-papier-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 5 of the craft "Paper tulip bouquet": hands folding a pink paper square into a triangle. Keep the same materials, colors and table as the other images of this craft.
+
+tulipes-papier-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 5 of the craft "Paper tulip bouquet": hands folding the corners of a paper triangle up at an angle to form tulip petals. Keep the same materials, colors and table as the other images of this craft.
+
+tulipes-papier-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 5 of the craft "Paper tulip bouquet": hands rounding the edges of an origami tulip. Keep the same materials, colors and table as the other images of this craft.
+
+tulipes-papier-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 5 of the craft "Paper tulip bouquet": hands gluing a paper tulip to a wooden stick next to cut green paper leaves. Keep the same materials, colors and table as the other images of this craft.
+
+tulipes-papier-etape-5.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 5 of 5 of the craft "Paper tulip bouquet": hands gathering paper tulips into a bouquet with a paper band. Keep the same materials, colors and table as the other images of this craft.
+
+==== Tableau de fleurs séchées (herbier-cadre) ====
+
+herbier-cadre-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Pressed flower picture": a delicate pressed flower picture with small dried wildflowers and fern leaves glued on cream paper, no labels
+
+herbier-cadre-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Pressed flower picture": hands holding a few small wildflowers and leaves picked in a garden. Keep the same materials, colors and table as the other images of this craft.
+
+herbier-cadre-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Pressed flower picture": hands placing flowers between sheets of paper inside a big book. Keep the same materials, colors and table as the other images of this craft.
+
+herbier-cadre-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Pressed flower picture": hands arranging dried flowers on thick cream paper. Keep the same materials, colors and table as the other images of this craft.
+
+herbier-cadre-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Pressed flower picture": hands gluing a dried flower with a tiny dab of glue. Keep the same materials, colors and table as the other images of this craft.
+
+==== Couronne de feuilles d’automne (couronne-feuilles) ====
+
+couronne-feuilles-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Autumn leaf wreath": a wreath made of red, orange and yellow autumn leaves glued on a paper plate ring, hanging on a white door
+
+couronne-feuilles-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Autumn leaf wreath": a small pile of colorful dry autumn leaves on the table, hands sorting them. Keep the same materials, colors and table as the other images of this craft.
+
+couronne-feuilles-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Autumn leaf wreath": hands cutting the center out of a paper plate. Keep the same materials, colors and table as the other images of this craft.
+
+couronne-feuilles-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Autumn leaf wreath": hands gluing overlapping leaves around the paper ring. Keep the same materials, colors and table as the other images of this craft.
+
+couronne-feuilles-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Autumn leaf wreath": hands tying a string loop at the top of a leaf wreath. Keep the same materials, colors and table as the other images of this craft.
+
+==== Mobile nuage et gouttes (mobile-nuages) ====
+
+mobile-nuages-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Cloud and raindrop mobile": a white cardboard cloud mobile with pastel paper raindrops and hearts hanging on strings near a window
+
+mobile-nuages-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Cloud and raindrop mobile": hands cutting a cloud shape out of white thin cardboard. Keep the same materials, colors and table as the other images of this craft.
+
+mobile-nuages-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Cloud and raindrop mobile": pastel paper raindrops and hearts cut out on the table. Keep the same materials, colors and table as the other images of this craft.
+
+mobile-nuages-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Cloud and raindrop mobile": hands tying strings of different lengths under a cardboard cloud. Keep the same materials, colors and table as the other images of this craft.
+
+mobile-nuages-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Cloud and raindrop mobile": hands gluing paper raindrops at the ends of the strings. Keep the same materials, colors and table as the other images of this craft.
+
+==== Tableau en laine enroulée (tableau-laine) ====
+
+tableau-laine-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Yarn-wrapped picture": a rainbow picture made of coiled pastel yarn glued on cardboard, displayed on a shelf
+
+tableau-laine-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Yarn-wrapped picture": hands drawing a rainbow outline on a piece of cardboard. Keep the same materials, colors and table as the other images of this craft.
+
+tableau-laine-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Yarn-wrapped picture": hands spreading glue on one arc of the drawing. Keep the same materials, colors and table as the other images of this craft.
+
+tableau-laine-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Yarn-wrapped picture": hands coiling lavender yarn tightly along the glued arc. Keep the same materials, colors and table as the other images of this craft.
+
+tableau-laine-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Yarn-wrapped picture": hands trimming the yarn end on a nearly finished rainbow. Keep the same materials, colors and table as the other images of this craft.
+
+==== Coupelle vide-poche en argile (coupelle-argile) ====
+
+coupelle-argile-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Clay trinket dish": a small handmade white clay trinket dish painted with tiny pastel dots, holding two rings
+
+coupelle-argile-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Clay trinket dish": hands rolling a ball of white air-dry clay. Keep the same materials, colors and table as the other images of this craft.
+
+coupelle-argile-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Clay trinket dish": hands flattening the clay ball into a thick disc on parchment paper. Keep the same materials, colors and table as the other images of this craft.
+
+coupelle-argile-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Clay trinket dish": hands gently lifting the edges of the clay disc into a dish shape. Keep the same materials, colors and table as the other images of this craft.
+
+coupelle-argile-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Clay trinket dish": hands painting tiny pastel dots on a dry clay dish. Keep the same materials, colors and table as the other images of this craft.
+
+==== Aimants frigo en argile (aimants-argile) ====
+
+aimants-argile-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Clay fridge magnets": small painted clay fridge magnets shaped like a strawberry, a cloud and a star holding a drawing on a pastel fridge
+
+aimants-argile-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Clay fridge magnets": hands shaping small flat clay forms: a strawberry, a cloud and a star. Keep the same materials, colors and table as the other images of this craft.
+
+aimants-argile-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Clay fridge magnets": hands smoothing a small clay cloud with a damp finger. Keep the same materials, colors and table as the other images of this craft.
+
+aimants-argile-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Clay fridge magnets": hands painting a clay strawberry red with a fine brush. Keep the same materials, colors and table as the other images of this craft.
+
+aimants-argile-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Clay fridge magnets": adult hands gluing a small round magnet to the back of a clay shape. Keep the same materials, colors and table as the other images of this craft.
+
+==== Petit animal en argile (animal-argile) ====
+
+animal-argile-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Little clay animal": a small handmade clay fox figurine painted in soft orange and cream, sitting on a desk next to pencils
+
+animal-argile-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Little clay animal": two clay balls of different sizes for a body and a head. Keep the same materials, colors and table as the other images of this craft.
+
+animal-argile-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Little clay animal": hands joining a clay head to a body with a drop of water. Keep the same materials, colors and table as the other images of this craft.
+
+animal-argile-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Little clay animal": hands adding small clay ears and a tail to a fox figurine. Keep the same materials, colors and table as the other images of this craft.
+
+animal-argile-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Little clay animal": hands drawing fur details on a clay fox with a toothpick. Keep the same materials, colors and table as the other images of this craft.
+
+==== Empreintes de feuilles dans l’argile (empreintes-feuilles) ====
+
+empreintes-feuilles-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Leaf prints in clay": round white clay medallions with delicate leaf vein imprints hanging on twine
+
+empreintes-feuilles-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Leaf prints in clay": hands rolling white air-dry clay flat with a small rolling pin. Keep the same materials, colors and table as the other images of this craft.
+
+empreintes-feuilles-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Leaf prints in clay": hands pressing a leaf into the clay with the rolling pin. Keep the same materials, colors and table as the other images of this craft.
+
+empreintes-feuilles-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Leaf prints in clay": hands cutting a circle around a leaf vein print in the clay with a toothpick. Keep the same materials, colors and table as the other images of this craft.
+
+empreintes-feuilles-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Leaf prints in clay": hands threading twine through a dry clay leaf medallion. Keep the same materials, colors and table as the other images of this craft.
+
+==== Bougeoir étoile en argile (bougeoir-etoile) ====
+
+bougeoir-etoile-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Clay star candle holder": a white clay star-shaped candle holder with a glowing LED tea light, cozy evening atmosphere
+
+bougeoir-etoile-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Clay star candle holder": hands cutting a star shape from a thick slab of white clay with a toothpick. Keep the same materials, colors and table as the other images of this craft.
+
+bougeoir-etoile-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Clay star candle holder": hands pressing an LED tea light into the center of the clay star. Keep the same materials, colors and table as the other images of this craft.
+
+bougeoir-etoile-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Clay star candle holder": hands smoothing the edges of the clay star with a damp finger. Keep the same materials, colors and table as the other images of this craft.
+
+bougeoir-etoile-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Clay star candle holder": hands placing an LED tea light into a painted clay star holder. Keep the same materials, colors and table as the other images of this craft.
+
+==== Perles en argile pour bracelet (perles-argile) ====
+
+perles-argile-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Clay beads for a bracelet": a bracelet of handmade painted clay beads in pastel colors on a wrist, more beads on the table
+
+perles-argile-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Clay beads for a bracelet": hands rolling tiny clay balls the size of peas. Keep the same materials, colors and table as the other images of this craft.
+
+perles-argile-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Clay beads for a bracelet": hands piercing a clay bead with a toothpick. Keep the same materials, colors and table as the other images of this craft.
+
+perles-argile-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Clay beads for a bracelet": painted pastel clay beads drying on toothpicks stuck in a clay block. Keep the same materials, colors and table as the other images of this craft.
+
+perles-argile-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Clay beads for a bracelet": hands threading clay beads onto elastic cord. Keep the same materials, colors and table as the other images of this craft.
+
+==== Médaillons en pâte à sel (medaillons-pate-sel) ====
+
+medaillons-pate-sel-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Salt dough medallions": painted salt dough hearts and stars with ribbon loops on a wooden board
+
+medaillons-pate-sel-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Salt dough medallions": hands mixing flour, salt and water in a large bowl. Keep the same materials, colors and table as the other images of this craft.
+
+medaillons-pate-sel-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Salt dough medallions": hands kneading smooth salt dough on a floured table. Keep the same materials, colors and table as the other images of this craft.
+
+medaillons-pate-sel-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Salt dough medallions": hands pressing a heart cookie cutter into rolled salt dough. Keep the same materials, colors and table as the other images of this craft.
+
+medaillons-pate-sel-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Salt dough medallions": hands painting a baked salt dough star in pastel colors. Keep the same materials, colors and table as the other images of this craft.
+
+==== Bracelet brésilien (bracelet-bresilien) ====
+
+bracelet-bresilien-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Friendship bracelet": two striped friendship bracelets in pastel embroidery thread on a wrist and on the table
+
+bracelet-bresilien-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Friendship bracelet": hands cutting four lengths of pastel embroidery thread. Keep the same materials, colors and table as the other images of this craft.
+
+bracelet-bresilien-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Friendship bracelet": a knot of threads taped to the edge of a wooden table. Keep the same materials, colors and table as the other images of this craft.
+
+bracelet-bresilien-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Friendship bracelet": hands tying a forward knot with embroidery threads. Keep the same materials, colors and table as the other images of this craft.
+
+bracelet-bresilien-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Friendship bracelet": a half-finished striped friendship bracelet taped to the table. Keep the same materials, colors and table as the other images of this craft.
+
+==== Collier de pâtes peintes (collier-pates) ====
+
+collier-pates-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Painted pasta necklace": a colorful necklace of painted penne pasta in pastel colors laid on a wooden table
+
+collier-pates-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Painted pasta necklace": a small bowl of dried penne pasta on the table. Keep the same materials, colors and table as the other images of this craft.
+
+collier-pates-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Painted pasta necklace": hands painting penne pasta pieces in pastel colors. Keep the same materials, colors and table as the other images of this craft.
+
+collier-pates-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Painted pasta necklace": hands cutting a long piece of string. Keep the same materials, colors and table as the other images of this craft.
+
+collier-pates-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Painted pasta necklace": hands threading painted pasta onto the string. Keep the same materials, colors and table as the other images of this craft.
+
+==== Bracelet tressé à trois brins (bracelet-tresse) ====
+
+bracelet-tresse-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Three-strand braided bracelet": a braided yarn bracelet in lavender, peach and mint on a wrist
+
+bracelet-tresse-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Three-strand braided bracelet": hands cutting three strands of pastel yarn. Keep the same materials, colors and table as the other images of this craft.
+
+bracelet-tresse-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Three-strand braided bracelet": three knotted yarn strands taped to the table. Keep the same materials, colors and table as the other images of this craft.
+
+bracelet-tresse-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Three-strand braided bracelet": hands braiding three yarn strands. Keep the same materials, colors and table as the other images of this craft.
+
+bracelet-tresse-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Three-strand braided bracelet": hands tying a knot at the end of a braided bracelet. Keep the same materials, colors and table as the other images of this craft.
+
+==== Bracelet prénom en perles (bracelet-prenom) ====
+
+bracelet-prenom-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Name bead bracelet": a pastel bead bracelet with a few white letter beads turned sideways so no letters are readable, resting on a wooden table
+
+bracelet-prenom-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Name bead bracelet": white letter beads in a small dish, seen from the side so no letters are readable, hands picking one. Keep the same materials, colors and table as the other images of this craft.
+
+bracelet-prenom-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Name bead bracelet": hands cutting a piece of elastic cord. Keep the same materials, colors and table as the other images of this craft.
+
+bracelet-prenom-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Name bead bracelet": hands threading pastel beads onto elastic cord. Keep the same materials, colors and table as the other images of this craft.
+
+bracelet-prenom-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Name bead bracelet": hands tying a double knot on a finished bead bracelet. Keep the same materials, colors and table as the other images of this craft.
+
+==== Collier de perles en papier (perles-papier) ====
+
+perles-papier-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Paper bead necklace": a necklace of rolled paper beads in plain pastel colors, displayed on a linen cloth
+
+perles-papier-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Paper bead necklace": hands cutting long thin triangles from plain pastel colored paper. Keep the same materials, colors and table as the other images of this craft.
+
+perles-papier-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Paper bead necklace": hands rolling a plain paper triangle around a toothpick. Keep the same materials, colors and table as the other images of this craft.
+
+perles-papier-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Paper bead necklace": hands gluing the tip of a rolled paper bead. Keep the same materials, colors and table as the other images of this craft.
+
+perles-papier-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Paper bead necklace": hands threading rolled paper beads onto string. Keep the same materials, colors and table as the other images of this craft.
+
+==== Porte-clé scoubidou (scoubidou) ====
+
+scoubidou-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Boondoggle keychain": a square-woven plastic lacing keychain in mint and lavender attached to a backpack zipper
+
+scoubidou-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Boondoggle keychain": hands crossing two folded plastic lacing cords through a key ring. Keep the same materials, colors and table as the other images of this craft.
+
+scoubidou-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Boondoggle keychain": hands folding four strands into interlocking loops. Keep the same materials, colors and table as the other images of this craft.
+
+scoubidou-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Boondoggle keychain": hands pulling the strands tight to form the first square. Keep the same materials, colors and table as the other images of this craft.
+
+scoubidou-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Boondoggle keychain": a half-finished square scoubidou weave in hands. Keep the same materials, colors and table as the other images of this craft.
+
+==== Trousse roulée en feutrine (trousse-roulee) ====
+
+trousse-roulee-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Felt pencil roll": an open felt pencil roll in sage green with colored pencils tucked in pockets and a peach ribbon tie
+
+trousse-roulee-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Felt pencil roll": hands cutting a large rectangle of sage green felt. Keep the same materials, colors and table as the other images of this craft.
+
+trousse-roulee-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Felt pencil roll": hands gluing a felt strip along the bottom of the rectangle. Keep the same materials, colors and table as the other images of this craft.
+
+trousse-roulee-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Felt pencil roll": hands drawing pocket lines with a ruler on the felt strip. Keep the same materials, colors and table as the other images of this craft.
+
+trousse-roulee-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Felt pencil roll": hands tying the ribbon around a rolled felt pencil case. Keep the same materials, colors and table as the other images of this craft.
+
+==== Porte-clé cœur en feutrine (porte-cle-coeur) ====
+
+porte-cle-coeur-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Felt heart keychain": a small stuffed felt heart keychain in coral with visible white running stitches, hanging from a school bag
+
+porte-cle-coeur-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Felt heart keychain": hands cutting two coral felt hearts. Keep the same materials, colors and table as the other images of this craft.
+
+porte-cle-coeur-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Felt heart keychain": hands sewing a running stitch around two felt hearts with a blunt needle. Keep the same materials, colors and table as the other images of this craft.
+
+porte-cle-coeur-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Felt heart keychain": hands stuffing small felt scraps into the heart. Keep the same materials, colors and table as the other images of this craft.
+
+porte-cle-coeur-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Felt heart keychain": hands attaching a metal key ring to a felt heart. Keep the same materials, colors and table as the other images of this craft.
+
+==== Barrette fleurie (barrette-fleurie) ====
+
+barrette-fleurie-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Flower hair clip": a hair clip decorated with three small felt flowers in pastel colors with button centers
+
+barrette-fleurie-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Flower hair clip": hands cutting small flower shapes from pastel felt. Keep the same materials, colors and table as the other images of this craft.
+
+barrette-fleurie-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Flower hair clip": hands gluing a tiny button in the center of a felt flower. Keep the same materials, colors and table as the other images of this craft.
+
+barrette-fleurie-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Flower hair clip": three felt flowers arranged on a blank metal hair clip. Keep the same materials, colors and table as the other images of this craft.
+
+barrette-fleurie-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Flower hair clip": adult and child hands gluing felt flowers onto the hair clip. Keep the same materials, colors and table as the other images of this craft.
+
+==== Sac en tissu décoré (sac-decore) ====
+
+sac-decore-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Decorated tote bag": a natural cotton tote bag decorated with hand-drawn pastel flowers and a sun with rays, hanging on a chair
+
+sac-decore-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Decorated tote bag": hands sliding a piece of cardboard inside a plain cotton tote bag. Keep the same materials, colors and table as the other images of this craft.
+
+sac-decore-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Decorated tote bag": hands sketching flowers lightly in pencil on the tote bag. Keep the same materials, colors and table as the other images of this craft.
+
+sac-decore-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Decorated tote bag": hands coloring the design with fabric markers. Keep the same materials, colors and table as the other images of this craft.
+
+sac-decore-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Decorated tote bag": adult hands ironing the decorated tote bag under a cloth. Keep the same materials, colors and table as the other images of this craft.
+
+==== Galets peints (galets-peints) ====
+
+galets-peints-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Painted pebbles": smooth pebbles painted as a ladybug, a heart and a little cactus, arranged in a terracotta plant pot
+
+galets-peints-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Painted pebbles": hands washing smooth grey pebbles in a bowl of water. Keep the same materials, colors and table as the other images of this craft.
+
+galets-peints-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Painted pebbles": hands painting a pebble with a coral background color. Keep the same materials, colors and table as the other images of this craft.
+
+galets-peints-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Painted pebbles": hands adding small dots with a fine brush on a painted pebble. Keep the same materials, colors and table as the other images of this craft.
+
+galets-peints-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Painted pebbles": hands placing painted pebbles into a terracotta plant pot. Keep the same materials, colors and table as the other images of this craft.
+
+==== Pot de fleurs peint (pot-peint) ====
+
+pot-peint-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Painted flower pot": a terracotta pot painted lavender with white dots and little flowers, with a seedling sprouting on a sunny windowsill
+
+pot-peint-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Painted flower pot": hands wiping a terracotta pot with a cloth. Keep the same materials, colors and table as the other images of this craft.
+
+pot-peint-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Painted flower pot": hands painting a terracotta pot lavender with a wide brush. Keep the same materials, colors and table as the other images of this craft.
+
+pot-peint-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Painted flower pot": hands adding white dots on the painted pot with the end of a brush. Keep the same materials, colors and table as the other images of this craft.
+
+pot-peint-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Painted flower pot": hands sowing seeds into soil in the decorated pot. Keep the same materials, colors and table as the other images of this craft.
+
+==== Bocal lumineux (bocal-lumineux) ====
+
+bocal-lumineux-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Glowing jar": a glass jar covered in overlapping pastel tissue paper glowing from an LED tea light inside, evening light
+
+bocal-lumineux-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Glowing jar": hands tearing pastel tissue paper into small pieces. Keep the same materials, colors and table as the other images of this craft.
+
+bocal-lumineux-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Glowing jar": hands brushing diluted glue onto a glass jar. Keep the same materials, colors and table as the other images of this craft.
+
+bocal-lumineux-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Glowing jar": hands layering tissue paper pieces on the jar. Keep the same materials, colors and table as the other images of this craft.
+
+bocal-lumineux-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Glowing jar": an LED tea light being placed inside a tissue-paper jar. Keep the same materials, colors and table as the other images of this craft.
+
+==== Attrape-rêves en assiette (attrape-reves) ====
+
+attrape-reves-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Paper plate dreamcatcher": a paper plate dreamcatcher with a lavender yarn web, wooden beads and soft feathers hanging above a bed
+
+attrape-reves-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Paper plate dreamcatcher": hands cutting the center out of a paper plate. Keep the same materials, colors and table as the other images of this craft.
+
+attrape-reves-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Paper plate dreamcatcher": hands punching holes around a paper plate ring. Keep the same materials, colors and table as the other images of this craft.
+
+attrape-reves-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Paper plate dreamcatcher": hands weaving lavender yarn across the ring and adding a bead. Keep the same materials, colors and table as the other images of this craft.
+
+attrape-reves-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Paper plate dreamcatcher": hands tying feathers to yarn strands under the dreamcatcher. Keep the same materials, colors and table as the other images of this craft.
+
+==== Poussin pompon (poussin-pompon) ====
+
+poussin-pompon-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Pom-pom chick": a fluffy yellow yarn pom-pom chick with an orange felt beak and feet, sitting in a little nest of paper straw
+
+poussin-pompon-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Pom-pom chick": hands wrapping yellow yarn around two cardboard rings. Keep the same materials, colors and table as the other images of this craft.
+
+poussin-pompon-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Pom-pom chick": hands cutting the yarn between the cardboard rings. Keep the same materials, colors and table as the other images of this craft.
+
+poussin-pompon-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Pom-pom chick": hands trimming a yellow pom-pom with scissors. Keep the same materials, colors and table as the other images of this craft.
+
+poussin-pompon-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Pom-pom chick": hands gluing a small orange felt beak onto a yellow pom-pom. Keep the same materials, colors and table as the other images of this craft.
+
+==== Petits monstres pompons (monstres-pompons) ====
+
+monstres-pompons-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Pom-pom monsters": three funny fluffy yarn pom-pom monsters in mint, lavender and coral with felt eyes and horns on a desk
+
+monstres-pompons-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Pom-pom monsters": hands making a mint yarn pom-pom with cardboard rings. Keep the same materials, colors and table as the other images of this craft.
+
+monstres-pompons-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Pom-pom monsters": hands trimming a pom-pom leaving a few longer strands. Keep the same materials, colors and table as the other images of this craft.
+
+monstres-pompons-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Pom-pom monsters": small felt eyes, mouths and horns cut out on the table. Keep the same materials, colors and table as the other images of this craft.
+
+monstres-pompons-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Pom-pom monsters": hands gluing felt eyes onto a fluffy pom-pom monster. Keep the same materials, colors and table as the other images of this craft.
+
+==== Mangeoire à oiseaux (mangeoire-oiseaux) ====
+
+mangeoire-oiseaux-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Bird feeder": a cardboard tube bird feeder covered in seeds hanging from a winter tree branch with a small robin nearby
+
+mangeoire-oiseaux-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Bird feeder": hands threading a string through a cardboard tube. Keep the same materials, colors and table as the other images of this craft.
+
+mangeoire-oiseaux-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Bird feeder": hands spreading vegetable fat on a cardboard tube with a spoon. Keep the same materials, colors and table as the other images of this craft.
+
+mangeoire-oiseaux-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Bird feeder": hands rolling the greased tube in a tray of birdseed. Keep the same materials, colors and table as the other images of this craft.
+
+mangeoire-oiseaux-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Bird feeder": hands hanging a seed-covered feeder on a tree branch. Keep the same materials, colors and table as the other images of this craft.
+
+==== Pinces à linge décorées (pinces-decorees) ====
+
+pinces-decorees-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Decorated clothespins": wooden clothespins covered in pastel patterned paper holding small photos and drawings on a string across a wall
+
+pinces-decorees-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Decorated clothespins": hands cutting narrow strips of patterned paper. Keep the same materials, colors and table as the other images of this craft.
+
+pinces-decorees-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Decorated clothespins": hands gluing a paper strip on top of a wooden clothespin. Keep the same materials, colors and table as the other images of this craft.
+
+pinces-decorees-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Decorated clothespins": hands drawing tiny hearts on decorated clothespins. Keep the same materials, colors and table as the other images of this craft.
+
+pinces-decorees-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Decorated clothespins": hands clipping a drawing onto a string with a decorated clothespin. Keep the same materials, colors and table as the other images of this craft.
+
+==== Bracelet de boutons (bracelet-boutons) ====
+
+bracelet-boutons-resultat.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Finished craft "Button bracelet": a colorful bracelet made of stacked pastel buttons on elastic cord, resting next to a small dish of buttons
+
+bracelet-boutons-etape-1.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 1 of 4 of the craft "Button bracelet": hands sorting colorful buttons by color in small dishes. Keep the same materials, colors and table as the other images of this craft.
+
+bracelet-boutons-etape-2.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 2 of 4 of the craft "Button bracelet": hands cutting two pieces of elastic cord. Keep the same materials, colors and table as the other images of this craft.
+
+bracelet-boutons-etape-3.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 3 of 4 of the craft "Button bracelet": hands threading elastic cords through the holes of a button. Keep the same materials, colors and table as the other images of this craft.
+
+bracelet-boutons-etape-4.png
+Photorealistic photo for a children's craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field. Step 4 of 4 of the craft "Button bracelet": hands tying the elastic cords of a finished button bracelet. Keep the same materials, colors and table as the other images of this craft.

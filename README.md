@@ -35,11 +35,22 @@ Puis ouvrir `http://127.0.0.1:4174/`. L’ouverture directe de `index.html` fonc
 - [Recherche UX](./product-ux.md) — cible, besoin et parcours.
 - [Validation UX — mission 02](./mission-02-validation.md) — retour communiqué après les scénarios A à E.
 
+## Images générées par l’IA
+
+Chaque création a un prompt (en anglais) pour la photo du résultat et un par étape. Ils sont dans `creations.js` (`promptImage`, `promptsEtapes`) et rassemblés dans `outils/prompts-images.txt`.
+
+1. Générer les images avec l’outil d’IA de ton choix (format paysage 4:3 si possible), en gardant une même conversation pour toutes les images d’une création.
+2. Les enregistrer dans `images-a-importer/` avec le nom indiqué : `id-resultat.png`, `id-etape-1.png`, `id-etape-2.png`…
+3. Lancer `node .serve.js`, ouvrir `http://127.0.0.1:4173/outils/importer-images.html` dans Chrome ou Edge, choisir le dossier du projet, puis « Importer les images ». L’outil recadre en 4:3, convertit en WebP 1200 × 900, range dans `assets/creations/<id>/` et met à jour `creations.js`. Il peut aussi télécharger la liste des prompts encore manquants.
+4. Changer l’identifiant `CACHE` dans `sw.js`.
+
+Tant qu’une image manque, l’application affiche une vignette pastel avec l’icône du type de création. Les images de création sont mises en cache à la première consultation (elles ne sont pas toutes téléchargées à l’installation).
+
 ## Ajouter une création ou planifier un jour
 
 1. Ouvrir `creations.js` et copier un bloc de la liste `creations`.
 2. Lui donner un `id` unique (minuscules, chiffres, tirets), remplir le texte français, puis la partie `en`.
-3. Ajouter la photo dans `assets/` (WebP 1200 × 900 conseillé) et l’ajouter à la liste `FILES` de `sw.js`.
+3. Écrire un prompt pour la photo du résultat (`promptImage`) et un par étape (`promptsEtapes`), puis importer les images avec l’outil (section précédente).
 4. Dans `calendrier`, associer des dates `"AAAA-MM-JJ"` à cet `id`. Un jour absent du calendrier reçoit une création par rotation.
 5. Changer l’identifiant `CACHE` dans `sw.js`, pour que les téléphones proposent la mise à jour.
 
@@ -48,7 +59,8 @@ Une fiche retirée ne casse rien : les favoris, la progression et les imports qu
 ## Structure
 
 - `index.html` contient les écrans, styles et comportements du prototype.
-- `creations.js` contient les fiches (français et anglais) et le calendrier de la création du jour. Son en-tête explique comment ajouter une création ou planifier un jour.
+- `creations.js` contient les 60 fiches (français et anglais, prompts d’images) et le calendrier de la création du jour. Son en-tête explique comment ajouter une création ou planifier un jour.
+- `outils/importer-images.html` importe les images générées; `outils/prompts-images.txt` liste tous les prompts. `images-a-importer/` (non versionné) reçoit les images à importer.
 - `assets/` contient les photos de démonstration en WebP.
 - `assets/icons/` contient les icônes PNG tirées de l’illustration choisie par Lucie (`assets/icons/source/icone-lucie-512.png`) : 192 et 512 px à coins transparents, versions « maskable » à fond plein pour Android, et `apple-touch-icon.png` (180 px, iPhone/iPad). `favicon.ico` est à la racine. Régénérer ces tailles depuis la source si l’icône change.
 - `manifest.webmanifest` décrit l’installation de l’application.

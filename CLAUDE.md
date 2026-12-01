@@ -19,7 +19,7 @@ Respecter la palette Soft Creative définie dans `systeme-ui.md` : prune douce `
 
 - Prototype statique, sans framework, dépendance npm ou compilation.
 - `index.html` contient le CSS et le JavaScript de l’application. Les fiches (en français, avec leur partie anglaise `en`) et le calendrier de la création du jour sont dans `creations.js` (`window.FABRIQUE_CONTENU`), chargé avant le script; les champs y sont en français (`titre`, `duree`, `etapes`…) et convertis au chargement. Le vocabulaire commun (types, difficultés, matériel) reste traduit dans `index.html`.
-- Images locales dans `assets/`; les images de projet sont des visuels de démonstration, à valider avec les tutoriels réels avant publication.
+- Images locales dans `assets/`; les images des 8 premières créations sont des visuels de démonstration. Les autres images (résultat et étapes) sont générées par David avec une IA à partir des prompts de `creations.js`, puis importées dans `assets/creations/<id>/` avec `outils/importer-images.html`. Les valider avec les tutoriels réels avant publication.
 - Le serveur `serve.js` sert uniquement des fichiers statiques en boucle locale. Il n’y a pas d’API ni de serveur de données.
 - `sw.js` contient la liste des ressources mises en cache. Mettre à jour son identifiant de cache et ses ressources quand les fichiers hors ligne changent : la page affiche alors « Mettre à jour ».
 - L’icône est l’illustration choisie par Lucie (`assets/icons/source/icone-lucie-512.png`); ne pas la redessiner.

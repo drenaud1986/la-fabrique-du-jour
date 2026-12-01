@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Importer les images — La Fabrique du Jour</title>
+  <style>
+    :root { --plum:#49384F; --oat:#FFF8F1; --lilac:#E8DDF7; --peach:#FFD8C8; --sage:#DDEBDD; --ink:#352F38; --muted:#5C5660; --line:#E7DEE8 }
+    * { box-sizing:border-box }
+    body { margin:0; background:var(--oat); color:var(--ink); font:16px/1.5 "Trebuchet MS", system-ui, sans-serif }
+    main { max-width:760px; margin:auto; padding:2rem 1.25rem 4rem }
+    h1 { color:var(--plum); font-size:1.7rem; margin:0 0 .3rem }
+    h2 { color:var(--plum); font-size:1.15rem; margin:0 0 .5rem }
+    section { background:#fff; border:1px solid var(--line); border-radius:22px; padding:1.1rem 1.2rem; margin:1rem 0 }
+    button { min-height:44px; border:1px solid var(--line); border-radius:999px; background:#fff; color:var(--plum); font:inherit; font-weight:700; padding:.55rem 1.1rem; cursor:pointer }
+    button.primary { background:var(--plum); border-color:var(--plum); color:#fff }
+    button:disabled { opacity:.5; cursor:not-allowed }
+    button:focus-visible { outline:3px solid var(--plum); outline-offset:2px }
+    .muted { color:var(--muted); font-size:.92rem }
+    .row { display:flex; gap:.6rem; flex-wrap:wrap; align-items:center }
+    code { background:var(--lilac); border-radius:6px; padding:.05rem .35rem; font-size:.9em }
+    ol { padding-left:1.3rem }
+    #log { list-style:none; padding:0; margin:.5rem 0 0; max-height:320px; overflow:auto; font-size:.9rem }
+    #log li { padding:.3rem .5rem; border-bottom:1px solid var(--line) }
+    #log li.ok::before { content:"✓ "; color:#356B4D; font-weight:700 }
+    #log li.skip::before { content:"• "; color:#77521D; font-weight:700 }
+    #log li.error::before { content:"✗ "; color:#9C3D48; font-weight:700 }
+    .notice { border-left:4px solid #D98870; background:#FFF0EB; border-radius:0 14px 14px 0; padding:.7rem .9rem }
+    .stats { display:flex; gap:1rem; flex-wrap:wrap; margin:.4rem 0 .8rem }
+    .stats span { background:var(--sage); border-radius:999px; padding:.25rem .8rem; font-size:.92rem }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Importer les images</h1>
+  <p class="muted">Outil local pour David : il range les images générées par l’IA dans l’application. Il fonctionne dans Chrome ou Edge sur ordinateur, ouvert depuis le serveur local (<code>node serve.js</code>, puis <code>http://127.0.0.1:4173/outils/importer-images.html</code>).</p>
+
+  <section>
+    <h2>Comment faire</h2>
+    <ol>
+      <li>Clique sur « Ouvrir le dossier du projet » et choisis le dossier <code>La Fabrique du Jour</code>.</li>
+      <li>Télécharge la liste des prompts et génère les images avec ton outil d’IA (format paysage 4:3 si possible).</li>
+      <li>Enregistre chaque image dans le dossier <code>images-a-importer</code> avec le nom indiqué dans la liste : <code>id-resultat.png</code> pour la photo du résultat, <code>id-etape-1.png</code>, <code>id-etape-2.png</code>… pour les étapes (PNG, JPG ou WebP).</li>
+      <li>Clique sur « Importer les images » : elles sont recadrées en 4:3, converties en WebP 1200 × 900, rangées dans <code>assets/creations/</code> et ajoutées à <code>creations.js</code>. Les originaux vont dans <code>images-a-importer/importees</code>.</li>
+      <li>Change l’identifiant <code>CACHE</code> dans <code>sw.js</code> pour que les téléphones reçoivent les nouvelles images.</li>
+    </ol>
+    <p class="notice" id="support" hidden>Ce navigateur ne permet pas d’écrire dans un dossier. Ouvre cette page dans Chrome ou Edge sur ordinateur.</p>
+  </section>
+
+  <section>
+    <h2>1. Dossier du projet</h2>
+    <div class="row"><button class="primary" id="open">Ouvrir le dossier du projet</button><span class="muted" id="folder">Aucun dossier choisi.</span></div>
+    <div class="stats" id="stats" hidden></div>
+  </section>
+
+  <section>
+    <h2>2. Prompts des images à générer</h2>
+    <p class="muted">La liste contient seulement les images qui manquent encore, avec leur nom de fichier et leur prompt en anglais. Pour une création, garde la même conversation avec l’IA : les étapes se ressembleront davantage.</p>
+    <div class="row"><button id="prompts" disabled>Télécharger la liste des prompts</button></div>
+  </section>
+
+  <section>
+    <h2>3. Importer</h2>
+    <div class="row"><button class="primary" id="import" disabled>Importer les images</button><span class="muted" id="summary"></span></div>
+    <ul id="log" aria-live="polite"></ul>
+  </section>
+</main>
+<script>
+  // Style commun à toutes les images : proche des photos de démonstration actuelles.
+  const STYLE='Photorealistic photo for a children\'s craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field.';
+  const MARKER='window.FABRIQUE_CONTENU = ';
+  const SIZE={width:1200,height:900};
+  let root=null, header='', data=null;
+  const $=s=>document.querySelector(s);
+  const log=(text,kind='ok')=>{const li=document.createElement('li');li.className=kind;li.textContent=text;$('#log').append(li)};
+
+  if(!('showDirectoryPicker' in window)){$('#support').hidden=false;$('#open').disabled=true}
+
+  async function readContent(){
+    const file=await (await root.getFileHandle('creations.js')).getFile();const text=await file.text();
+    const at=text.indexOf(MARKER);if(at<0)throw new Error('creations.js ne contient pas window.FABRIQUE_CONTENU');
+    header=text.slice(0,at);data=JSON.parse(text.slice(at+MARKER.length).trim().replace(/;\s*$/,''));
+  }
+  async function writeContent(){
+    const handle=await root.getFileHandle('creations.js');const writable=await handle.createWritable();
+    await writable.write(header+MARKER+JSON.stringify(data,null,2)+';\n');await writable.close();
+  }
+  function missing(){
+    const list=[];
+    for(const c of data.creations){
+      if(!c.image)list.push({c,name:`${c.id}-resultat`,prompt:`${STYLE} Finished craft "${c.en?.titre||c.titre}": ${c.promptImage||c.en?.description||''}`});
+      (c.promptsEtapes||[]).forEach((scene,i)=>{if(!(c.imagesEtapes||[])[i])list.push({c,name:`${c.id}-etape-${i+1}`,prompt:`${STYLE} Step ${i+1} of ${c.etapes.length} of the craft "${c.en?.titre||c.titre}": ${scene}. Keep the same materials, colors and table as the other images of this craft.`})});
+    }
+    return list;
+  }
+  function showStats(){
+    const total=data.creations.reduce((n,c)=>n+1+c.etapes.length,0),todo=missing().length;
+    $('#stats').innerHTML='';[[`${data.creations.length} créations`],[`${total-todo} images en place`],[`${todo} images à générer`]].forEach(([t])=>{const s=document.createElement('span');s.textContent=t;$('#stats').append(s)});
+    $('#stats').hidden=false;$('#prompts').disabled=false;$('#import').disabled=false;
+  }
+
+  $('#open').addEventListener('click',async()=>{
+    try{const dir=await window.showDirectoryPicker({id:'fabrique-du-jour',mode:'readwrite'});
+      try{await dir.getFileHandle('creations.js')}catch{$('#folder').textContent='Ce dossier ne contient pas creations.js : choisis le dossier du projet.';return}
+      root=dir;await readContent();$('#folder').textContent=`Dossier : ${dir.name}`;await root.getDirectoryHandle('images-a-importer',{create:true});showStats();
+    }catch(error){if(error.name!=='AbortError')$('#folder').textContent=`Impossible d’ouvrir le dossier : ${error.message}`}
+  });
+
+  $('#prompts').addEventListener('click',()=>{
+    const groups=new Map();for(const item of missing()){if(!groups.has(item.c.id))groups.set(item.c.id,[]);groups.get(item.c.id).push(item)}
+    let text=`La Fabrique du Jour — images à générer (${new Date().toLocaleDateString('fr-FR')})\nEnregistrer chaque image dans images-a-importer avec le nom indiqué (extension .png, .jpg ou .webp).\n`;
+    for(const [id,items] of groups){const c=items[0].c;text+=`\n==== ${c.titre} (${id}) ====\n`;for(const item of items)text+=`\n${item.name}.png\n${item.prompt}\n`}
+    const url=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='prompts-images.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+  });
+
+  async function toWebp(file){
+    const bitmap=await createImageBitmap(file);const scale=Math.max(SIZE.width/bitmap.width,SIZE.height/bitmap.height);
+    const canvas=document.createElement('canvas');canvas.width=SIZE.width;canvas.height=SIZE.height;const ctx=canvas.getContext('2d');ctx.imageSmoothingQuality='high';
+    const w=bitmap.width*scale,h=bitmap.height*scale;ctx.drawImage(bitmap,(SIZE.width-w)/2,(SIZE.height-h)/2,w,h);bitmap.close?.();
+    const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/webp',.82));if(!blob||blob.type!=='image/webp')throw new Error('conversion WebP indisponible dans ce navigateur');return blob;
+  }
+  async function writeFile(dir,name,blob){const handle=await dir.getFileHandle(name,{create:true});const w=await handle.createWritable();await w.write(blob);await w.close()}
+
+  $('#import').addEventListener('click',async()=>{
+    $('#import').disabled=true;$('#log').innerHTML='';let done=0,skipped=0,failed=0;
+    try{
+      await readContent();
+      const inbox=await root.getDirectoryHandle('images-a-importer',{create:true}),archive=await inbox.getDirectoryHandle('importees',{create:true});
+      const assets=await root.getDirectoryHandle('assets',{create:true}),folder=await assets.getDirectoryHandle('creations',{create:true});
+      // La liste est lue en entier avant de déplacer quoi que ce soit.
+      const entries=[];for await (const entry of inbox.entries())entries.push(entry);
+      const imported=[];
+      for(const [name,handle] of entries){
+        if(handle.kind!=='file')continue;
+        const match=name.match(/^([a-z0-9-]+)-(resultat|etape-([1-9]\d?))\.(png|jpe?g|webp)$/i);
+        if(!match){log(`${name} : nom non reconnu (attendu id-resultat.png ou id-etape-1.png)`,'skip');skipped++;continue}
+        const c=data.creations.find(x=>x.id===match[1].toLowerCase());
+        if(!c){log(`${name} : aucune création avec l’id « ${match[1]} »`,'skip');skipped++;continue}
+        const isStep=match[3]!==undefined,step=isStep?+match[3]:0;
+        if(isStep&&step>c.etapes.length){log(`${name} : « ${c.titre} » a ${c.etapes.length} étapes`,'skip');skipped++;continue}
+        try{
+          const blob=await toWebp(await handle.getFile());const dir=await folder.getDirectoryHandle(c.id,{create:true});const target=isStep?`etape-${step}.webp`:'resultat.webp';
+          await writeFile(dir,target,blob);const path=`assets/creations/${c.id}/${target}`;
+          if(isStep){c.imagesEtapes=Array.isArray(c.imagesEtapes)?c.imagesEtapes:[];while(c.imagesEtapes.length<c.etapes.length)c.imagesEtapes.push('');c.imagesEtapes[step-1]=path}else c.image=path;
+          imported.push([name,handle]);log(`${name} → ${path} (${Math.round(blob.size/1024)} Ko)`);done++;
+        }catch(error){log(`${name} : ${error.message}`,'error');failed++}
+      }
+      // creations.js est écrit d'abord; les originaux ne sont archivés qu'ensuite (en cas d'échec, ils restent pour un nouvel essai).
+      if(done){
+        await writeContent();
+        for(const [name,handle] of imported){try{await writeFile(archive,name,await handle.getFile());await inbox.removeEntry(name)}catch(error){log(`${name} : importée, mais non archivée (${error.message})`,'skip')}}
+      }
+      $('#summary').textContent=`${done} importée(s), ${skipped} ignorée(s), ${failed} en erreur.${done?' Pense à changer CACHE dans sw.js.':''}`;
+      showStats();
+    }catch(error){log(`Import interrompu : ${error.message}`,'error')}
+    $('#import').disabled=false;
+  });
+</script>
+</body>
+</html>

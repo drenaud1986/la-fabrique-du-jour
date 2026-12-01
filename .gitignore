@@ -8,3 +8,6 @@ Desktop.ini
 
 # Réglages locaux de Claude Code
 .claude/settings.local.json
+
+# Images générées en attente d’import (lourdes, non versionnées)
+images-a-importer/

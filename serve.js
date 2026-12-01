@@ -45,7 +45,7 @@ const server = http.createServer((req, res) => {
     res.writeHead(200, {
       'Content-Type': mime[path.extname(file).toLowerCase()] || 'application/octet-stream',
       'Content-Length': stat.size,
-      'Cache-Control': file.endsWith('index.html') || file.endsWith('sw.js') ? 'no-cache' : 'public, max-age=3600',
+      'Cache-Control': file.endsWith('index.html') || file.endsWith('sw.js') || file.endsWith('creations.js') ? 'no-cache' : 'public, max-age=3600',
       'X-Content-Type-Options': 'nosniff'
     });
     if (req.method === 'HEAD') return res.end();

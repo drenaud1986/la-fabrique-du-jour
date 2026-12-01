@@ -42,13 +42,21 @@ Le projet est au stade du prototype haute fidélité navigable. La recherche et 
 - Favoris, progression, collections et imports tolèrent une fiche retirée du contenu.
 - Service worker `v10` (ajout de `creations.js`).
 
+## Contenu — 60 créations (1er décembre 2026)
+
+- 52 nouvelles fiches (papier, déco, modelage, bijoux, accessoires) avec version anglaise et consignes de sécurité.
+- Calendrier planifié du 24 novembre 2026 au 30 novembre 2027 : saisons respectées (Noël, Saint-Valentin, Pâques, fête des mères et des pères, Halloween, automne), aucune création répétée à moins de 30 jours d’intervalle hors dates fixes.
+- Une image par étape dans le tutoriel quand elle existe; vignette pastel par type en attendant.
+- Prompts d’images pour chaque résultat et chaque étape; outil local `outils/importer-images.html` pour convertir et brancher les images générées.
+- Service worker `v11` : images de création mises en cache à l’usage; les outils locaux ne passent pas par le cache.
+
 ## Limites du prototype
 
 - Toutes les données restent dans le navigateur. Effacer ses données de site peut supprimer le carnet et les réglages.
 - Le transfert demande d’exporter un fichier JSON sur le premier téléphone puis de l’importer sur le second; il n’y a pas de synchronisation cloud.
 - Le formulaire de retour ne contacte pas directement le créateur : il ouvre le partage du téléphone ou télécharge un fichier texte.
 - Le bouton Installer dépend de l’événement d’installation envoyé par le navigateur (Chrome, Edge, Android). Sur iPhone/iPad, qui n’envoie pas cet événement, les Réglages affichent une aide pas à pas « Partager → Sur l’écran d’accueil ». L’ouverture directe du fichier HTML ne fournit pas cette fonction; utiliser le site en ligne HTTPS ou le serveur localhost.
-- Le calendrier éditorial (`creations.js`) couvre du 24 novembre 2026 au 28 février 2027 avec les huit fiches de démonstration; au-delà, une rotation prend le relais. Il faut maintenant constituer un vrai stock de créations testées (30 à 60 conseillées) et les planifier.
+- Les 52 nouvelles fiches sont rédigées mais pas encore testées en vrai : les faire avec Lucie avant publication et ajuster durées, difficultés et étapes. Leurs images (296 au total, dont les étapes des 8 premières créations) restent à générer puis importer.
 - Les photos sont des images de maquette. Les associer à des réalisations et étapes réellement vérifiées avant une diffusion.
 - L’interface anglaise est une traduction de démonstration. La relire avec un locuteur anglophone avant publication.
 

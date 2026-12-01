@@ -1,6 +1,6 @@
 // Service worker de La Fabrique du Jour.
 // Changer CACHE à chaque modification des fichiers hors ligne : la page proposera alors la mise à jour.
-const CACHE='fabrique-jour-ui-v10';
+const CACHE='fabrique-jour-ui-v11';
 const FILES=['./','./index.html','./manifest.webmanifest','./creations.js','./favicon.ico','./assets/icons/icon-192.png','./assets/icons/icon-512.png','./assets/icons/icon-maskable-192.png','./assets/icons/icon-maskable-512.png','./assets/icons/apple-touch-icon.png','./assets/creation-argile.webp','./assets/creation-feutrine.webp','./assets/creation-marque-page.webp','./assets/creation-bracelet.webp','./assets/creation-fleurs-papier.webp','./assets/creation-carte-pop-up.webp','./assets/creation-boite-origami.webp','./assets/creation-pompon.webp','./assets/materiel-atelier.webp'];
 
 // La nouvelle version s'installe en arrière-plan, puis attend que la personne choisisse « Mettre à jour ».
@@ -13,6 +13,8 @@ self.addEventListener('fetch',event=>{
   if(request.method!=='GET')return;
   const url=new URL(request.url);
   if(url.origin!==self.location.origin)return;
+  // Outils locaux (outils/…) : jamais servis depuis le cache de l'application.
+  if(url.pathname.includes('/outils/'))return;
   if(request.mode==='navigate'){
     // Page : version en cache d'abord (démarrage rapide, hors ligne), sinon réseau.
     event.respondWith(caches.match('./index.html').then(hit=>hit||fetch(request)).catch(()=>caches.match('./index.html')));

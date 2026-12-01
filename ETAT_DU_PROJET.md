@@ -34,13 +34,21 @@ Le projet est au stade du prototype haute fidélité navigable. La recherche et 
 - Service worker `v9` : cache d’abord, page servie depuis le cache hors ligne, plus de page HTML renvoyée à la place d’une image manquante, bandeau « Mettre à jour / Plus tard ».
 - Correction d’un défaut présent depuis l’état initial : 14 boutons sans valeur (Étape suivante, Précédente, J’ai terminé, Garder dans mon carnet, Pas maintenant, Reprendre, retours, filtres…) ne réagissaient pas.
 
+## En-tête et contenu — étape 3 (1er décembre 2026)
+
+- En-tête : logo de Lucie à gauche, boutons ronds icône seule pour Réglages et Favoris; la photo d’une carte activité ouvre aussi la fiche.
+- Fiches déplacées dans `creations.js` (français, anglais et calendrier), avec contrôle des fiches incomplètes et message si le contenu ne se charge pas.
+- Création du jour choisie par le calendrier, avec rotation si la date n’est pas planifiée; les jours déjà affichés sont inchangés.
+- Favoris, progression, collections et imports tolèrent une fiche retirée du contenu.
+- Service worker `v10` (ajout de `creations.js`).
+
 ## Limites du prototype
 
 - Toutes les données restent dans le navigateur. Effacer ses données de site peut supprimer le carnet et les réglages.
 - Le transfert demande d’exporter un fichier JSON sur le premier téléphone puis de l’importer sur le second; il n’y a pas de synchronisation cloud.
 - Le formulaire de retour ne contacte pas directement le créateur : il ouvre le partage du téléphone ou télécharge un fichier texte.
 - Le bouton Installer dépend de l’événement d’installation envoyé par le navigateur (Chrome, Edge, Android). Sur iPhone/iPad, qui n’envoie pas cet événement, les Réglages affichent une aide pas à pas « Partager → Sur l’écran d’accueil ». L’ouverture directe du fichier HTML ne fournit pas cette fonction; utiliser le site en ligne HTTPS ou le serveur localhost.
-- La sélection de la création du jour boucle sur huit projets de démonstration; ce n’est pas un calendrier éditorial.
+- Le calendrier éditorial (`creations.js`) couvre du 24 novembre 2026 au 28 février 2027 avec les huit fiches de démonstration; au-delà, une rotation prend le relais. Il faut maintenant constituer un vrai stock de créations testées (30 à 60 conseillées) et les planifier.
 - Les photos sont des images de maquette. Les associer à des réalisations et étapes réellement vérifiées avant une diffusion.
 - L’interface anglaise est une traduction de démonstration. La relire avec un locuteur anglophone avant publication.
 

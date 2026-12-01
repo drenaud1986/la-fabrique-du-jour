@@ -35,9 +35,20 @@ Puis ouvrir `http://127.0.0.1:4174/`. L’ouverture directe de `index.html` fonc
 - [Recherche UX](./product-ux.md) — cible, besoin et parcours.
 - [Validation UX — mission 02](./mission-02-validation.md) — retour communiqué après les scénarios A à E.
 
+## Ajouter une création ou planifier un jour
+
+1. Ouvrir `creations.js` et copier un bloc de la liste `creations`.
+2. Lui donner un `id` unique (minuscules, chiffres, tirets), remplir le texte français, puis la partie `en`.
+3. Ajouter la photo dans `assets/` (WebP 1200 × 900 conseillé) et l’ajouter à la liste `FILES` de `sw.js`.
+4. Dans `calendrier`, associer des dates `"AAAA-MM-JJ"` à cet `id`. Un jour absent du calendrier reçoit une création par rotation.
+5. Changer l’identifiant `CACHE` dans `sw.js`, pour que les téléphones proposent la mise à jour.
+
+Une fiche retirée ne casse rien : les favoris, la progression et les imports qui la citent sont nettoyés, et les créations déjà gardées dans le carnet restent visibles.
+
 ## Structure
 
 - `index.html` contient les écrans, styles et comportements du prototype.
+- `creations.js` contient les fiches (français et anglais) et le calendrier de la création du jour. Son en-tête explique comment ajouter une création ou planifier un jour.
 - `assets/` contient les photos de démonstration en WebP.
 - `assets/icons/` contient les icônes PNG tirées de l’illustration choisie par Lucie (`assets/icons/source/icone-lucie-512.png`) : 192 et 512 px à coins transparents, versions « maskable » à fond plein pour Android, et `apple-touch-icon.png` (180 px, iPhone/iPad). `favicon.ico` est à la racine. Régénérer ces tailles depuis la source si l’icône change.
 - `manifest.webmanifest` décrit l’installation de l’application.

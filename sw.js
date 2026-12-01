@@ -1,7 +1,7 @@
 // Service worker de La Fabrique du Jour.
 // Changer CACHE à chaque modification des fichiers hors ligne : la page proposera alors la mise à jour.
-const CACHE='fabrique-jour-ui-v9';
-const FILES=['./','./index.html','./manifest.webmanifest','./favicon.ico','./assets/icons/icon-192.png','./assets/icons/icon-512.png','./assets/icons/icon-maskable-192.png','./assets/icons/icon-maskable-512.png','./assets/icons/apple-touch-icon.png','./assets/creation-argile.webp','./assets/creation-feutrine.webp','./assets/creation-marque-page.webp','./assets/creation-bracelet.webp','./assets/creation-fleurs-papier.webp','./assets/creation-carte-pop-up.webp','./assets/creation-boite-origami.webp','./assets/creation-pompon.webp','./assets/materiel-atelier.webp'];
+const CACHE='fabrique-jour-ui-v10';
+const FILES=['./','./index.html','./manifest.webmanifest','./creations.js','./favicon.ico','./assets/icons/icon-192.png','./assets/icons/icon-512.png','./assets/icons/icon-maskable-192.png','./assets/icons/icon-maskable-512.png','./assets/icons/apple-touch-icon.png','./assets/creation-argile.webp','./assets/creation-feutrine.webp','./assets/creation-marque-page.webp','./assets/creation-bracelet.webp','./assets/creation-fleurs-papier.webp','./assets/creation-carte-pop-up.webp','./assets/creation-boite-origami.webp','./assets/creation-pompon.webp','./assets/materiel-atelier.webp'];
 
 // La nouvelle version s'installe en arrière-plan, puis attend que la personne choisisse « Mettre à jour ».
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES))));

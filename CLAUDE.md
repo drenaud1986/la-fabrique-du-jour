@@ -18,7 +18,7 @@ Respecter la palette Soft Creative définie dans `systeme-ui.md` : prune douce `
 ## Architecture actuelle
 
 - Prototype statique, sans framework, dépendance npm ou compilation.
-- `index.html` est actuellement monolithique : CSS et JavaScript sont intégrés dans le fichier; les fiches et projets de démonstration y sont définis.
+- `index.html` contient le CSS et le JavaScript de l’application. Les fiches (en français, avec leur partie anglaise `en`) et le calendrier de la création du jour sont dans `creations.js` (`window.FABRIQUE_CONTENU`), chargé avant le script; les champs y sont en français (`titre`, `duree`, `etapes`…) et convertis au chargement. Le vocabulaire commun (types, difficultés, matériel) reste traduit dans `index.html`.
 - Images locales dans `assets/`; les images de projet sont des visuels de démonstration, à valider avec les tutoriels réels avant publication.
 - Le serveur `serve.js` sert uniquement des fichiers statiques en boucle locale. Il n’y a pas d’API ni de serveur de données.
 - `sw.js` contient la liste des ressources mises en cache. Mettre à jour son identifiant de cache et ses ressources quand les fichiers hors ligne changent : la page affiche alors « Mettre à jour ».

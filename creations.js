@@ -61,7 +61,12 @@ window.FABRIQUE_CONTENU = {
         "hands decorating a felt pouch with a cut-out felt letter",
         "hands slipping a folded note into a finished felt pouch"
       ],
-      "imagesEtapes": []
+      "imagesEtapes": [
+        "assets/creations/pocket/etape-1.webp",
+        "assets/creations/pocket/etape-2.webp",
+        "assets/creations/pocket/etape-3.webp",
+        "assets/creations/pocket/etape-4.webp"
+      ]
     },
     {
       "id": "clay",

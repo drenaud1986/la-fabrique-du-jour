@@ -127,13 +127,14 @@ Les neuf fichiers WebP du dossier `assets/` (1200 × 900 px, qualité 80) sont l
 - `creation-pompon.webp` — pompon décoratif.
 - `materiel-atelier.webp` — fournitures courantes.
 
-Le prototype utilise des photos générées pour montrer le rendu. Avant intégration finale, associer chaque visuel au tutoriel réellement validé et produire des images optimisées (WebP/AVIF, tailles responsive). Les photos explicatives des étapes restent à fournir; l’image de résultat est actuellement étiquetée comme simple repère. `assets/app-icon.svg` fournit l’icône de la PWA. Aucun pictogramme externe n’est nécessaire pour la maquette; les symboles utilisés sont accompagnés de texte.
+Le prototype utilise des photos générées pour montrer le rendu. Avant intégration finale, associer chaque visuel au tutoriel réellement validé et produire des images optimisées (WebP/AVIF, tailles responsive). Les photos explicatives des étapes restent à fournir; l’image de résultat est actuellement étiquetée comme simple repère. L’icône de la PWA est l’illustration choisie par Lucie (`assets/icons/source/icone-lucie-512.png`), déclinée dans `assets/icons/`. Aucun pictogramme externe n’est nécessaire pour la maquette; les symboles utilisés sont accompagnés de texte.
 
 ## 7. Fichiers de référence et périmètre
 
 - `index.html` — prototype navigable et système visuel appliqué à toutes les vues.
 - `manifest.webmanifest` et `sw.js` — métadonnées et cache PWA de démonstration.
-- `assets/` — photographies locales de démonstration (WebP) et icônes; `assets/icons/` contient les icônes PNG générées depuis `app-icon.svg` et `app-icon-maskable.svg`.
+- Bandeau de mise à jour (`.update-banner`) : bloc `.notice` fixé au-dessus de la navigation basse, avec « Mettre à jour » (`.small.primary`) et « Plus tard » (`.small`).
+- `assets/` — photographies locales de démonstration (WebP) et icônes; `assets/icons/` contient les icônes PNG tirées de l’illustration de Lucie.
 - `direction-artistique.md` — exploration des trois directions et décision Soft Creative.
 - `mission-02-validation.md` et `product-ux.md` — contexte des parcours et validations UX précédentes.
 

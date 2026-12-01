@@ -21,13 +21,15 @@ Respecter la palette Soft Creative définie dans `systeme-ui.md` : prune douce `
 - `index.html` est actuellement monolithique : CSS et JavaScript sont intégrés dans le fichier; les fiches et projets de démonstration y sont définis.
 - Images locales dans `assets/`; les images de projet sont des visuels de démonstration, à valider avec les tutoriels réels avant publication.
 - Le serveur `serve.js` sert uniquement des fichiers statiques en boucle locale. Il n’y a pas d’API ni de serveur de données.
-- `sw.js` contient la liste des ressources mises en cache. Mettre à jour son identifiant de cache et ses ressources quand les fichiers hors ligne changent.
+- `sw.js` contient la liste des ressources mises en cache. Mettre à jour son identifiant de cache et ses ressources quand les fichiers hors ligne changent : la page affiche alors « Mettre à jour ».
+- L’icône est l’illustration choisie par Lucie (`assets/icons/source/icone-lucie-512.png`); ne pas la redessiner.
+- Ne pas publier en ligne (GitHub Pages ou autre) tant que David ne l’a pas demandé.
 
 ## Données et vie privée
 
-- Le profil enfant, la langue, les favoris, le matériel, la progression et le carnet sont stockés dans `localStorage` sur l’appareil.
+- Le profil enfant, la langue, les favoris, le matériel, la progression et le carnet sont stockés dans `localStorage` sur l’appareil. Les photos du carnet sont des JPEG dans IndexedDB (base `fabrique-du-jour`, magasin `photos`), référencées par `photoId` dans `fdj-created`; si IndexedDB est indisponible, elles restent en `photoData` (data URL) dans `localStorage`.
 - Les clés actuelles sont `fdj-profile`, `fdj-language`, `fdj-created`, `fdj-completed`, `fdj-completion-pending`, `fdj-favorites`, `fdj-progress` et `fdj-supplies`.
-- L’export/import JSON est une copie manuelle entre appareils. L’import remplace les données locales après confirmation; conserver la validation des valeurs, la limite de taille et les protections du format.
+- L’export/import JSON (version 2, la version 1 reste importable) est une copie manuelle entre appareils; les photos y sont incluses en `photoData`. L’import remplace les données locales après confirmation; conserver la validation des valeurs, la limite de taille et les protections du format.
 - Les photos et le prénom peuvent figurer dans le fichier de sauvegarde. Ne pas ajouter de collecte distante ou d’envoi automatique sans décision produit explicite.
 - Le formulaire de retour ouvre le partage natif choisi par la personne; si ce partage n’est pas disponible, il télécharge un fichier texte. Aucun destinataire/backend n’est configuré.
 

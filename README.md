@@ -38,10 +38,12 @@ Puis ouvrir `http://127.0.0.1:4174/`. L’ouverture directe de `index.html` fonc
 ## Structure
 
 - `index.html` contient les écrans, styles et comportements du prototype.
-- `assets/` contient les photos de démonstration en WebP et les icônes sources SVG (`app-icon.svg`, `app-icon-maskable.svg` à fond plein pour Android).
-- `assets/icons/` contient les icônes PNG : 192 et 512 px (standard et « maskable »), `apple-touch-icon.png` (180 px, iPhone/iPad) et `favicon-32.png`. Les régénérer si le SVG change.
+- `assets/` contient les photos de démonstration en WebP.
+- `assets/icons/` contient les icônes PNG tirées de l’illustration choisie par Lucie (`assets/icons/source/icone-lucie-512.png`) : 192 et 512 px à coins transparents, versions « maskable » à fond plein pour Android, et `apple-touch-icon.png` (180 px, iPhone/iPad). `favicon.ico` est à la racine. Régénérer ces tailles depuis la source si l’icône change.
 - `manifest.webmanifest` décrit l’installation de l’application.
-- `sw.js` met en cache la coque du prototype et les images.
+- `sw.js` met en cache la coque du prototype et les images. Une nouvelle version s’installe en arrière-plan et l’application propose « Mettre à jour » (changer l’identifiant `CACHE` à chaque modification des fichiers hors ligne).
+
+Pendant le développement, le service worker sert la version en cache : après une modification, changer `CACHE` dans `sw.js`, ou désinscrire le service worker dans les outils du navigateur.
 - `serve.js` sert les fichiers statiques en local sur `127.0.0.1`.
 
 Le prototype n’a pas de backend, de compte utilisateur ni de synchronisation automatique entre appareils. Les données restent dans le navigateur jusqu’à leur export manuel.

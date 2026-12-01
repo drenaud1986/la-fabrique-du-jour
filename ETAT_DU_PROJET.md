@@ -22,7 +22,17 @@ Le projet est au stade du prototype haute fidélité navigable. La recherche et 
 - Photos converties en WebP (2,4 Mo → 1,2 Mo au total).
 - Aide d’installation pas à pas pour iPhone/iPad dans les Réglages (FR/EN).
 - Service worker en cache `v8` avec les nouvelles ressources.
+- Icône remplacée par l’illustration choisie par Lucie (pelote de laine).
 - Reportés : captures d’écran du manifest (fenêtre d’installation enrichie d’Android) et raccourcis d’application, qui demandent des adresses directes vers les écrans.
+
+## Hors ligne et données — étape 2 (1er décembre 2026)
+
+- Photos du carnet en IndexedDB (JPEG 1200 px), migration automatique des photos déjà gardées dans `localStorage`, nettoyage des photos orphelines.
+- Stockage persistant demandé au navigateur après l’ajout d’une création ou un import.
+- Manque de place détecté : message clair et retour à l’état précédent, sans perte.
+- Sauvegarde JSON version 2 (photos incluses); la version 1 reste importable; une version plus récente est refusée avec un message. L’import écrit les nouvelles photos avant de retirer les anciennes.
+- Service worker `v9` : cache d’abord, page servie depuis le cache hors ligne, plus de page HTML renvoyée à la place d’une image manquante, bandeau « Mettre à jour / Plus tard ».
+- Correction d’un défaut présent depuis l’état initial : 14 boutons sans valeur (Étape suivante, Précédente, J’ai terminé, Garder dans mon carnet, Pas maintenant, Reprendre, retours, filtres…) ne réagissaient pas.
 
 ## Limites du prototype
 

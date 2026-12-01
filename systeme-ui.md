@@ -47,13 +47,14 @@ Les pastels sont des fonds, jamais la seule différence entre états. Les textes
 | Bouton principal (`.primary`) | Prune, texte blanc, pilule | Survol/pression discrets; focus visible; désactivé avec opacité et curseur explicites |
 | Bouton secondaire | Fond blanc, bord doux, texte prune | Utilisé pour favoris, retour et actions secondaires |
 | Bouton texte (`.text`) | Sans fond, libellé visible | Pour les actions moins fréquentes; zone tactile conservée |
-| Carte activité (`.activity`) | Photo carrée, titre, durée, difficulté, matériel | Favori avec `aria-pressed`; ouvrir la fiche par un bouton libellé |
+| Carte activité (`.activity`) | Photo carrée, titre, durée, difficulté, matériel | Favori avec `aria-pressed`; ouvrir la fiche par un bouton libellé; la photo (`.photo-link`, hors tabulation) ouvre aussi la fiche au toucher |
 | Carte vedette (`.today-hero`) | Grande photo, fond lavande, date, badges pratiques, action | Toujours unique sur l’accueil; donne le ton quotidien sans compteur de série |
 | Carte catégorie (`.category-row`) | Image illustrative, fond pastel et mot | Quatre raccourcis matière; la couleur n’est pas le seul repère |
 | Badge / chip (`.badge`, `.chip`) | Pastille douce avec texte | Favori, matière, succès; état sélectionné contraste avec texte blanc sur prune |
 | Champ (`.field`) | Libellé au-dessus, contour, fond blanc | Libellé toujours visible; placeholder uniquement comme exemple |
 | Filtres (`.filters`) | Bloc distinct avec grille de contrôles | Plusieurs filtres combinables; action de remise à zéro; état sans résultat proposé |
 | Progression (`.progress`) | Rail lavande, remplissage pêche | Expose `role=progressbar` et ses valeurs accessibles |
+| En-tête (`header`, `.brand`) | Logo de Lucie (44 px) à gauche du nom et de la promesse; à droite, deux boutons ronds icône seule (`.icon-button`) : Réglages (engrenage) et Favoris (étoile) | Icônes SVG en `currentColor`, libellé accessible par `aria-label` traduit; zone tactile 44 × 44 px |
 | Navigation (`.bottom-nav`) | Barre fixe à quatre destinations | Accueil, Explorer, Matériel, Mes créations; page courante signalée par `aria-current` |
 | Confirmation (`dialog.confirm-dialog`) | Fenêtre claire, coins doux, fond assombri | À utiliser avant suppression; options explicites « Supprimer » et « Garder » |
 | État vide (`.empty`) | Cadre doux, texte d’explication, prochaine action | Décrit pourquoi la page est vide et propose une action utile |

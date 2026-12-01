@@ -151,6 +151,12 @@
     .created-photo { width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:15px; margin:.3rem 0 .7rem }
     .header-actions { display:flex; align-items:center; gap:.4rem }
     header .header-actions button { min-height:44px; padding:.45rem .65rem; white-space:nowrap }
+    .brand { display:flex; align-items:center; gap:.65rem; min-width:0 }
+    .brand-logo { width:44px; height:44px; flex:none; display:block; border-radius:12px }
+    header .header-actions .icon-button { width:44px; height:44px; padding:0; display:grid; place-items:center; border:1px solid var(--line); border-radius:50%; background:#fff; color:var(--plum) }
+    .icon-button svg { width:22px; height:22px; display:block }
+    button.photo-link { display:block; width:100%; min-height:0; padding:0; border:0; border-radius:12px; cursor:pointer }
+    button.photo-link:hover { box-shadow:none; transform:none }
     .settings-group { margin:1.2rem 0; padding:1rem; border:1px solid var(--line); border-radius:var(--radius-card); background:var(--surface); box-shadow:var(--shadow) }
     .settings-group h3 { margin-top:0 }
     .profile-heading { display:flex; align-items:center; gap:.8rem; margin-bottom:.75rem }
@@ -185,8 +191,8 @@
 <body>
   <div class="app">
     <header>
-      <div><h1>La Fabrique du Jour</h1><p>Une idée, puis on fabrique.</p></div>
-      <div class="header-actions"><button class="small" id="headerSettings" aria-label="Ouvrir les réglages">⚙ <span>Réglages</span></button><button class="small" id="headerFav" aria-label="Ouvrir mes favoris">☆ <span>Favoris</span> <span id="favCount">0</span></button></div>
+      <div class="brand"><img class="brand-logo" src="assets/icons/icon-192.png" alt="" width="44" height="44"><div><h1>La Fabrique du Jour</h1><p>Une idée, puis on fabrique.</p></div></div>
+      <div class="header-actions"><button class="small icon-button" id="headerSettings" aria-label="Ouvrir les réglages"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg></button><button class="small icon-button" id="headerFav" aria-label="Ouvrir mes favoris"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg></button></div>
     </header>
     <main id="main" tabindex="-1"></main>
     <nav class="bottom-nav" aria-label="Navigation principale">
@@ -307,11 +313,11 @@
       if(state.page==='creations'&&!state.screen)creations();
     }
     async function encodePhoto(file){if(!file)return null;try{const bitmap=await createImageBitmap(file);const scale=Math.min(1,1200/Math.max(bitmap.width,bitmap.height));const canvas=document.createElement('canvas');canvas.width=Math.round(bitmap.width*scale);canvas.height=Math.round(bitmap.height*scale);canvas.getContext('2d').drawImage(bitmap,0,0,canvas.width,canvas.height);bitmap.close?.();return await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',.8))}catch{return /^image\/(jpeg|png|webp|gif)$/.test(file.type)&&file.size<=3*1024*1024?file:null}}
-    function updateCounts(){document.querySelector('#favCount').textContent=state.favorites.length}
+    function updateCounts(){}
     function toast(msg){const el=document.querySelector('#toast');el.textContent=msg;el.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>el.style.display='none',2300)}
     function slot(text='Emplacement photo du résultat',src='',loading='lazy'){return `<div class="image-slot">${src?`<img src="${src}" alt="${esc(text)}" loading="${loading}">`:`<span>${esc(text)}</span>`}</div>`}
     function meta(p){return `<div class="meta"><span>Temps : ${p.time} min${p.wait?` + ${p.wait} min d’attente`:''}</span><span>Difficulté : ${p.difficulty}</span><span>Coût : ${p.cost===0?'gratuit':'petit coût possible'}</span><span>${p.steps.length} étapes</span></div>`}
-    function activityRow(p){return `<article class="activity"><div class="image-slot"><img class="activity-photo" src="${imageById[p.id]}" alt="Exemple terminé : ${esc(p.title)}" loading="lazy"></div><div><h3>${esc(p.title)}</h3><p>${esc(p.type)} · ${p.time} min · ${esc(p.difficulty)}</p><p>Matériel : ${esc(matNames(p.materials))}</p><div class="row activity-actions"><button class="small primary" data-open="${p.id}">Voir l’activité</button><button class="small" data-fav="${p.id}" aria-pressed="${state.favorites.includes(p.id)}">${state.favorites.includes(p.id)?'★ Favori':'☆ Favori'}</button></div></div></article>`}
+    function activityRow(p){return `<article class="activity"><button class="image-slot photo-link" data-open="${p.id}" tabindex="-1" aria-hidden="true"><img class="activity-photo" src="${imageById[p.id]}" alt="Exemple terminé : ${esc(p.title)}" loading="lazy"></button><div><h3>${esc(p.title)}</h3><p>${esc(p.type)} · ${p.time} min · ${esc(p.difficulty)}</p><p>Matériel : ${esc(matNames(p.materials))}</p><div class="row activity-actions"><button class="small primary" data-open="${p.id}">Voir l’activité</button><button class="small" data-fav="${p.id}" aria-pressed="${state.favorites.includes(p.id)}">${state.favorites.includes(p.id)?'★ Favori':'☆ Favori'}</button></div></div></article>`}
     function featuredFor(date){const dayIndex=Math.floor((new Date(date.getFullYear(),date.getMonth(),date.getDate())-new Date(date.getFullYear(),0,0))/86400000);return projects[(dayIndex-1)%projects.length]}
     function home(){
       const now=new Date();

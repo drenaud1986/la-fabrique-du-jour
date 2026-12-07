@@ -39,9 +39,9 @@
     <h2>Comment faire</h2>
     <ol>
       <li>Clique sur « Ouvrir le dossier du projet » et choisis le dossier <code>La Fabrique du Jour</code>.</li>
-      <li>Télécharge la liste des prompts et génère les images avec ton outil d’IA (format paysage 4:3 si possible).</li>
-      <li>Enregistre chaque image dans le dossier <code>images-a-importer</code> avec le nom indiqué dans la liste : <code>id-resultat.png</code> pour la photo du résultat, <code>id-etape-1.png</code>, <code>id-etape-2.png</code>… pour les étapes (PNG, JPG ou WebP).</li>
-      <li>Clique sur « Importer les images » : elles sont recadrées en 4:3, converties en WebP 1200 × 900, rangées dans <code>assets/creations/</code> et ajoutées à <code>creations.js</code>. Les originaux vont dans <code>images-a-importer/importees</code>.</li>
+      <li>Télécharge la liste des prompts : elle contient une consigne par atelier, avec chaque étape et un résultat final sans mains, montré dans son contexte d’utilisation.</li>
+      <li>Enregistre un seul fichier par atelier dans <code>images-a-importer</code>, sous le nom indiqué. La planche suit une grille régulière de 3 colonnes × 2 rangées, séparées par de fines marges blanches.</li>
+      <li>Clique sur « Importer les images » : l’outil découpe les étapes et le résultat, recadre les images en 4:3 au format WebP (taille d’origine de la case, au plus 1200 × 900), les range dans <code>assets/creations/</code> et met à jour <code>creations.js</code>. Les planches originales sont archivées.</li>
       <li>Change l’identifiant <code>CACHE</code> dans <code>sw.js</code> pour que les téléphones reçoivent les nouvelles images.</li>
     </ol>
     <p class="notice" id="support" hidden>Ce navigateur ne permet pas d’écrire dans un dossier. Ouvre cette page dans Chrome ou Edge sur ordinateur.</p>
@@ -55,7 +55,7 @@
 
   <section>
     <h2>2. Prompts des images à générer</h2>
-    <p class="muted">La liste contient seulement les images qui manquent encore, avec leur nom de fichier et leur prompt en anglais. Pour une création, garde la même conversation avec l’IA : les étapes se ressembleront davantage.</p>
+    <p class="muted">La liste reprend les 60 ateliers. Génère chaque planche séparément, dans une conversation dédiée, puis vérifie la cohérence avant de poursuivre.</p>
     <div class="row"><button id="prompts" disabled>Télécharger la liste des prompts</button></div>
   </section>
 
@@ -66,10 +66,74 @@
   </section>
 </main>
 <script>
-  // Style commun à toutes les images : proche des photos de démonstration actuelles.
-  const STYLE='Photorealistic photo for a children\'s craft tutorial app. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Only the hands of an 11-year-old child may appear, never a face. No text, no letters, no logos, no brand names. Landscape 4:3, sharp focus, shallow depth of field.';
+// PROMPTS-START (aussi utilisé hors navigateur pour régénérer outils/prompts-images.txt)
+  const STYLE='Photorealistic children\'s craft tutorial photograph. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Sharp focus, shallow depth of field.';
+  const SHEET_COLUMNS=3,SHEET_ROWS=2;
+  const isDemo=src=>/^assets\/creation-[^/]+\.webp$/.test(src||'');
+  function buildPrompts(data,date){
+    const list=data.creations;
+    let text=`La Fabrique du Jour — images à générer (${date})
+
+CONSIGNES GÉNÉRALES (valables pour tous les ateliers)
+- Un atelier = une conversation avec l’IA et un seul fichier image composite.
+- Planche : demander 2048 × 1024 (2:1), grille régulière de 3 colonnes × 2 rangées avec de fines marges blanches. Remplir les six cases en lecture gauche à droite : cinq étapes, puis le résultat final.
+- Mêmes table, décor pastel, lumière, angle de vue et mains/manches d’enfant dans toutes les étapes. Le résultat ne montre aucune main.
+- Chaque case montre uniquement l’action de son étape, sans texte ni annotation; conserver les cinq étapes définies dans l’atelier et montrer le résultat final dans la sixième case.
+- Gestes concrets et justes : la colle va là où les pièces se joignent, les trous, boutons et fermetures sont alignés avec leur partie correspondante; ce qui est fait à une étape se retrouve tel quel à la suivante, et le résultat est l’objet de la dernière étape.
+- Gestes simples et sûrs pour un enfant de 10 ans, seul avec un adulte à côté : ciseaux à bouts ronds, pas de cutter ni de pistolet à colle dans ses mains.
+- Étapes : mains d’enfant seulement, jamais de visage. Aucun texte, chiffre, lettre, logo ou légende, sauf l’initiale L découpée en feutrine sur la pochette.
+- L’image résultat répète exactement l’objet fini de la dernière étape. Enregistrer chaque planche dans images-a-importer sous le nom indiqué, puis lancer outils/importer-images.html.
+`;
+    for(const c of list){
+      const title=c.en?.titre||c.titre,n=c.etapes.length,prompts=c.promptsEtapes||[],cells=n+1;
+      const step=i=>{let instruction=c.etapes[i]||'',english=c.en?.etapes?.[i]||'',scene=prompts[i]||'';if(c.id==='pocket'&&i===2){instruction='Découpe et colle une initiale L en feutrine rose au centre du devant.';scene='hands gluing one clearly recognizable capital L cut from the same pink felt onto the center front of the pouch'}else{instruction=instruction.replace(/mini message/gi,'motif floral').replace(/prénom/gi,'motif coloré');scene=scene.replace(/felt letter/gi,'small felt shape').replace(/writing a message/gi,'drawing a simple flower').replace(/message bookmark/gi,'flower bookmark')}return `Step ${i+1} of ${n} — French instruction: "${instruction}" — English: "${english}" — visual scene: ${scene}. Do not draw the instruction or any other words.`};
+      text+=`\n==== ${c.titre} (${c.id}) — ${n} étapes ====\n`;
+      const result=`${n+1}. Finished result: the same completed object and unchanged details as step ${n}, but with NO hands visible, presented in a natural real-use context: ${resultContext(c)}.`;
+      const scenes=c.etapes.map((_,i)=>step(i)).concat(result).join('\n');
+      text+=`\n${c.id}-atelier-${cells}.png\nCreate ONE photorealistic landscape contact sheet at 2048 × 1024 pixels (2:1 overall), with a precise regular 3-column × 2-row grid of six equal cells separated by thin white gutters. Each cell must be a true landscape 4:3 composition (about 683 × 512 pixels). Reading order: steps 1 to ${n}, then the contextual finished result in cell ${cells}; leave any remaining cell blank white. Craft: "${title}" — ${c.en?.description||c.description}\n${scenes}\nFor every step panel, keep the same light-wood table, pastel decor, soft window light, fixed camera angle, same child's hands and sleeves, tools and material colors. Only hands, never a face, appear in step panels. The result panel shows no hands and places the identical finished object in its intended everyday setting. No visible text, numbers, logos or captions; the sole exception is the requested felt initial L on the pouch. Safe, clear gestures for a 10-year-old with an adult nearby: unmistakable rounded-tip school scissors, no craft knife or hot-glue gun in the child's hands. Glue only where pieces join; align holes and fasteners; any cut or attached piece remains unchanged later. Do not invent steps or materials. ${STYLE}\n`;
+    }
+    return text;
+  }
+  function resultContext(c){
+    const contexts={
+      pocket:'the pouch resting on the same light-wood table, open at the top with a blank folded note peeking out, smooth glued edges with no stitching, and one pink-felt capital L initial centered on the front',
+      clay:'the finished white clay ring holder on a bedside table, holding real rings in everyday use',
+      flower:'the finished recycled-paper flower standing in a small simple vase',
+      'tulipes-papier':'the completed paper tulip bouquet arranged in a small vase',
+      box:'the finished origami box open on a desk with one small trinket inside',
+      'boite-secrets':'the finished keepsake box open with a small trinket inside',
+      'enveloppes-pliees':'the finished pastel paper envelope closed by its top flap fitted over the small flat button through the matching slit; a blank note is inside, no hands',
+      'carnet-cousu':'the finished small stitched notebook open on a desk, showing clean blank pages with no writing, no hands',
+      'planeur-papier':'the finished paper glider flying gently across a bright room, in real use, no hands or person visible',
+      card:'the open pop-up card standing on a table, its paper element projecting forward in a clearly visible dramatic 3D pop-up motion',
+      'carte-voeux':'the open greeting card standing on a table with its folded paper pop-up prominently projecting forward',
+      bracelet:'the completed bead bracelet worn naturally on a wrist, forearm only, no hand or face',
+      'bracelet-boutons':'the finished button bracelet worn on a wrist in everyday use, forearm only, no hand or face',
+      pompon:'the finished pom-pom keychain securely attached to a real set of keys',
+      'etoile-papier':'the finished folded paper star hanging from a branch of a decorated Christmas tree',
+      'boule-noel-feutrine':'the finished felt ornament hanging on a decorated Christmas tree branch',
+      bookmark:'the finished floral bookmark protruding from an open book',
+      'marque-page-monstre':'the finished corner bookmark fitted over the page corner of an open book',
+      'marque-page':'the finished bookmark protruding from an open book',
+      'porte-cle-coeur':'the finished felt heart keychain attached to real keys',
+      scoubidou:'the completed scoubidou keychain attached to real keys',
+      'boule-noel-feutrine':'the completed felt bauble hanging on a decorated tree',
+      'bocal-lumineux':'the finished tissue-paper jar glowing with a battery LED tea light on a shelf',
+      'mangeoire-oiseaux':'the completed seed-covered feeder hanging outdoors from a branch, with a small bird nearby',
+      'attrape-reves':'the finished dreamcatcher hanging above a bed'
+    };
+    if(contexts[c.id])return contexts[c.id];
+    if(/bracelet/.test(c.id))return 'the finished bracelet worn naturally on a wrist, forearm only, with no hand or face visible';
+    if(/key|cle|scoubidou/.test(c.id))return 'the finished keychain attached to real keys, in everyday use, with no hands visible';
+    if(/etoile|boule-noel/.test(c.id))return 'the finished ornament hanging from a decorated tree branch, with no hands visible';
+    if(/fleur|flower|tulipe/.test(c.id))return `the finished ${c.en?.titre||c.titre} arranged in a small simple vase, no hands visible`;
+    if(/boite|box/.test(c.id))return `the finished ${c.en?.titre||c.titre} open with one small trinket inside, no hands visible`;
+    if(/marque-page|bookmark/.test(c.id))return `the finished ${c.en?.titre||c.titre} protruding from an open book, no hands visible`;
+    if(/carte|card/.test(c.id))return `the finished ${c.en?.titre||c.titre} standing open with its paper feature visibly projecting in 3D, no hands visible`;
+    return `the finished ${c.en?.titre||c.titre}, displayed without hands in its natural everyday use setting, with the completed object's final details matching the last step`;
+  }
+// PROMPTS-END
   const MARKER='window.FABRIQUE_CONTENU = ';
-  const SIZE={width:1200,height:900};
   let root=null, header='', data=null;
   const $=s=>document.querySelector(s);
   const log=(text,kind='ok')=>{const li=document.createElement('li');li.className=kind;li.textContent=text;$('#log').append(li)};
@@ -85,17 +149,8 @@
     const handle=await root.getFileHandle('creations.js');const writable=await handle.createWritable();
     await writable.write(header+MARKER+JSON.stringify(data,null,2)+';\n');await writable.close();
   }
-  function missing(){
-    const list=[];
-    for(const c of data.creations){
-      if(!c.image)list.push({c,name:`${c.id}-resultat`,prompt:`${STYLE} Finished craft "${c.en?.titre||c.titre}": ${c.promptImage||c.en?.description||''}`});
-      (c.promptsEtapes||[]).forEach((scene,i)=>{if(!(c.imagesEtapes||[])[i])list.push({c,name:`${c.id}-etape-${i+1}`,prompt:`${STYLE} Step ${i+1} of ${c.etapes.length} of the craft "${c.en?.titre||c.titre}": ${scene}. Keep the same materials, colors and table as the other images of this craft.`})});
-    }
-    return list;
-  }
   function showStats(){
-    const total=data.creations.reduce((n,c)=>n+1+c.etapes.length,0),todo=missing().length;
-    $('#stats').innerHTML='';[[`${data.creations.length} créations`],[`${total-todo} images en place`],[`${todo} images à générer`]].forEach(([t])=>{const s=document.createElement('span');s.textContent=t;$('#stats').append(s)});
+    $('#stats').innerHTML='';[`${data.creations.length} ateliers`,`${data.creations.length} planches à générer`].forEach(t=>{const s=document.createElement('span');s.textContent=t;$('#stats').append(s)});
     $('#stats').hidden=false;$('#prompts').disabled=false;$('#import').disabled=false;
   }
 
@@ -107,19 +162,51 @@
   });
 
   $('#prompts').addEventListener('click',()=>{
-    const groups=new Map();for(const item of missing()){if(!groups.has(item.c.id))groups.set(item.c.id,[]);groups.get(item.c.id).push(item)}
-    let text=`La Fabrique du Jour — images à générer (${new Date().toLocaleDateString('fr-FR')})\nEnregistrer chaque image dans images-a-importer avec le nom indiqué (extension .png, .jpg ou .webp).\n`;
-    for(const [id,items] of groups){const c=items[0].c;text+=`\n==== ${c.titre} (${id}) ====\n`;for(const item of items)text+=`\n${item.name}.png\n${item.prompt}\n`}
+    const text=buildPrompts(data,new Date().toLocaleDateString('fr-FR'));
     const url=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='prompts-images.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
   });
 
-  async function toWebp(file){
-    const bitmap=await createImageBitmap(file);const scale=Math.max(SIZE.width/bitmap.width,SIZE.height/bitmap.height);
-    const canvas=document.createElement('canvas');canvas.width=SIZE.width;canvas.height=SIZE.height;const ctx=canvas.getContext('2d');ctx.imageSmoothingQuality='high';
-    const w=bitmap.width*scale,h=bitmap.height*scale;ctx.drawImage(bitmap,(SIZE.width-w)/2,(SIZE.height-h)/2,w,h);bitmap.close?.();
+// DECOUPE-START (aussi utilisé par un import en lot hors de cette page)
+  // Découpe une grille colonnes × rangées dans l’ordre de lecture : repère les lignes blanches de séparation
+  // près de leur position attendue, puis retire les bords blancs restants de chaque case.
+  function sheetCells(bitmap,cols=3,rows=2){
+    const W=600,H=Math.round(bitmap.height*W/bitmap.width);
+    const canvas=document.createElement('canvas');canvas.width=W;canvas.height=H;const ctx=canvas.getContext('2d',{willReadFrequently:true});ctx.drawImage(bitmap,0,0,W,H);
+    const px=ctx.getImageData(0,0,W,H).data;
+    const white=(x,y)=>{const i=(y*W+x)*4;return px[i]>228&&px[i+1]>228&&px[i+2]>228};
+    const col=(x,y0,y1)=>{let n=0;for(let y=y0;y<y1;y++)n+=white(x,y);return n/Math.max(1,y1-y0)};
+    const row=(y,x0,x1)=>{let n=0;for(let x=x0;x<x1;x++)n+=white(x,y);return n/Math.max(1,x1-x0)};
+    // Séparations : la bande blanche la plus proche de la position attendue (± 6 %); à défaut, la position attendue.
+    const cuts=(size,parts,score)=>{const list=[[0,0]];for(let k=1;k<parts;k++){const at=size*k/parts,hits=[];
+        for(let v=Math.round(at-size*.06);v<=Math.round(at+size*.06);v++)if(v>0&&v<size&&score(v)>.85)hits.push(v);
+        if(!hits.length){list.push([Math.round(at),Math.round(at)]);continue}
+        const best=hits.reduce((a,b)=>Math.abs(b-at)<Math.abs(a-at)?b:a);let a=best,b=best;while(hits.includes(a-1))a--;while(hits.includes(b+1))b++;list.push([a,b+1])}
+      list.push([size,size]);return list};
+    const xs=cuts(W,cols,x=>col(x,0,H)),ys=cuts(H,rows,y=>row(y,0,W));
+    const cells=[];
+    for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){
+      const x0=xs[c][1],x1=xs[c+1][0],y0=ys[r][1],y1=ys[r+1][0];
+      const maxX=(x1-x0)*.06,maxY=(y1-y0)*.06;let l=x0,ri=x1,t=y0,b=y1;
+      while(l-x0<maxX&&col(l,t,b)>.85)l++;while(x1-ri<maxX&&col(ri-1,t,b)>.85)ri--;
+      while(t-y0<maxY&&row(t,l,ri)>.85)t++;while(y1-b<maxY&&row(b-1,l,ri)>.85)b--;
+      const k=bitmap.width/W,margin=1.5;cells.push({x:(l+margin)*k,y:(t+margin)*k,w:(ri-l-2*margin)*k,h:(b-t-2*margin)*k});
+    }
+    return cells;
+  }
+  // Recadrage centré en 4:3 puis WebP, à la taille d’origine de la case (au plus 1200 × 900) : agrandir n’ajouterait aucun détail.
+  async function toWebp(bitmap,area){
+    let {x,y,w,h}=area||{x:0,y:0,w:bitmap.width,h:bitmap.height};const ratio=4/3;
+    if(w/h>ratio){const nw=h*ratio;x+=(w-nw)/2;w=nw}else{const nh=w/ratio;y+=(h-nh)/2;h=nh}
+    const width=Math.min(1200,Math.round(w)),height=Math.round(width*3/4);
+    const canvas=document.createElement('canvas');canvas.width=width;canvas.height=height;const ctx=canvas.getContext('2d');ctx.imageSmoothingQuality='high';
+    ctx.drawImage(bitmap,x,y,w,h,0,0,width,height);
     const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/webp',.82));if(!blob||blob.type!=='image/webp')throw new Error('conversion WebP indisponible dans ce navigateur');return blob;
   }
+// DECOUPE-END
   async function writeFile(dir,name,blob){const handle=await dir.getFileHandle(name,{create:true});const w=await handle.createWritable();await w.write(blob);await w.close()}
+  function setImage(c,step,path){
+    if(step){c.imagesEtapes=Array.isArray(c.imagesEtapes)?c.imagesEtapes:[];while(c.imagesEtapes.length<c.etapes.length)c.imagesEtapes.push('');c.imagesEtapes[step-1]=path}else c.image=path;
+  }
 
   $('#import').addEventListener('click',async()=>{
     $('#import').disabled=true;$('#log').innerHTML='';let done=0,skipped=0,failed=0;
@@ -128,29 +215,31 @@
       const inbox=await root.getDirectoryHandle('images-a-importer',{create:true}),archive=await inbox.getDirectoryHandle('importees',{create:true});
       const assets=await root.getDirectoryHandle('assets',{create:true}),folder=await assets.getDirectoryHandle('creations',{create:true});
       // La liste est lue en entier avant de déplacer quoi que ce soit.
-      const entries=[];for await (const entry of inbox.entries())entries.push(entry);
+      const entries=[];for await (const entry of inbox.entries())if(entry[1].kind==='file')entries.push(entry);
+      const parsed=entries.map(([name,handle])=>{const m=name.match(/^([a-z0-9-]+?)-atelier-([5-6])\.(png|jpe?g|webp)$/i);return {name,handle,id:m?.[1].toLowerCase(),count:m?+m[2]:0,kind:m?'sheet':null}});
       const imported=[];
-      for(const [name,handle] of entries){
-        if(handle.kind!=='file')continue;
-        const match=name.match(/^([a-z0-9-]+)-(resultat|etape-([1-9]\d?))\.(png|jpe?g|webp)$/i);
-        if(!match){log(`${name} : nom non reconnu (attendu id-resultat.png ou id-etape-1.png)`,'skip');skipped++;continue}
-        const c=data.creations.find(x=>x.id===match[1].toLowerCase());
-        if(!c){log(`${name} : aucune création avec l’id « ${match[1]} »`,'skip');skipped++;continue}
-        const isStep=match[3]!==undefined,step=isStep?+match[3]:0;
-        if(isStep&&step>c.etapes.length){log(`${name} : « ${c.titre} » a ${c.etapes.length} étapes`,'skip');skipped++;continue}
+      for(const p of parsed){
+        if(!p.kind){log(`${p.name} : nom non reconnu (attendu id-atelier-5.png ou id-atelier-6.png)`,'skip');skipped++;continue}
+        const c=data.creations.find(x=>x.id===p.id);
+        if(!c){log(`${p.name} : aucune création avec l’id « ${p.id} »`,'skip');skipped++;continue}
+        const expected=c.etapes.length+1;
+        if(p.count!==expected){log(`${p.name} : cette création demande ${expected} cases (résultat + ${c.etapes.length} étapes), pas ${p.count}`,'skip');skipped++;continue}
         try{
-          const blob=await toWebp(await handle.getFile());const dir=await folder.getDirectoryHandle(c.id,{create:true});const target=isStep?`etape-${step}.webp`:'resultat.webp';
-          await writeFile(dir,target,blob);const path=`assets/creations/${c.id}/${target}`;
-          if(isStep){c.imagesEtapes=Array.isArray(c.imagesEtapes)?c.imagesEtapes:[];while(c.imagesEtapes.length<c.etapes.length)c.imagesEtapes.push('');c.imagesEtapes[step-1]=path}else c.image=path;
-          imported.push([name,handle]);log(`${name} → ${path} (${Math.round(blob.size/1024)} Ko)`);done++;
-        }catch(error){log(`${name} : ${error.message}`,'error');failed++}
+          const bitmap=await createImageBitmap(await p.handle.getFile());const dir=await folder.getDirectoryHandle(c.id,{create:true});
+          const jobs=sheetCells(bitmap).slice(0,expected).map((area,i)=>({area,step:i<c.etapes.length?i+1:0}));
+          const replaced=[];
+          for(const job of jobs){const target=job.step?`etape-${job.step}.webp`:'resultat.webp';const before=job.step?(c.imagesEtapes||[])[job.step-1]:(isDemo(c.image)?'':c.image);
+            await writeFile(dir,target,await toWebp(bitmap,job.area));setImage(c,job.step,`assets/creations/${c.id}/${target}`);if(before)replaced.push(target)}
+          bitmap.close?.();
+          imported.push(p);log(`${p.name} → ${jobs.length} image(s)${replaced.length?` (remplace ${replaced.join(', ')})`:''}`);done++;
+        }catch(error){log(`${p.name} : ${error.message}`,'error');failed++}
       }
       // creations.js est écrit d'abord; les originaux ne sont archivés qu'ensuite (en cas d'échec, ils restent pour un nouvel essai).
       if(done){
         await writeContent();
-        for(const [name,handle] of imported){try{await writeFile(archive,name,await handle.getFile());await inbox.removeEntry(name)}catch(error){log(`${name} : importée, mais non archivée (${error.message})`,'skip')}}
+        for(const p of imported){try{await writeFile(archive,p.name,await p.handle.getFile());await inbox.removeEntry(p.name)}catch(error){log(`${p.name} : importée, mais non archivée (${error.message})`,'skip')}}
       }
-      $('#summary').textContent=`${done} importée(s), ${skipped} ignorée(s), ${failed} en erreur.${done?' Pense à changer CACHE dans sw.js.':''}`;
+      $('#summary').textContent=`${done} fichier(s) importé(s), ${skipped} ignoré(s), ${failed} en erreur.${done?' Pense à changer CACHE dans sw.js.':''}`;
       showStats();
     }catch(error){log(`Import interrompu : ${error.message}`,'error')}
     $('#import').disabled=false;

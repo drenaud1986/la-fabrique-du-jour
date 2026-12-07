@@ -1,12 +1,15 @@
 // Service worker de La Fabrique du Jour.
 // Changer CACHE à chaque modification des fichiers hors ligne : la page proposera alors la mise à jour.
-const CACHE='fabrique-jour-ui-v13';
+const CACHE='fabrique-jour-ui-v22';
+// Images des ateliers : cache à part, gardé d'une version à l'autre (la page y range aussi la semaine à venir).
+// Si des images sont remplacées sous le même nom, changer ce numéro ici ET dans index.html (IMAGE_CACHE).
+const IMAGE_CACHE='fdj-images-1';
 const FILES=['./','./index.html','./manifest.webmanifest','./creations.js','./favicon.ico','./assets/icons/icon-192.png','./assets/icons/icon-512.png','./assets/icons/icon-maskable-192.png','./assets/icons/icon-maskable-512.png','./assets/icons/apple-touch-icon.png','./assets/creation-argile.webp','./assets/creation-feutrine.webp','./assets/creation-marque-page.webp','./assets/creation-bracelet.webp','./assets/creation-fleurs-papier.webp','./assets/creation-carte-pop-up.webp','./assets/creation-boite-origami.webp','./assets/creation-pompon.webp','./assets/materiel-atelier.webp'];
 
 // La nouvelle version s'installe en arrière-plan, puis attend que la personne choisisse « Mettre à jour ».
 // cache:'reload' : toujours la version du serveur, jamais une copie ancienne du cache HTTP du navigateur.
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES.map(file=>new Request(file,{cache:'reload'}))))));
-self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('fabrique-jour-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>(k.startsWith('fabrique-jour-')&&k!==CACHE)||(k.startsWith('fdj-images')&&k!==IMAGE_CACHE)).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('message',event=>{if(event.data==='skip-waiting')self.skipWaiting()});
 
 self.addEventListener('fetch',event=>{
@@ -22,7 +25,7 @@ self.addEventListener('fetch',event=>{
     return;
   }
   event.respondWith(caches.match(request).then(hit=>hit||fetch(request).then(response=>{
-    if(response.ok&&response.type==='basic'){const copy=response.clone();caches.open(CACHE).then(cache=>cache.put(request,copy))}
+    if(response.ok&&response.type==='basic'){const copy=response.clone();caches.open(url.pathname.includes('/assets/creations/')?IMAGE_CACHE:CACHE).then(cache=>cache.put(request,copy))}
     return response;
   })));
 });

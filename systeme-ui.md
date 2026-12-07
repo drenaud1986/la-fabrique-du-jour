@@ -17,6 +17,7 @@ Référence d’intégration pour le prototype haute fidélité de la mission 04
 | Encre | `#352F38` | Texte principal |
 | Gris | `#5C5660` | Texte secondaire et aide |
 | Ligne | `#E7DEE8` | Contours et séparateurs |
+| Ligne forte (`--line-strong`) | `#948698` | Contour des champs et des interrupteurs (contraste 3:1 sur blanc) |
 | Succès | `#356B4D` sur `#E6F1E8` | Réussite, réalisation gardée |
 | Attention | `#77521D` sur `#FFF0D5` | Précaution ou information à vérifier |
 | Erreur | `#9C3D48` sur `#FBE8E8` | Erreur ou action destructive |
@@ -73,9 +74,9 @@ Les fonctions `slot`, `meta` et `activityRow` fournissent les motifs communs aux
 | Tutoriel | Numéro d’étape, barre de progression, image repère, consigne courte, matériel au début | Précédent, suivant, quitter et reprendre plus tard, terminer |
 | Fin d’activité | Signe de réussite, ajout photo facultatif, note facultative | Enregistrer dans le carnet ou terminer sans enregistrer |
 | Matériel | Fournitures disponibles et recommandations compatibles | Ajouter, retirer, voir les idées correspondant à une matière |
-| Carnet | Galerie privée, dates, titres, photos personnelles ou image modèle | Enregistrer et supprimer après confirmation; état vide si aucune réalisation |
+| Carnet | Galerie privée en deux colonnes (`.notebook-grid`), dates, titres, photos personnelles ou image modèle; « Mes petites fiertés » (`.pride-grid`) | Enregistrer et supprimer après confirmation; état vide si aucune réalisation |
 | Favoris | Liste compacte des idées gardées | Ouvrir une fiche ou retirer le favori |
-| Collections / défis | Collections thématiques, réalisations, défi libre et petite fierté | Explorer une idée sans échéance; badge personnel après une première réalisation gardée |
+| Collections / défis | Sept collections tirées des ateliers (saisons et familles), cartes pastel en alternance, nombre d’idées et de réalisations; défi libre et petite fierté | Ouvrir une collection pour voir ses idées (`← Collections` pour revenir); explorer sans échéance |
 | Archive | Les sept idées quotidiennes précédentes | Ouvrir une activité antérieure; aucun indicateur de retard ou de série |
 | Réglages | Profil enfant, statistiques, transfert, langue, installation, retours et crédits | Enregistrer le profil, importer/exporter une sauvegarde, changer de langue, partager un retour |
 
@@ -85,9 +86,10 @@ La navigation basse conserve les quatre destinations demandées. Les collections
 
 - **Favori :** étoile et libellé changent; `aria-pressed` reflète l’état; confirmation courte apparaît.
 - **Démarrage :** la progression est enregistrée localement à la première étape.
-- **Étapes :** précédent/suivant actualisent le texte et la progression; quitter conserve la dernière étape.
+- **Étapes :** précédent/suivant actualisent le texte et la progression; quitter conserve la dernière étape. Glisser du doigt à gauche ou à droite fait la même chose que les boutons, qui restent visibles. Toucher l’image de l’étape l’ouvre en grand dans une fenêtre (fond prune assombri, bouton ✕, un toucher ou Échap ferme).
+- **Séchage :** pour un atelier avec temps d’attente, quitter en cours de route dit quand revenir (« Laisse sécher : reviens dans 1 jour »); l’accueil rappelle le temps restant sans jamais parler de retard.
 - **Terminé :** signe de réussite animé une seule fois; option d’ajouter une photo et une note; sauvegarde dans le carnet local.
-- **Badge :** première création conservée révèle le badge « Première création gardée » dans les collections; il reste personnel et sans classement.
+- **Petites fiertés :** huit badges dans le carnet (première création, première photo, premier cadeau, trois créations, trois en papier, trois en modelage, cinq sortes de créations, dix créations). Calculés à partir du carnet, sans date, série ni classement; ceux qui restent sont « à découvrir », en pointillés, avec une piste courte, jamais un retard. Une nouvelle fierté : rebond de l’icône, message « Nouvelle fierté : … » et petite fanfare.
 - **Suppression :** une fenêtre demande confirmation avant d’enlever une entrée du carnet.
 - **Recherche et filtres :** résultats actualisés pendant la saisie et au changement des choix; message et bouton d’effacement si rien ne correspond.
 - **Profil :** prénom/nom affiché, choix fille/garçon ou non précisé, âge de 9 à 14 ans et icône; toutes les valeurs restent dans le stockage local.
@@ -97,8 +99,9 @@ La navigation basse conserve les quatre destinations demandées. Les collections
 - **Retour d’expérience :** formulaire de type « bug » ou « amélioration »; ouvre la feuille de partage du téléphone quand elle est disponible, sinon télécharge un fichier texte. Aucun retour n’est transmis en arrière-plan.
 - **Installation :** le bouton apparaît uniquement quand le navigateur annonce que l’installation est disponible; l’état déjà installé est indiqué dans les autres cas.
 - **Chargement photo :** fond squelette discret; mouvement supprimé si l’utilisateur a demandé la réduction des animations.
-- **Retour tactile :** élévation légère au survol, réduction à la pression, focus épais et contrasté au clavier.
-- **Mouvement :** transitions courtes (160–200 ms), apparition du toast, signe de réussite et squelette photo; pas d’animation en boucle hors chargement et aucun confetti.
+- **Retour tactile :** élévation légère au survol, pression avec petit rebond (échelle 0,95), focus épais et contrasté au clavier; vibration très courte à l’appui d’un bouton sur les téléphones qui le permettent.
+- **Mouvement :** il répond à une action. Changement d’écran : retour en haut et courte entrée (220 ms); étape suivante ou précédente du tutoriel : glissement dans le sens du parcours; favori : petit rebond; navigation : onglet actif qui se pose; barre de progression élastique. Un seul moment orchestré au premier affichage : la photo de l’idée du jour. La fin d’activité est la seule fête : signe animé, photo du résultat et confettis (demande de David). Tout est coupé si l’appareil demande moins d’animations.
+- **Sons et vibrations :** courts, doux et positifs, jamais pour une erreur : étape suivante, favori, carnet, fin d’activité (petite fanfare). Désactivables séparément dans Réglages → Sons et vibrations (clé `fdj-sensations`).
 
 Dans le prototype, carnet, favoris, matériel et progression sont conservés dans le stockage local du navigateur. Les photos choisies restent dans ce navigateur. Ce comportement est une démonstration locale; la persistance et le traitement des images devront être redéfinis avant une version de production destinée aux enfants.
 

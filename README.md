@@ -39,9 +39,9 @@ Puis ouvrir `http://127.0.0.1:4174/`. L’ouverture directe de `index.html` fonc
 
 Chaque création a un prompt (en anglais) pour la photo du résultat et un par étape. Ils sont dans `creations.js` (`promptImage`, `promptsEtapes`) et rassemblés dans `outils/prompts-images.txt`.
 
-1. Générer les images avec l’outil d’IA de ton choix (format paysage 4:3 si possible), en gardant une même conversation pour toutes les images d’une création.
-2. Les enregistrer dans `images-a-importer/` avec le nom indiqué : `id-resultat.png`, `id-etape-1.png`, `id-etape-2.png`…
-3. Lancer `node .serve.js`, ouvrir `http://127.0.0.1:4173/outils/importer-images.html` dans Chrome ou Edge, choisir le dossier du projet, puis « Importer les images ». L’outil recadre en 4:3, convertit en WebP 1200 × 900, range dans `assets/creations/<id>/` et met à jour `creations.js`. Il peut aussi télécharger la liste des prompts encore manquants.
+1. Pour chaque création, dans une même conversation avec l’outil d’IA : **une seule planche** paysage 2:1, grille de 3 colonnes × 2 rangées séparées par de fines lignes blanches : les cinq étapes, puis le résultat final (sans mains) dans la sixième case. Le fichier de prompts donne les consignes générales et le texte exact de chaque étape.
+2. L’enregistrer dans `images-a-importer/` sous le nom `id-atelier-6.png`.
+3. Lancer `node serve.js`, ouvrir `http://127.0.0.1:4173/outils/importer-images.html` dans Chrome ou Edge, choisir le dossier du projet, puis « Importer les images ». L’outil repère les lignes blanches, découpe les six cases, les recadre en 4:3 au format WebP (taille d’origine de la case, au plus 1200 × 900), les range dans `assets/creations/<id>/` (`etape-1.webp` à `etape-5.webp`, `resultat.webp`) et met à jour `creations.js`; les images déjà en place sont remplacées. Les planches vont dans `images-a-importer/importees`.
 4. Changer l’identifiant `CACHE` dans `sw.js`.
 
 Tant qu’une image manque, l’application affiche une vignette pastel avec l’icône du type de création. Les images de création sont mises en cache à la première consultation (elles ne sont pas toutes téléchargées à l’installation).

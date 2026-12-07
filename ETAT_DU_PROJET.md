@@ -12,7 +12,7 @@ Le projet est au stade du prototype haute fidélité navigable. La recherche et 
 - Tutoriel à étapes, progression conservée et reprise ultérieure.
 - Fin d’activité avec photo et note facultatives.
 - Matériel, carnet privé, favoris, collections/défi et archive des sept jours précédents.
-- Réglages accessibles depuis l’en-tête : profil enfant (nom affiché, fille/garçon/non précisé, âge, icône), statistiques, Français/English, import/export de sauvegarde, installation PWA si le navigateur la propose, retour d’expérience et crédits David RENAUD.
+- Réglages accessibles depuis l’en-tête : profil enfant (nom affiché, fille ou garçon, fille par défaut, âge, icône), statistiques, Français/English, import/export de sauvegarde, installation PWA si le navigateur la propose, retour d’expérience et crédits David RENAUD.
 
 ## Socle PWA — étape 1 (1er décembre 2026)
 
@@ -50,13 +50,49 @@ Le projet est au stade du prototype haute fidélité navigable. La recherche et 
 - Prompts d’images pour chaque résultat et chaque étape; outil local `outils/importer-images.html` pour convertir et brancher les images générées.
 - Service worker `v11` : images de création mises en cache à l’usage; les outils locaux ne passent pas par le cache.
 
+## Images en planches (7 décembre 2026)
+
+- Les 60 ateliers ont désormais cinq étapes illustrées et un résultat final, soit six cases par planche (grille 3 × 2, cellules paysage 4:3).
+- Les 60 planches (`<id>-atelier-6.png`, 1774 × 887) ont été découpées et importées : 360 images WebP d’environ 580 × 435 (8,7 Mo au total) dans `assets/creations/<id>/`, branchées dans `creations.js`. Les planches originales sont dans `images-a-importer/importees/`.
+- Découpe : repérage automatique des lignes blanches de séparation, puis retrait des bords blancs; aucune image n’est agrandie. Service worker `v15`.
+- `outils/importer-images.html` découpe les six cases en WebP et met à jour les fiches. Le résultat final ne montre aucune main et présente l’objet dans son contexte d’usage quand c’est pertinent.
+
+## Finitions de l’interface (7 décembre 2026)
+
+- Le logo et le nom de l’application, en haut à gauche, ramènent à l’accueil.
+- Page de fin d’activité : photo du résultat attendu, titre « Bravo [prénom] ! » si un prénom est enregistré, animations et confettis (bouton « Encore des confettis ! »); rien n’est animé si l’appareil demande moins d’animations.
+- Réglages : interrupteur Fille (rose, à gauche) / Garçon (bleu, à droite), fille par défaut (sans option « Ne pas préciser »); âge libre de 1 à 99 ans avec boutons − et +; choix de l’icône dans une fenêtre de 62 grandes icônes rangées par thème. La sauvegarde JSON accepte ces nouvelles valeurs.
+- Service worker `v16`.
+- Réglages : interrupteur et âge sur toute la largeur, sans libellé « Fille / garçon »; icône ronde à gauche du prénom, sans libellé.
+- Accueil : la photo de l’idée du jour ouvre aussi l’atelier.
+- Mouvement et retours : entrée courte à chaque écran (et retour en haut), glissement entre les étapes, rebond des boutons et du favori, apparition de la photo du jour au premier affichage; petits sons (Web Audio, sans fichier) et vibrations, désactivables dans Réglages → Sons et vibrations. Service worker `v18`.
+
+## Contenu, hors ligne et carnet (7 décembre 2026)
+
+- Étape 5 réécrite pour les 60 ateliers (français, anglais et prompt d’image), d’après la 5e case de chaque planche, à la place de la consigne générale « Vérifie les finitions… ».
+- Relecture des 60 planches face aux textes : `outils/relecture-images.md` liste 7 ateliers à régénérer ou réécrire et 17 petits écarts.
+- Hors ligne : les images des ateliers d’aujourd’hui et des 7 jours suivants sont gardées automatiquement; Réglages → Hors ligne garde les 360 images (environ 9 Mo). Cache d’images séparé, conservé entre les versions.
+- Carnet : galerie en deux colonnes et « Mes petites fiertés » (8 badges sans série ni classement, message et fanfare quand une fierté arrive).
+- Anglais relu : orthographe américaine partout (comme l’interface), dates en format américain, tournures revues.
+- Accessibilité : textes au-dessus de 4,5:1, contours des champs et interrupteurs à 3:1 (`--line-strong`), focus et couleurs de l’en-tête, de la navigation et de la fenêtre de confirmation passés par les variables du thème.
+- Service worker `v19`.
+- Barre de navigation : une icône au-dessus de chaque libellé (maison, boussole, ciseaux, carnet), même trait que les icônes de l’en-tête. Service worker `v20`.
+
+## Collections, tutoriel et installation Android (7 décembre 2026)
+
+- Collections créatives tirées des 60 ateliers : Noël, Pâques et printemps, Halloween et automne, Petits cadeaux (liste choisie), Nature (listes choisies dans `COLLECTIONS`, `index.html`), Bijoux et Argile et modelage (calculées d’après le type). Chaque carte ouvre la liste de ses idées; le retour d’une fiche revient à cette liste.
+- Tutoriel : toucher l’image d’une étape l’agrandit (sur téléphone en portrait, elle s’affiche plus haute et se fait glisser de côté); glisser du doigt vers la gauche ou la droite change d’étape (les boutons restent); pour un atelier avec temps d’attente, quitter après la 1re étape affiche « Laisse sécher : reviens dans … » et la carte « À reprendre » de l’accueil indique le temps restant, puis « Ça doit être sec ».
+- Installation Android : raccourcis « Idée du jour » (`./?ecran=jour`) et « Mon carnet » (`./?ecran=carnet`) dans le manifeste; trois captures d’écran téléphone (`assets/screenshots/`, 824 × 1830) pour la fenêtre d’installation. Elles ne sont pas mises en cache hors ligne.
+- Service worker `v21`.
+- Les 17 petits écarts images/textes sont tranchés : 7 étapes ou matériels corrigés en français et en anglais, 10 laissés (détail dans `outils/relecture-images.md`). Restent les 7 ateliers 🔴 à régénérer. Service worker `v22`.
+
 ## Limites du prototype
 
 - Toutes les données restent dans le navigateur. Effacer ses données de site peut supprimer le carnet et les réglages.
 - Le transfert demande d’exporter un fichier JSON sur le premier téléphone puis de l’importer sur le second; il n’y a pas de synchronisation cloud.
 - Le formulaire de retour ne contacte pas directement le créateur : il ouvre le partage du téléphone ou télécharge un fichier texte.
 - Le bouton Installer dépend de l’événement d’installation envoyé par le navigateur (Chrome, Edge, Android). Sur iPhone/iPad, qui n’envoie pas cet événement, les Réglages affichent une aide pas à pas « Partager → Sur l’écran d’accueil ». L’ouverture directe du fichier HTML ne fournit pas cette fonction; utiliser le site en ligne HTTPS ou le serveur localhost.
-- Les 52 nouvelles fiches sont rédigées mais pas encore testées en vrai : les faire avec Lucie avant publication et ajuster durées, difficultés et étapes. Leurs images (296 au total, dont les étapes des 8 premières créations) restent à générer puis importer.
+- Les 52 nouvelles fiches sont rédigées mais pas encore testées en vrai : les faire avec Lucie avant publication et ajuster durées, difficultés et étapes. Les 360 images (planches générées par IA) sont en place; les relire avec les tutoriels réels avant publication.
 - Les photos sont des images de maquette. Les associer à des réalisations et étapes réellement vérifiées avant une diffusion.
 - L’interface anglaise est une traduction de démonstration. La relire avec un locuteur anglophone avant publication.
 

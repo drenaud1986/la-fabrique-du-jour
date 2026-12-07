@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Corriger les écarts images / textes — La Fabrique du Jour</title>
+  <style>
+    :root { --plum:#49384F; --oat:#FFF8F1; --lilac:#E8DDF7; --peach:#FFD8C8; --sage:#DDEBDD; --ink:#352F38; --muted:#5C5660; --line:#E7DEE8; --line-strong:#948698; --surface:#FFFFFF; --wash:#F8F1F8; --success:#356B4D; --success-bg:#E6F1E8; --warning:#77521D; --warning-bg:#FFF0D5; --danger:#9C3D48; --danger-bg:#FBE8E8 }
+    * { box-sizing:border-box }
+    body { margin:0; background:var(--oat); color:var(--ink); font:16px/1.5 "Trebuchet MS", system-ui, sans-serif }
+    main { max-width:920px; margin:auto; padding:2rem 1.25rem 9rem }
+    h1 { color:var(--plum); font-size:1.8rem; margin:0 0 .3rem }
+    h2 { color:var(--plum); font-size:1.2rem; margin:0 }
+    .muted { color:var(--muted); font-size:.93rem }
+    code { background:var(--lilac); border-radius:6px; padding:.05rem .35rem; font-size:.9em }
+    button { min-height:44px; border:1px solid var(--line); border-radius:999px; background:var(--surface); color:var(--plum); font:inherit; font-weight:700; padding:.55rem 1.1rem; cursor:pointer }
+    button.primary { background:var(--plum); border-color:var(--plum); color:#fff }
+    button:focus-visible, textarea:focus-visible, input:focus-visible + label { outline:3px solid var(--plum); outline-offset:2px }
+    .intro { display:flex; gap:.6rem; flex-wrap:wrap; margin:1rem 0 1.4rem }
+    .intro span { background:var(--surface); border:1px solid var(--line); border-radius:999px; padding:.3rem .85rem; font-size:.92rem }
+    .filters { display:flex; gap:.5rem; flex-wrap:wrap; margin:0 0 1rem }
+    .filters button { min-height:38px; padding:.35rem .9rem; font-size:.9rem }
+    .filters button[aria-pressed="true"] { background:var(--lilac); border-color:var(--lilac) }
+
+    .gap { background:var(--surface); border:1px solid var(--line); border-radius:22px; padding:1.1rem 1.2rem 1.2rem; margin:0 0 1rem; box-shadow:0 8px 24px rgba(73,56,79,.07) }
+    .gap[data-choice="texte"] { border-color:#B9D6BF }
+    .gap[data-choice="regenerer"] { border-color:#E8C9A0 }
+    .gap-head { display:flex; align-items:center; gap:.7rem; margin-bottom:.7rem }
+    .gap-num { flex:none; display:grid; place-items:center; width:34px; height:34px; border-radius:50%; background:var(--peach); color:var(--plum); font-weight:800 }
+    .gap-head small { display:block; color:var(--muted); font-size:.82rem }
+    .strip { display:flex; gap:.5rem; overflow-x:auto; padding-bottom:.3rem; margin:0 0 .7rem }
+    .thumb { flex:none; width:180px; padding:0; border:0; border-radius:14px; background:none; text-align:left; cursor:zoom-in }
+    .thumb img { width:180px; aspect-ratio:4/3; object-fit:cover; border-radius:14px; display:block; border:1px solid var(--line) }
+    .thumb span { display:block; font-size:.8rem; color:var(--muted); font-weight:700; padding:.2rem .2rem 0 }
+    .ecart { background:var(--warning-bg); border-radius:14px; padding:.6rem .8rem; margin:0 0 .8rem }
+    .ecart strong { color:var(--warning) }
+    .choice { display:grid; grid-template-columns:repeat(3,1fr); gap:4px; padding:4px; border:1px solid var(--line); border-radius:999px; background:var(--wash); margin:0 0 .8rem }
+    .choice input { position:absolute; opacity:0; pointer-events:none }
+    .choice label { display:flex; align-items:center; justify-content:center; gap:.35rem; min-height:40px; border-radius:999px; font-weight:700; font-size:.9rem; color:var(--muted); cursor:pointer; text-align:center; padding:0 .4rem }
+    .choice input:checked + label { background:var(--surface); color:var(--plum); box-shadow:0 2px 8px rgba(73,56,79,.14) }
+    .choice input:disabled + label { opacity:.4; cursor:not-allowed }
+    .edits { display:grid; gap:.8rem }
+    .edits[hidden] { display:none }
+    .edit h3 { font-size:.95rem; margin:0 0 .35rem; color:var(--plum) }
+    .before { margin:0 0 .4rem; padding:.45rem .7rem; border-radius:12px; background:var(--danger-bg); color:var(--ink); font-size:.92rem }
+    .before b { color:var(--danger); font-size:.78rem; text-transform:uppercase; letter-spacing:.05em; margin-right:.3rem }
+    .pair { display:grid; grid-template-columns:1fr 1fr; gap:.5rem }
+    .pair label { display:block; font-size:.8rem; font-weight:700; color:var(--muted); margin-bottom:.15rem }
+    textarea { width:100%; min-height:76px; border:1px solid var(--line-strong); border-radius:14px; padding:.5rem .65rem; font:inherit; font-size:.93rem; color:var(--ink); background:var(--surface); resize:vertical }
+    .chip { display:inline-block; background:var(--success-bg); color:var(--success); border-radius:999px; padding:.2rem .7rem; font-weight:700; font-size:.88rem }
+    .note { color:var(--muted); font-size:.9rem; margin:0 }
+
+    .bar { position:fixed; left:0; right:0; bottom:0; background:rgba(255,248,241,.97); backdrop-filter:blur(10px); border-top:1px solid var(--line); padding:.8rem 1.25rem calc(.8rem + env(safe-area-inset-bottom)) }
+    .bar-inner { max-width:920px; margin:auto; display:flex; gap:.6rem; align-items:center; flex-wrap:wrap }
+    .count { display:flex; gap:.4rem; flex-wrap:wrap; margin-right:auto }
+    .count span { border-radius:999px; padding:.25rem .75rem; font-size:.88rem; font-weight:700 }
+    .c-texte { background:var(--success-bg); color:var(--success) }
+    .c-laisser { background:var(--wash); color:var(--muted) }
+    .c-regenerer { background:var(--warning-bg); color:var(--warning) }
+    #status { width:100%; margin:.2rem 0 0; font-size:.9rem; color:var(--success) }
+    #status.error { color:var(--danger) }
+
+    dialog { border:0; border-radius:22px; padding:.6rem; max-width:min(1000px,95vw); background:var(--surface) }
+    dialog::backdrop { background:rgba(42,33,45,.6) }
+    dialog img { display:block; max-width:100%; max-height:80vh; border-radius:16px }
+    dialog p { margin:.4rem .3rem 0; font-weight:700; color:var(--plum) }
+    @media (max-width:640px) { .pair { grid-template-columns:1fr } .choice { grid-template-columns:1fr; border-radius:18px } .choice label { border-radius:14px } }
+    @media (prefers-reduced-motion:reduce) { * { transition:none !important; animation:none !important } }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Corriger les 17 petits écarts</h1>
+  <p class="muted">Outil local pour David. Pour chaque atelier : regarde les images, puis choisis <b>Corriger le texte</b>, <b>Laisser tel quel</b> ou <b>À régénérer</b>. Les textes proposés sont modifiables (français et anglais). Tes choix restent gardés dans ce navigateur jusqu’à l’enregistrement.</p>
+  <div class="intro"><span>🟡 Liste issue de <code>outils/relecture-images.md</code></span><span>Clique sur une image pour l’agrandir</span></div>
+  <div class="filters" role="group" aria-label="Filtrer les ateliers">
+    <button type="button" data-filter="tous" aria-pressed="true">Tous</button>
+    <button type="button" data-filter="texte" aria-pressed="false">À corriger</button>
+    <button type="button" data-filter="laisser" aria-pressed="false">Laissés tels quels</button>
+    <button type="button" data-filter="regenerer" aria-pressed="false">À régénérer</button>
+  </div>
+  <div id="list"></div>
+</main>
+
+<div class="bar">
+  <div class="bar-inner">
+    <div class="count" id="count" aria-live="polite"></div>
+    <button type="button" id="copyRegen">Copier la liste à régénérer</button>
+    <button type="button" id="download">Télécharger</button>
+    <button type="button" class="primary" id="save">Enregistrer dans creations.js</button>
+    <p id="status" role="status"></p>
+  </div>
+</div>
+
+<dialog id="zoom"><img alt=""><p></p></dialog>
+
+<script src="../creations.js"></script>
+<script>
+// Les 17 écarts « petits » de la relecture du 7 décembre 2026, avec la correction proposée.
+// choix : texte (appliquer les modifications), laisser, regenerer (noté dans la liste à régénérer, rien n'est modifié).
+const GAPS=[
+  {id:'bracelet',images:[1,2,4],ecart:'Case 2 : le fil est scotché à la table, ce que le texte ne dit pas. L’étape 4 « Coupe le fil » n’a pas d’image à elle.',choix:'texte',
+   edits:[{etape:0,fr:'Mesure le fil autour de ton poignet en gardant un peu de marge, puis scotche un bout sur la table.',en:'Measure the string around your wrist, leaving a little extra, then tape one end to the table.'},{materiel:'ruban adhésif'}]},
+  {id:'flower',images:[5,'resultat'],ecart:'Case 5 et résultat : la tige est en papier vert.',choix:'laisser',note:'Le matériel contient déjà « papier » et « ruban adhésif », et l’étape 5 décrit la tige : rien à corriger.'},
+  {id:'box',images:[1,2],ecart:'Case 2 : on voit deux feuilles au lieu d’une seule.',choix:'laisser',note:'Petit défaut visuel; à régénérer seulement s’il te gêne.'},
+  {id:'etoile-papier',images:[4,5],ecart:'Case 5 : deux étoiles assemblées avec une boucle de ruban.',choix:'laisser',note:'Le ruban est déjà dans le matériel et l’étape 5 décrit l’assemblage : rien à corriger.'},
+  {id:'flocons-papier',images:[2,3,4],ecart:'Case 2 : feuille pliée en deux seulement. Les cases 3 et 4 séparent « dessiner » et « découper », alors que le texte les regroupe à l’étape 3.',choix:'texte',
+   edits:[{etape:2,fr:'Dessine des petites formes sur les bords du triangle plié.',en:'Draw little shapes along the edges of the folded triangle.'},{etape:3,fr:'Découpe les formes, puis déplie le papier pli par pli, doucement, sans tirer pour ne pas le déchirer.',en:'Cut out the shapes, then unfold the paper one fold at a time, gently, without pulling so it does not tear.'}]},
+  {id:'carnet-cousu',images:[3,4,5],ecart:'Case 4 : la couverture est déjà décorée pendant qu’on fait le nœud.',choix:'laisser',note:'Acceptable : la décoration fait partie de l’étape 4.'},
+  {id:'enveloppes-pliees',images:[4,5,'resultat'],ecart:'Résultat : une initiale en feutrine apparaît sur l’enveloppe, sans être décrite.',choix:'laisser',note:'La fente de la case 5 est déjà dans l’étape 5. Le « L » est décoratif.'},
+  {id:'planeur-papier',images:[3,4],ecart:'Case 4 : l’avion est déjà plié en deux quand on le décore.',choix:'laisser',note:'Acceptable : l’étape 4 dit « plie, puis décore ».'},
+  {id:'papillons-accordeon',images:[1,2],ecart:'Le papier est déjà imprimé de fleurs : l’action « décore » de l’étape 2 n’est pas montrée.',choix:'texte',
+   edits:[{etape:1,fr:'Choisis des papiers à motifs ou décore-les, puis plie chacun en accordéon.',en:'Pick patterned paper or decorate it, then fold each piece like an accordion.'}]},
+  {id:'boite-secrets',images:[4,5],ecart:'Une initiale en feutrine est collée sur la boîte (décrite à l’étape 5), mais la feutrine n’est pas dans le matériel.',choix:'texte',edits:[{materiel:'feutrine'}]},
+  {id:'boule-noel-feutrine',images:[4,5],ecart:'Le bord des cercles est cousu sur les images, alors que le texte parle seulement de colle.',choix:'texte',
+   edits:[{etape:3,fr:'Colle ou couds le tour des deux cercles, avec une boucle de ruban glissée entre eux.',en:'Glue or sew around the edge of the two circles, with a ribbon loop tucked between them.'}]},
+  {id:'bonhomme-chaussette',images:[1,2,3],ecart:'Retourner la chaussette et la fermer avec l’élastique (étape 2) n’est pas montré.',choix:'laisser',note:'Acceptable : le texte suffit pour ce geste.'},
+  {id:'herbier-cadre',images:[4,5,'resultat'],ecart:'Les noms des fleurs (étape 4) n’apparaissent sur aucune image; le résultat est dans un cadre en bois.',choix:'texte',
+   edits:[{etape:3,fr:'Colle-les délicatement avec un peu de colle et, si tu veux, écris leur nom.',en:'Glue them gently with a little glue and, if you like, write their names.'}],note:'Le cadre est déjà mentionné à l’étape 5 (« dans un cadre ou affiche-la »).'},
+  {id:'animal-argile',images:[4,5,'resultat'],ecart:'L’animal n’est jamais peint sur les images, alors que l’étape 4 dit « peins ».',choix:'texte',
+   edits:[{etape:3,fr:'Trace les détails avec un cure-dent et laisse sécher. Tu peux ensuite le peindre, ou le garder couleur argile.',en:'Draw the details with a toothpick and let it dry. You can then paint it, or keep it clay-colored.'}]},
+  {id:'medaillons-pate-sel',images:[3,4],ecart:'La cuisson par un adulte (étape 4) n’est pas montrée.',choix:'laisser',note:'Acceptable : la cuisson est faite par un adulte.'},
+  {id:'poussin-pompon',images:[2,3],ecart:'Le nœud au milieu et le retrait des cartons ne sont pas montrés.',choix:'laisser',note:'Acceptable.'},
+  {id:'mangeoire-oiseaux',images:[4,5],ecart:'Case 4 : la mangeoire est déjà accrochée à une branche, en intérieur, avant la case 5 où on la tient.',choix:'laisser',note:'Acceptable.'}
+];
+const HEADER_FALLBACK=`// La Fabrique du Jour — contenu éditorial (créations et calendrier).
+// Ce fichier ne contient que des données : il peut être modifié sans toucher à index.html.
+// Après une modification, changer l'identifiant CACHE dans sw.js pour que les téléphones reçoivent la mise à jour.
+`;
+const MARK='window.FABRIQUE_CONTENU = ';
+const STORE='fdj-outil-ecarts';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const data=window.FABRIQUE_CONTENU;
+const byId=Object.fromEntries((data?.creations||[]).map(c=>[c.id,c]));
+let saved={};try{saved=JSON.parse(localStorage.getItem(STORE))||{}}catch{}
+// État de travail : choix et textes modifiés, repris du navigateur s'ils existent.
+const state=GAPS.map(g=>{const s=saved[g.id]||{};return {...g,choix:s.choix||g.choix,edits:(g.edits||[]).map((e,i)=>({...e,...(s.edits?.[i]||{})}))}});
+const persist=()=>{const out={};state.forEach(g=>{out[g.id]={choix:g.choix,edits:g.edits.map(e=>e.materiel?{}:{fr:e.fr,en:e.en})}});localStorage.setItem(STORE,JSON.stringify(out))};
+let filter='tous';
+
+function imgSrc(id,n){return n==='resultat'?`../assets/creations/${id}/resultat.webp`:`../assets/creations/${id}/etape-${n}.webp`}
+function render(){
+  const list=document.querySelector('#list');
+  if(!data){list.innerHTML='<p class="gap">Le fichier <code>creations.js</code> n’a pas pu être chargé.</p>';return}
+  list.innerHTML=state.map((g,gi)=>{const c=byId[g.id];if(!c)return '';const canFix=g.edits.length>0;
+    const editsHtml=g.edits.map((e,ei)=>e.materiel
+      ?`<div class="edit"><h3>Matériel</h3>${c.materiel.includes(e.materiel)?`<p class="note">« ${esc(e.materiel)} » est déjà dans le matériel.</p>`:`<span class="chip">+ ajouter « ${esc(e.materiel)} »</span> <span class="muted">au matériel actuel : ${esc(c.materiel.join(', '))}</span>`}</div>`
+      :`<div class="edit"><h3>Étape ${e.etape+1}</h3><p class="before"><b>Avant</b>${esc(c.etapes[e.etape])}</p><div class="pair"><div><label for="fr-${gi}-${ei}">Français</label><textarea id="fr-${gi}-${ei}" data-g="${gi}" data-e="${ei}" data-lang="fr">${esc(e.fr)}</textarea></div><div><label for="en-${gi}-${ei}">English</label><textarea id="en-${gi}-${ei}" data-g="${gi}" data-e="${ei}" data-lang="en">${esc(e.en)}</textarea></div></div></div>`).join('');
+    return `<article class="gap" data-choice="${g.choix}" ${filter!=='tous'&&filter!==g.choix?'hidden':''}>
+      <div class="gap-head"><span class="gap-num">${gi+1}</span><div><h2>${esc(c.titre)}</h2><small>${esc(g.id)} · ${esc(c.type)}</small></div></div>
+      <div class="strip">${g.images.map(n=>`<button type="button" class="thumb" data-zoom="${imgSrc(g.id,n)}" data-caption="${esc(c.titre)} — ${n==='resultat'?'résultat':'étape '+n}"><img src="${imgSrc(g.id,n)}" alt="${n==='resultat'?'Résultat':'Étape '+n}" loading="lazy"><span>${n==='resultat'?'Résultat':'Étape '+n}${n!=='resultat'&&c.etapes[n-1]?' : '+esc(c.etapes[n-1].slice(0,60))+(c.etapes[n-1].length>60?'…':''):''}</span></button>`).join('')}</div>
+      <p class="ecart"><strong>Écart :</strong> ${esc(g.ecart)}</p>
+      <div class="choice" role="radiogroup" aria-label="Que faire pour ${esc(c.titre)} ?">
+        ${[['texte','✏️ Corriger le texte'],['laisser','👌 Laisser tel quel'],['regenerer','🎨 À régénérer']].map(([v,l])=>`<input type="radio" name="choix-${gi}" id="c-${gi}-${v}" value="${v}" data-g="${gi}" ${g.choix===v?'checked':''} ${v==='texte'&&!canFix?'disabled':''}><label for="c-${gi}-${v}">${l}</label>`).join('')}
+      </div>
+      ${canFix?`<div class="edits" ${g.choix==='texte'?'':'hidden'}>${editsHtml}</div>`:''}
+      ${g.note?`<p class="note">${esc(g.note)}</p>`:''}
+    </article>`}).join('');
+  updateCount();
+}
+function updateCount(){const n=k=>state.filter(g=>g.choix===k).length;document.querySelector('#count').innerHTML=`<span class="c-texte">${n('texte')} à corriger</span><span class="c-laisser">${n('laisser')} laissés</span><span class="c-regenerer">${n('regenerer')} à régénérer</span>`}
+function status(msg,error=false){const el=document.querySelector('#status');el.textContent=msg;el.className=error?'error':''}
+
+document.addEventListener('change',e=>{const t=e.target;if(t.matches('.choice input')){const g=state[+t.dataset.g];g.choix=t.value;persist();const card=t.closest('.gap');card.dataset.choice=g.choix;const ed=card.querySelector('.edits');if(ed)ed.hidden=g.choix!=='texte';updateCount();if(filter!=='tous'&&filter!==g.choix)card.hidden=true}});
+document.addEventListener('input',e=>{const t=e.target;if(t.matches('textarea[data-g]')){state[+t.dataset.g].edits[+t.dataset.e][t.dataset.lang]=t.value;persist()}});
+document.addEventListener('click',e=>{const z=e.target.closest('[data-zoom]');if(z){const d=document.querySelector('#zoom');d.querySelector('img').src=z.dataset.zoom;d.querySelector('img').alt=z.dataset.caption;d.querySelector('p').textContent=z.dataset.caption;d.showModal();return}
+  const f=e.target.closest('[data-filter]');if(f){filter=f.dataset.filter;document.querySelectorAll('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',b===f));render()}});
+document.querySelector('#zoom').addEventListener('click',e=>e.currentTarget.close());
+
+// Applique les corrections choisies sur une copie des données; renvoie aussi un résumé.
+function applyTo(content){
+  const copy=JSON.parse(JSON.stringify(content));const done=[];
+  for(const g of state){if(g.choix!=='texte')continue;const c=copy.creations.find(x=>x.id===g.id);if(!c)continue;
+    for(const e of g.edits){
+      if(e.materiel){if(!c.materiel.includes(e.materiel)){c.materiel.push(e.materiel);done.push(`${g.id} : matériel + ${e.materiel}`)}continue}
+      const fr=e.fr.trim(),en=e.en.trim();if(!fr||!en)throw new Error(`${c.titre}, étape ${e.etape+1} : le texte français et le texte anglais sont obligatoires.`);
+      if(c.etapes[e.etape]!==fr){c.etapes[e.etape]=fr;done.push(`${g.id} : étape ${e.etape+1}`)}
+      if(c.en?.etapes&&c.en.etapes[e.etape]!==en)c.en.etapes[e.etape]=en;
+    }}
+  return {copy,done};
+}
+const build=(header,content)=>header+MARK+JSON.stringify(content,null,2)+';\n';
+function splitFile(text){const i=text.indexOf(MARK);if(i<0)throw new Error('Ce fichier ne ressemble pas à creations.js.');return {header:text.slice(0,i),content:JSON.parse(text.slice(i+MARK.length).replace(/;\s*$/,''))}}
+
+document.querySelector('#save').addEventListener('click',async()=>{
+  if(!window.showOpenFilePicker){status('Ce navigateur ne peut pas écrire le fichier : utilise « Télécharger », puis remplace creations.js.',true);return}
+  try{
+    const [handle]=await window.showOpenFilePicker({types:[{description:'creations.js',accept:{'text/javascript':['.js']}}]});
+    const file=await handle.getFile();if(file.name!=='creations.js')throw new Error('Choisis le fichier creations.js à la racine du projet.');
+    const {header,content}=splitFile(await file.text());const {copy,done}=applyTo(content);
+    if(!done.length){status('Aucune modification à enregistrer : le fichier est déjà à jour.');return}
+    const writable=await handle.createWritable();await writable.write(build(header,copy));await writable.close();
+    status(`✓ ${done.length} modification${done.length>1?'s':''} enregistrée${done.length>1?'s':''} dans creations.js. Pense à changer CACHE dans sw.js (ou demande-le à Claude).`);
+  }catch(err){if(err.name!=='AbortError')status(err.message||String(err),true)}
+});
+document.querySelector('#download').addEventListener('click',async()=>{
+  try{let header=HEADER_FALLBACK,content=data;
+    try{const r=await fetch('../creations.js',{cache:'no-store'});if(r.ok)({header,content}=splitFile(await r.text()))}catch{}
+    const {copy,done}=applyTo(content);
+    const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([build(header,copy)],{type:'text/javascript'}));a.download='creations.js';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+    status(`Fichier téléchargé (${done.length} modification${done.length>1?'s':''}). Remplace creations.js à la racine du projet par ce fichier.`);
+  }catch(err){status(err.message||String(err),true)}
+});
+document.querySelector('#copyRegen').addEventListener('click',async()=>{
+  const list=state.filter(g=>g.choix==='regenerer');
+  if(!list.length){status('Aucun atelier marqué « À régénérer ».');return}
+  const text=list.map(g=>`- ${g.id}-atelier-6.png (${byId[g.id]?.titre||g.id}) : ${g.ecart}`).join('\n');
+  try{await navigator.clipboard.writeText(text);status(`Liste copiée (${list.length} atelier${list.length>1?'s':''}).`)}catch{status(text)}
+});
+render();
+</script>
+</body>
+</html>

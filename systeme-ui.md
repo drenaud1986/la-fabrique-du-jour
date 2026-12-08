@@ -47,6 +47,7 @@ Les pastels sont des fonds, jamais la seule différence entre états. Les textes
 |---|---|---|
 | Bouton principal (`.primary`) | Prune, texte blanc, pilule | Survol/pression discrets; focus visible; désactivé avec opacité et curseur explicites |
 | Bouton secondaire | Fond blanc, bord doux, texte prune | Utilisé pour favoris, retour et actions secondaires |
+| Téléchargement (`.download-button`) | Lien au style de bouton secondaire, bord prune 2 px, pleine largeur (440 px max), icône ⇩ et phrase d’aide en dessous | Sur la fiche, sous le matériel, seulement quand l’atelier a un PDF (« Télécharger le coloriage » ou « Télécharger le modèle à imprimer »); focus visible, attribut `download` |
 | Bouton texte (`.text`) | Sans fond, libellé visible | Pour les actions moins fréquentes; zone tactile conservée |
 | Carte activité (`.activity`) | Photo carrée, titre, durée, difficulté, matériel | Favori avec `aria-pressed`; ouvrir la fiche par un bouton libellé; la photo (`.photo-link`, hors tabulation) ouvre aussi la fiche au toucher |
 | Carte vedette (`.today-hero`) | Grande photo, fond lavande, date, badges pratiques, action | Toujours unique sur l’accueil; donne le ton quotidien sans compteur de série |
@@ -76,7 +77,7 @@ Les fonctions `slot`, `meta` et `activityRow` fournissent les motifs communs aux
 | Matériel | Fournitures disponibles et recommandations compatibles | Ajouter, retirer, voir les idées correspondant à une matière |
 | Carnet | Galerie privée en deux colonnes (`.notebook-grid`), dates, titres, photos personnelles ou image modèle; « Mes petites fiertés » (`.pride-grid`) | Enregistrer et supprimer après confirmation; état vide si aucune réalisation |
 | Favoris | Liste compacte des idées gardées | Ouvrir une fiche ou retirer le favori |
-| Collections / défis | Sept collections tirées des ateliers (saisons et familles), cartes pastel en alternance, nombre d’idées et de réalisations; défi libre et petite fierté | Ouvrir une collection pour voir ses idées (`← Collections` pour revenir); explorer sans échéance |
+| Collections / défis | Huit collections (dont « À imprimer ») tirées des ateliers (saisons et familles), cartes pastel en alternance, nombre d’idées et de réalisations; défi libre et petite fierté | Ouvrir une collection pour voir ses idées (`← Collections` pour revenir); explorer sans échéance |
 | Archive | Les sept idées quotidiennes précédentes | Ouvrir une activité antérieure; aucun indicateur de retard ou de série |
 | Réglages | Profil enfant, transfert, langue, installation, retours et crédits | Enregistrer le profil, importer/exporter une sauvegarde, changer de langue, partager un retour |
 

@@ -114,6 +114,18 @@ Le projet est au stade du prototype haute fidélité navigable. La recherche et 
 - Images : les 38 planches du lot 1 ont été importées le 8 décembre 2026 dans `assets/creations/<id>/` (cinq étapes et un résultat chacune); les 98 ateliers ont désormais tous leurs images. Les originaux sont rangés dans `images-a-importer/importees/`.
 - Non inclus dans ce lot : coloriages PDF et escape game (décisions en attente). Service worker `v25`.
 
+## Lot 2 : printemps, coloriages et escape game (8 décembre 2026)
+
+- 39 fiches pour mars-avril 2027 : 15 de printemps et de Pâques (Pâques le 28 mars), 3 coloriages, une « Journée escape game » et 20 pour toute l’année. Elles occupent 39 des 61 jours de mars-avril; le 1er mars (tulipes) et les 27-28 mars (poussin, œufs en carton) gardent leurs ateliers.
+- **Coloriages en PDF** : un bouton « ⇩ Télécharger le coloriage » apparaît sur la fiche quand elle a un champ `coloriage` (ou « Télécharger le modèle à imprimer » pour un champ `modele`). Les PDF sont rangés avec les images de l’atelier (`assets/creations/<id>/coloriage.pdf`), gardés hors ligne avec elles, et le service worker ne remplace plus un PDF ouvert par la page de l’appli.
+- Les dessins sont vectoriels et sans texte (le même PDF sert en français et en anglais) : mandala, montgolfières par numéros (légende à colorier avec ses propres couleurs) et jardin de printemps. Ils sont écrits dans `outils/coloriages/dessins.js`; `node outils/creer-coloriages.js` crée les PDF avec Edge sans fenêtre, plus un aperçu PNG par page dans `images-a-importer/modeles/`.
+- **Escape game** : une seule fiche, trois épreuves enchaînées (message codé, encre invisible, puzzle) qui donnent chacune un chiffre du code de la boîte au trésor. Son modèle PDF de deux pages contient la roue de chiffrement à découper, les trois cartes d’épreuve, la carte cadenas et une grille pour le message codé.
+- Nouvelle collection « À imprimer » (fiches avec un PDF); Pâques et Nature reçoivent les nouveaux ateliers de saison.
+- Traduction : un texte sans traduction exacte est maintenant traduit en une seule passe, expressions les plus longues d’abord (avant, « plat » abîmait « paper plate » et « template »). Un contrôle du testeur le vérifie.
+- Taille indiquée pour « Tout garder pour le hors ligne » : environ 25 Mo (23 Mo d’images après le lot 2).
+- Le bouton de téléchargement apparaît aussi à l’étape 1 du tutoriel, et la consigne dit « Touche « Télécharger le coloriage » ».
+- Images : les 39 planches sont importées (8 décembre 2026; prompts dans `outils/prompts-lot-2.txt`). Celle des « Œufs vidés décorés » a été refaite une fois (4 cases sur une ligne et un bout de visage dans la première version). Les 137 ateliers ont tous leurs images. Service worker `v26`.
+
 ## Limites du prototype
 
 - Toutes les données restent dans le navigateur. Effacer ses données de site peut supprimer le carnet et les réglages.
@@ -137,3 +149,9 @@ Après avoir démarré `serve.js`, ouvrir le prototype dans un navigateur et par
 7. Le rendu mobile étroit, le focus clavier, les images et la barre de navigation.
 
 Ces points sont une liste de reprise pour Claude Code; les changements récents des réglages doivent encore être parcourus manuellement dans un navigateur.
+
+## Lot 2 de nouveaux ateliers (8 décembre 2026)
+
+- Les 39 planches du lot 2 ont été générées depuis le document de prompts fourni, sous la forme <id>-atelier-6.png, dans images-a-importer/.
+- Contrôle visuel d’ensemble effectué : 39 fichiers présents, grilles 3 × 2 avec cinq étapes et un résultat final sans mains. oeufs-decores-atelier-6.png a été régénérée le 8 décembre à la demande de David. Le contenu n’a pas encore été découpé ni importé dans l’application; les planches restent à importer avec outils/importer-images.html.
+

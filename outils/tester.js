@@ -96,6 +96,16 @@ const noter=(nom,ok,detail='')=>{resultats.push({nom,ok,detail});console.log(`${
       const nav=$('.bottom-nav').textContent;const titre=$('main h2').textContent;const ok=/Home|Explore/.test(nav)&&!/fabrique/i.test(titre);
       await clic('#headerSettings');const s2=$('#appLanguage');s2.value='fr';s2.dispatchEvent(new Event('change',{bubbles:true}));await attendre(300);return ok||('navigation «'+nav.trim()+'», titre «'+titre+'»')`));
     await controle('Hors ligne : le service worker est actif',avec(`if(!('serviceWorker' in navigator))return 'non pris en charge';const r=await Promise.race([navigator.serviceWorker.ready.then(()=>true),attendre(8000).then(()=>'pas prêt après 8 s')]);return r`));
+    await controle('Coloriage : bouton « Télécharger le coloriage » (fiche et étape 1) et vrai PDF',avec(`await clic('.bottom-nav [data-page="explore"]');const q=$('#q');q.value='mandala';q.dispatchEvent(new Event('input',{bubbles:true}));await attendre(400);
+      await clic('[data-open="coloriage-mandala"]');const a=$('a[data-printable]');if(!a)return 'bouton absent';if(!/Télécharger le coloriage/.test(a.textContent))return 'libellé : '+a.textContent;
+      const r=await fetch(a.getAttribute('href'),{cache:'no-store'});const debut=new TextDecoder().decode((await r.arrayBuffer()).slice(0,5));
+      if(!(r.ok&&debut==='%PDF-'&&a.hasAttribute('download')))return 'réponse '+r.status+' '+r.headers.get('content-type')+' '+debut;
+      await clic('[data-start]');const dansTuto=!!$('a[data-printable]');await clic('[data-exit-tutorial]');return dansTuto||'bouton absent de l’étape 1 du tutoriel'`));
+    await controle('… (suite) collection « À imprimer » avec les coloriages et le modèle',avec(`await clic('.bottom-nav [data-page="explore"]');await clic('.collections-banner');await clic('[data-open-collection="imprimer"]');const n=$$('main .activity').length;return n>=4||'idées : '+n`));
+    await controle('Anglais : le matériel d’une fiche est traduit sans mots abîmés',avec(`await clic('#headerSettings');const s=$('#appLanguage');s.value='en';s.dispatchEvent(new Event('change',{bubbles:true}));await attendre(400);
+      await clic('.bottom-nav [data-page="explore"]');const q=$('#q');q.value='escape';q.dispatchEvent(new Event('input',{bubbles:true}));await attendre(400);await clic('[data-open="journee-escape-game"]');
+      const texte=$('main .section p').textContent;await clic('#headerSettings');const s2=$('#appLanguage');s2.value='fr';s2.dispatchEvent(new Event('change',{bubbles:true}));await attendre(300);
+      return /^printed template, scissors, split pin/.test(texte)||texte`));
     await controle('Mise à jour : plus de bandeau à cliquer',avec(`return !$('#updateBanner')||'bandeau encore présent'`));
 
     noter('Aucune erreur JavaScript pendant le parcours',!erreurs.length,erreurs.slice(0,3).join(' | '));

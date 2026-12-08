@@ -1,6 +1,6 @@
 // Service worker de La Fabrique du Jour.
 // Changer CACHE à chaque modification des fichiers hors ligne : la page appliquera la mise à jour toute seule.
-const CACHE='fabrique-jour-ui-v25';
+const CACHE='fabrique-jour-ui-v26';
 // Images des ateliers : cache à part, gardé d'une version à l'autre (la page y range aussi la semaine à venir).
 // Si des images sont remplacées sous le même nom, changer ce numéro ici ET dans index.html (IMAGE_CACHE).
 const IMAGE_CACHE='fdj-images-2';
@@ -19,7 +19,7 @@ self.addEventListener('fetch',event=>{
   if(url.origin!==self.location.origin)return;
   // Outils locaux (outils/…) : jamais servis depuis le cache de l'application.
   if(url.pathname.includes('/outils/'))return;
-  if(request.mode==='navigate'){
+  if(request.mode==='navigate'&&!url.pathname.endsWith('.pdf')){
     // Page : version en cache d'abord (démarrage rapide, hors ligne), sinon réseau.
     event.respondWith(caches.match('./index.html').then(hit=>hit||fetch(request)).catch(()=>caches.match('./index.html')));
     return;

@@ -52,7 +52,7 @@ Tant qu’une image manque, l’application affiche une vignette pastel avec l�
 2. Lui donner un `id` unique (minuscules, chiffres, tirets), remplir le texte français, puis la partie `en`.
 3. Écrire un prompt pour la photo du résultat (`promptImage`) et un par étape (`promptsEtapes`), puis importer les images avec l’outil (section précédente).
 4. Dans `calendrier`, associer des dates `"AAAA-MM-JJ"` à cet `id`. Un jour absent du calendrier reçoit une création par rotation.
-5. Changer l’identifiant `CACHE` dans `sw.js`, pour que les téléphones proposent la mise à jour.
+5. Changer l’identifiant `CACHE` dans `sw.js`, pour que les téléphones reçoivent la mise à jour.
 
 Une fiche retirée ne casse rien : les favoris, la progression et les imports qui la citent sont nettoyés, et les créations déjà gardées dans le carnet restent visibles.
 
@@ -62,11 +62,12 @@ Une fiche retirée ne casse rien : les favoris, la progression et les imports qu
 - `creations.js` contient les 60 fiches (français et anglais, prompts d’images) et le calendrier de la création du jour. Son en-tête explique comment ajouter une création ou planifier un jour.
 - `outils/importer-images.html` importe les images générées; `outils/prompts-images.txt` liste tous les prompts. `images-a-importer/` (non versionné) reçoit les images à importer.
 - `assets/` contient les photos de démonstration en WebP.
-- `assets/icons/` contient les icônes PNG tirées de l’illustration choisie par Lucie (`assets/icons/source/icone-lucie-512.png`) : 192 et 512 px à coins transparents, versions « maskable » à fond plein pour Android, et `apple-touch-icon.png` (180 px, iPhone/iPad). `favicon.ico` est à la racine. Régénérer ces tailles depuis la source si l’icône change.
+- `assets/icons/` contient les icônes PNG tirées de l’illustration choisie par la testeuse (`assets/icons/source/icone-source-512.png`) : 192 et 512 px à coins transparents, versions « maskable » à fond plein pour Android, et `apple-touch-icon.png` (180 px, iPhone/iPad). `favicon.ico` est à la racine. Régénérer ces tailles depuis la source si l’icône change.
 - `manifest.webmanifest` décrit l’installation de l’application.
-- `sw.js` met en cache la coque du prototype et les images. Une nouvelle version s’installe en arrière-plan et l’application propose « Mettre à jour » (changer l’identifiant `CACHE` à chaque modification des fichiers hors ligne).
+- `sw.js` met en cache la coque du prototype et les images. Une nouvelle version s’installe en arrière-plan et l’application l’applique toute seule au prochain moment sans risque (lancement, retour à l’accueil) (changer l’identifiant `CACHE` à chaque modification des fichiers hors ligne).
 
 Pendant le développement, le service worker sert la version en cache : après une modification, changer `CACHE` dans `sw.js`, ou désinscrire le service worker dans les outils du navigateur.
 - `serve.js` sert les fichiers statiques en local sur `127.0.0.1`.
+- `outils/tester.js` vérifie l’application automatiquement : `node outils/tester.js` lance le serveur et Edge ou Chrome sans fenêtre, parcourt les écrans principaux (accueil, Explorer, un atelier jusqu’au carnet, Réglages, rappel de sauvegarde, anglais, hors ligne, images des ateliers) et affiche ✓ / ✗. Si le navigateur n’est pas trouvé, indiquer son chemin dans la variable `NAVIGATEUR`.
 
 Le prototype n’a pas de backend, de compte utilisateur ni de synchronisation automatique entre appareils. Les données restent dans le navigateur jusqu’à leur export manuel.

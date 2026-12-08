@@ -2,7 +2,7 @@
 
 ## Où en est le projet
 
-Le projet est au stade du prototype haute fidélité navigable. La recherche et les parcours ont été définis, testés selon le retour rapporté, puis déclinés dans la direction visuelle choisie par Lucie. Cette étape porte sur l’interface et ses comportements de démonstration; elle ne constitue pas encore une application de production.
+Le projet est au stade du prototype haute fidélité navigable. La recherche et les parcours ont été définis, testés selon le retour rapporté, puis déclinés dans la direction visuelle choisie par la testeuse. Cette étape porte sur l’interface et ses comportements de démonstration; elle ne constitue pas encore une application de production.
 
 ## Parcours présents
 
@@ -12,7 +12,7 @@ Le projet est au stade du prototype haute fidélité navigable. La recherche et 
 - Tutoriel à étapes, progression conservée et reprise ultérieure.
 - Fin d’activité avec photo et note facultatives.
 - Matériel, carnet privé, favoris, collections/défi et archive des sept jours précédents.
-- Réglages accessibles depuis l’en-tête : profil enfant (nom affiché, fille ou garçon, fille par défaut, âge, icône), statistiques, Français/English, import/export de sauvegarde, installation PWA si le navigateur la propose, retour d’expérience et crédits David RENAUD.
+- Réglages accessibles depuis l’en-tête : profil enfant (nom affiché, fille ou garçon, fille par défaut, âge, icône), Français/English, import/export de sauvegarde, installation PWA si le navigateur la propose, retour d’expérience et crédits David RENAUD.
 
 ## Socle PWA — étape 1 (1er décembre 2026)
 
@@ -22,7 +22,7 @@ Le projet est au stade du prototype haute fidélité navigable. La recherche et 
 - Photos converties en WebP (2,4 Mo → 1,2 Mo au total).
 - Aide d’installation pas à pas pour iPhone/iPad dans les Réglages (FR/EN).
 - Service worker en cache `v8` avec les nouvelles ressources.
-- Icône remplacée par l’illustration choisie par Lucie (pelote de laine).
+- Icône remplacée par l’illustration choisie par la testeuse (pelote de laine).
 - Reportés : captures d’écran du manifest (fenêtre d’installation enrichie d’Android) et raccourcis d’application, qui demandent des adresses directes vers les écrans.
 
 ## Hors ligne et données — étape 2 (1er décembre 2026)
@@ -36,7 +36,7 @@ Le projet est au stade du prototype haute fidélité navigable. La recherche et 
 
 ## En-tête et contenu — étape 3 (1er décembre 2026)
 
-- En-tête : logo de Lucie à gauche, boutons ronds icône seule pour Réglages et Favoris; la photo d’une carte activité ouvre aussi la fiche.
+- En-tête : logo dessiné par la testeuse à gauche, boutons ronds icône seule pour Réglages et Favoris; la photo d’une carte activité ouvre aussi la fiche.
 - Fiches déplacées dans `creations.js` (français, anglais et calendrier), avec contrôle des fiches incomplètes et message si le contenu ne se charge pas.
 - Création du jour choisie par le calendrier, avec rotation si la date n’est pas planifiée; les jours déjà affichés sont inchangés.
 - Favoris, progression, collections et imports tolèrent une fiche retirée du contenu.
@@ -84,15 +84,35 @@ Le projet est au stade du prototype haute fidélité navigable. La recherche et 
 - Tutoriel : toucher l’image d’une étape l’agrandit (sur téléphone en portrait, elle s’affiche plus haute et se fait glisser de côté); glisser du doigt vers la gauche ou la droite change d’étape (les boutons restent); pour un atelier avec temps d’attente, quitter après la 1re étape affiche « Laisse sécher : reviens dans … » et la carte « À reprendre » de l’accueil indique le temps restant, puis « Ça doit être sec ».
 - Installation Android : raccourcis « Idée du jour » (`./?ecran=jour`) et « Mon carnet » (`./?ecran=carnet`) dans le manifeste; trois captures d’écran téléphone (`assets/screenshots/`, 824 × 1830) pour la fenêtre d’installation. Elles ne sont pas mises en cache hors ligne.
 - Service worker `v21`.
-- Les 17 petits écarts images/textes sont tranchés : 7 étapes ou matériels corrigés en français et en anglais, 10 laissés (détail dans `outils/relecture-images.md`). Restent les 7 ateliers 🔴 à régénérer. Service worker `v22`.
+- Les 17 petits écarts images/textes sont tranchés : 7 étapes ou matériels corrigés en français et en anglais, 10 laissés (détail dans `outils/relecture-images.md`). Les 7 ateliers 🔴 ont été réglés le 8 décembre. Service worker `v22`.
+
+## Réglages, fiche et Explorer (8 décembre 2026)
+
+- Réglages : profil enregistré tout seul; statistiques cliquables (carnet, favoris, matériel, atelier en cours); Exporter vert et Importer rouge sur une ligne; « Hors ligne » avant la sauvegarde; bouton « Installer l’application » toujours présent, avec la marche à suivre si besoin; retour d’expérience dans une fenêtre qui prépare un email vers David; crédit avec davidrenaud.fr.
+- Fiche : grand bouton « Commencer le tutoriel », favori centré. Fin d’atelier : grande zone « Ajouter ma photo ». Prénom repris à l’accueil, en fin d’atelier et dans le message du carnet.
+- Explorer : bandeau « Collections créatives » en haut; 30 idées à la fois avec « Voir les idées suivantes »; « Affiner les idées » repliable, en pastilles.
+- Service worker `v23`.
+
+## Vie privée, mises à jour et carnet (8 décembre 2026)
+
+- Dépôt public : le prénom de la testeuse est retiré de tous les fichiers suivis (remplacé par « la testeuse »), la source de l’icône renommée `icone-source-512.png`, les chemins locaux de l’ordinateur retirés des liens; l’adresse de retour n’est plus écrite en clair dans le code. Les anciennes versions restent dans l’historique Git.
+- Mise à jour automatique : plus de bandeau « Mettre à jour »; la nouvelle version s’applique au lancement (si rien n’a encore été touché), au retour à l’accueil ou au retour dans l’application après 10 minutes, jamais pendant un tutoriel, une fin d’atelier ou une fenêtre ouverte. La toute première mise à jour vers cette version affiche encore l’ancien bandeau une dernière fois.
+- Statistiques déplacées des Réglages vers le Carnet.
+- Âge de 6 à 16 ans.
+- Rappel de sauvegarde tous les 30 jours à l’accueil (si le carnet contient des créations), date de la dernière sauvegarde dans les Réglages; clé `fdj-backup`.
+- Test automatique `outils/tester.js` (21 contrôles).
+- Collections : « Fleurs en papier récupéré » rejoint Pâques et printemps, « Petits monstres pompons » rejoint Halloween et automne.
+- Prompts corrigés des 7 planches 🔴 dans `outils/prompts-7-planches-a-refaire.txt` (une conversation par atelier, liste de vérification pour chacun); `outils/prompts-images.txt` régénéré depuis les étapes actuelles.
+- Les 7 ateliers 🔴 sont réglés : nouvelles planches importées pour le cœur origami, le tangram, les aimants, le bougeoir et la trousse (cache d’images `fdj-images-2`); porte-bague et marque-page gardent leurs images et leurs étapes ont été réécrites pour les suivre.
+- Service worker `v24`.
 
 ## Limites du prototype
 
 - Toutes les données restent dans le navigateur. Effacer ses données de site peut supprimer le carnet et les réglages.
 - Le transfert demande d’exporter un fichier JSON sur le premier téléphone puis de l’importer sur le second; il n’y a pas de synchronisation cloud.
-- Le formulaire de retour ne contacte pas directement le créateur : il ouvre le partage du téléphone ou télécharge un fichier texte.
+- Le retour d’expérience prépare un email vers David dans la messagerie de la personne : il faut une application mail configurée sur l’appareil.
 - Le bouton Installer dépend de l’événement d’installation envoyé par le navigateur (Chrome, Edge, Android). Sur iPhone/iPad, qui n’envoie pas cet événement, les Réglages affichent une aide pas à pas « Partager → Sur l’écran d’accueil ». L’ouverture directe du fichier HTML ne fournit pas cette fonction; utiliser le site en ligne HTTPS ou le serveur localhost.
-- Les 52 nouvelles fiches sont rédigées mais pas encore testées en vrai : les faire avec Lucie avant publication et ajuster durées, difficultés et étapes. Les 360 images (planches générées par IA) sont en place; les relire avec les tutoriels réels avant publication.
+- Les 52 nouvelles fiches sont rédigées mais pas encore testées en vrai : les faire avec la testeuse avant publication et ajuster durées, difficultés et étapes. Les 360 images (planches générées par IA) sont en place; les relire avec les tutoriels réels avant publication.
 - Les photos sont des images de maquette. Les associer à des réalisations et étapes réellement vérifiées avant une diffusion.
 - L’interface anglaise est une traduction de démonstration. La relire avec un locuteur anglophone avant publication.
 
@@ -101,9 +121,9 @@ Le projet est au stade du prototype haute fidélité navigable. La recherche et 
 Après avoir démarré `serve.js`, ouvrir le prototype dans un navigateur et parcourir :
 
 1. Le bouton Réglages, l’enregistrement du profil et sa persistance après actualisation.
-2. Les statistiques après un tutoriel terminé, avec ou sans ajout au carnet.
+2. Les statistiques du carnet après un tutoriel terminé, avec ou sans ajout au carnet (`node outils/tester.js` couvre déjà le parcours principal).
 3. Un export JSON, puis l’import de ce même fichier après confirmation.
-4. Le formulaire de retour sur téléphone (partage natif) et sur navigateur sans partage (fichier texte).
+4. Le retour d’expérience : « Envoyer » ouvre bien la messagerie avec l’adresse et le message préremplis.
 5. Le changement Français/English sur toutes les pages et les textes accessibles.
 6. La présence du bouton Installer uniquement lorsque le navigateur autorise l’installation, et l’aide d’installation sur un vrai iPhone/iPad (Safari).
 7. Le rendu mobile étroit, le focus clavier, les images et la barre de navigation.

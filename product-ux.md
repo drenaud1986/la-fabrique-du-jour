@@ -4,9 +4,9 @@
 **Périmètre :** expérience fonctionnelle mobile web PWA, sans direction artistique.  
 **Recherche :** audit heuristique à distance des pages publiques consultables, réalisé le 29 novembre 2026. Ce n’est pas un test utilisateur ni un audit exhaustif de chaque page.
 
-**Mise à jour après test utilisateur :** voir le [compte rendu de la mission 02](</D:/Documents/- Documents David -/Projets ChatGPT/La Fabrique du Jour/mission-02-validation.md>). Lucie (11 ans) a validé les scénarios A à E et les six critères de réussite sans hésitation signalée. Elle demande une nouvelle création mise en avant chaque jour. Le MVP est révisé en conséquence : le carnet simple passe en indispensable; inventaire permanent, favoris, collections et badges sont différés.
+**Mise à jour après test utilisateur :** voir le [compte rendu de la mission 02](mission-02-validation.md). La testeuse (11 ans) a validé les scénarios A à E et les six critères de réussite sans hésitation signalée. Elle demande une nouvelle création mise en avant chaque jour. Le MVP est révisé en conséquence : le carnet simple passe en indispensable; inventaire permanent, favoris, collections et badges sont différés.
 
-**Direction visuelle — mission 03 :** les trois pistes, le système d’identité et les décisions de design sont documentés dans [direction-artistique.md](</D:/Documents/- Documents David -/Projets ChatGPT/La Fabrique du Jour/direction-artistique.md>); les écrans visuels sont appliqués au prototype `index.html`.
+**Direction visuelle — mission 03 :** les trois pistes, le système d’identité et les décisions de design sont documentés dans [direction-artistique.md](direction-artistique.md); les écrans visuels sont appliqués au prototype `index.html`.
 
 ## 1. Synthèse
 

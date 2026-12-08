@@ -2,8 +2,8 @@
 ## Validation UX et évolution du prototype
 
 **Date du retour :** 29 novembre 2026  
-**Participante :** Lucie, 11 ans  
-**Source des résultats :** retour de la personne qui a réalisé la session avec Lucie. Les résultats ci-dessous reprennent uniquement les informations transmises; aucun verbatim, durée ou geste précis n’a été ajouté.
+**Participante :** une préadolescente de 11 ans (utilisatrice de référence)  
+**Source des résultats :** retour de la personne qui a réalisé la session avec la testeuse. Les résultats ci-dessous reprennent uniquement les informations transmises; aucun verbatim, durée ou geste précis n’a été ajouté.
 
 ## 1. Protocole de test
 
@@ -44,9 +44,9 @@
 
 ## 2. Grille d’observation
 
-### Synthèse disponible pour la session de Lucie
+### Synthèse disponible pour la session de la testeuse
 
-Le retour reçu indique que **les scénarios A à E ont tous été validés, sans hésitation**, et que Lucie **valide tous les critères de réussite**. Aucun problème bloquant, important ou mineur n’a été signalé dans ce retour. Aucun détail plus fin (parcours exact, erreurs, temps, citation, aide donnée par tâche) n’a été communiqué; ces champs restent donc non documentés.
+Le retour reçu indique que **les scénarios A à E ont tous été validés, sans hésitation**, et que la testeuse **valide tous les critères de réussite**. Aucun problème bloquant, important ou mineur n’a été signalé dans ce retour. Aucun détail plus fin (parcours exact, erreurs, temps, citation, aide donnée par tâche) n’a été communiqué; ces champs restent donc non documentés.
 
 | Scénario / critère | Résultat rapporté | Hésitation signalée | Détail comportemental / verbatim |
 |---|---|---|---|
@@ -78,10 +78,10 @@ Catégories de sévérité : **bloquant** = empêche une tâche essentielle; **i
 
 | Priorité | Écran / parcours | Observation ou besoin rapporté | Impact | Décision |
 |---|---|---|---|---|
-| P0 — produit | Accueil / création du jour | Lucie souhaite une nouvelle création mise en avant chaque jour. | Sans renouvellement, la promesse quotidienne perd sa valeur et l’accueil peut sembler répétitif. | Mettre en avant une activité différente selon la date dans le prototype. En production, prévoir un calendrier éditorial avec une entrée nouvelle par jour et une solution de repli hors connexion. |
+| P0 — produit | Accueil / création du jour | La testeuse souhaite une nouvelle création mise en avant chaque jour. | Sans renouvellement, la promesse quotidienne perd sa valeur et l’accueil peut sembler répétitif. | Mettre en avant une activité différente selon la date dans le prototype. En production, prévoir un calendrier éditorial avec une entrée nouvelle par jour et une solution de repli hors connexion. |
 | Aucun autre problème signalé | Parcours A–E | Tous les scénarios et critères sont rapportés comme validés sans hésitation. | Aucun correctif additionnel n’est justifié par les observations disponibles. | Conserver les parcours existants. Ne pas ajouter de fonctionnalités sur la seule base d’une idée non observée. |
 
-Le renouvellement journalier est une demande explicite de Lucie, pas un problème d’utilisabilité observé. Il s’agit d’une évolution de contenu et de produit validée par l’utilisatrice. Le prototype fait tourner sa mise en avant entre ses activités de démonstration, une par jour. Cela illustre le comportement; le catalogue de démonstration n’est pas un calendrier réel de nouveautés éditoriales.
+Le renouvellement journalier est une demande explicite de la testeuse, pas un problème d’utilisabilité observé. Il s’agit d’une évolution de contenu et de produit validée par l’utilisatrice. Le prototype fait tourner sa mise en avant entre ses activités de démonstration, une par jour. Cela illustre le comportement; le catalogue de démonstration n’est pas un calendrier réel de nouveautés éditoriales.
 
 ## 4. Périmètre MVP proposé
 
@@ -103,7 +103,7 @@ Le renouvellement journalier est une demande explicite de Lucie, pas un problèm
 
 ### Décision de priorité
 
-Le carnet simple passe dans le MVP parce que Lucie a validé le scénario de conservation et que ce geste fait partie du critère de réussite. La photo demeure optionnelle et privée; la version de production devra préciser stockage, sauvegarde et suppression. Les favoris restent une amélioration de confort, et non une dépendance de la réussite principale.
+Le carnet simple passe dans le MVP parce que la testeuse a validé le scénario de conservation et que ce geste fait partie du critère de réussite. La photo demeure optionnelle et privée; la version de production devra préciser stockage, sauvegarde et suppression. Les favoris restent une amélioration de confort, et non une dépendance de la réussite principale.
 
 ## 5. Cartographie mise à jour
 
@@ -134,7 +134,7 @@ Le test communiqué ne justifie aucun changement à cette cartographie, hormis l
 
 ## 6. Décisions validées et questions ouvertes
 
-### Validé avec Lucie selon le retour reçu
+### Validé avec la testeuse selon le retour reçu
 
 - Les scénarios A à E sont validés sans hésitation signalée.
 - Les six critères de réussite sont validés.

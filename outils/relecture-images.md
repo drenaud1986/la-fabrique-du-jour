@@ -41,7 +41,7 @@ pocket, card, pompon, carte-voeux, guirlande-fanions, lanterne-papier, cocotte-p
 
 ## Bilan
 
-- 7 ateliers à régénérer ou réécrire (🔴) : clay, bookmark, coeur-origami, tangram-carton, aimants-argile, bougeoir-etoile, trousse-roulee.
+- 7 ateliers à régénérer ou réécrire (🔴) : clay, bookmark, coeur-origami, tangram-carton, aimants-argile, bougeoir-etoile, trousse-roulee. **Réglés le 8 décembre 2026** : porte-bague et marque-page gardent leurs images, leurs textes suivent maintenant les planches (chat aux oreilles pincées dans sa coupelle; trou à la perforatrice en 3, ruban noué en 4); cœur origami, tangram, aimants, bougeoir et trousse ont de nouvelles planches (prompts dans `prompts-7-planches-a-refaire.txt`, anciennes planches dans `images-a-importer/importees/anciennes/`).
 - 17 petits écarts (🟡), la plupart réglables en touchant au texte ou au matériel. **Tranchés le 7 décembre 2026** (choix recommandés de `corriger-ecarts.html`) : 7 textes corrigés dans `creations.js` (bracelet étape 1 + ruban adhésif, flocons-papier étapes 3–4, papillons-accordeon étape 2, boite-secrets + feutrine, boule-noel-feutrine étape 4, herbier-cadre étape 4, animal-argile étape 4); les 10 autres laissés tels quels.
 - 36 ateliers sans écart.
 - Sécurité : ciseaux à bouts ronds partout, fer à repasser tenu par un adulte, aucune flamme (bougies LED).

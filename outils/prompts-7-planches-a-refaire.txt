@@ -1,0 +1,164 @@
+La Fabrique du Jour — les 7 planches à refaire (8 décembre 2026)
+
+MODE D’EMPLOI
+1. Une conversation ChatGPT par atelier : copier UN bloc complet (de « Create ONE… » jusqu’à la fin du bloc) et l’envoyer tel quel.
+2. Vérifier la planche avec la liste « À vérifier » de l’atelier. Si une case est fausse, répondre dans la même conversation :
+   « Redo the whole sheet. Cell N is wrong: <ce qui ne va pas>. Keep everything else identical. »
+3. Enregistrer l’image sous le nom indiqué (ex. clay-atelier-6.png) dans images-a-importer/, puis importer avec outils/importer-images.html.
+4. Les nouvelles images gardent le même nom que les anciennes : demander à Claude de changer le numéro du cache d’images
+   (fdj-images-1 → fdj-images-2 dans sw.js et dans index.html, IMAGE_CACHE), sinon les téléphones garderont les anciennes.
+
+Les prompts suivent mot pour mot les étapes actuelles de creations.js, et chaque case décrit précisément ce qu’elle doit montrer
+pour corriger le défaut relevé dans outils/relecture-images.md.
+
+
+==================================================================
+1/7 — Porte-bague en argile (clay) → clay-atelier-6.png
+Défaut à corriger : la case 4 montrait un chat (oreilles, visage). Le texte décrit une simple pointe.
+À vérifier : cône blanc lisse partout, AUCUN visage, oreille ou décor; pas de peinture; même objet en cases 3, 4, 5 et 6.
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Clay ring holder" — a small, plain, smooth white cone of air-dry clay that rings slide onto.
+
+Cell 1 — "Prends un petit morceau d’argile et roule-le en boule." Child's hands rolling a small piece of white air-dry clay into a smooth ball between the palms; the opened clay packet lies on the table.
+Cell 2 — "Aplatis doucement la base pour qu’elle tienne debout." The same ball pressed gently onto the table so it has a flat base and stands by itself, like a small dome.
+Cell 3 — "Pince le sommet pour former une petite pointe, puis lisse avec un doigt humide." Fingers pinching the top of the dome upward into a soft rounded point, forming a simple cone about 6 cm tall; a small bowl of water nearby, one fingertip damp.
+Cell 4 — "Laisse sécher selon les indications du paquet avant d’y poser une bague." The finished plain white cone standing alone on the table, drying next to the clay packet. No hands.
+Cell 5 — "Quand l’argile est bien sèche, pose ton porte-bague sur ta table de chevet et glisses-y tes bagues." A child's hand sliding a simple ring down onto the dry white cone.
+Cell 6 — Finished result, no hands: the same plain white cone on a bedside table, with two or three simple rings stacked on it, a lamp and a book softly out of focus.
+
+STRICT: the cone stays a plain, smooth, unpainted white cone in cells 3 to 6. It is NOT an animal: no face, no eyes, no ears, no whiskers, no base plate, no decoration.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby. No text, letters, numbers, logos or captions anywhere. Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+2/7 — Marque-page à messages (bookmark) → bookmark-atelier-6.png
+Défaut à corriger : le nœud du ruban était en case 4 au lieu de la case 3 (décalage entre texte et image).
+À vérifier : case 3 = trou ET ruban passé; case 4 = feutres rebouchés, marque-page qui sèche; case 5 = glissé dans un livre.
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Message bookmark" — a strip of thick cream paper decorated with flowers, with a yellow ribbon tied through a hole at the top.
+
+Cell 1 — "Découpe une bande de papier de la taille de ton livre." Child's hands cutting a long strip of thick cream paper with rounded-tip school scissors; a closed book lies next to it to show the size.
+Cell 2 — "Ajoute des couleurs, motifs ou un motif floral." Hands drawing small pastel flowers and leaves with felt-tip markers on the strip.
+Cell 3 — "Fais un trou en haut et passe un ruban (demande de l’aide pour le trou)." The top of the bookmark has a neat round punched hole (a hole punch lies beside it); the child's hands thread a yellow ribbon through the hole and tie it in a knot.
+Cell 4 — "Laisse sécher les feutres si besoin, puis teste-le dans un livre." The finished bookmark, ribbon tied, lies flat on the table to dry; the markers are capped and put aside; one fingertip lightly touches the edge to check the ink is dry.
+Cell 5 — "Glisse ton marque-page entre les pages de ton livre, le ruban dépassant en haut." Hands slipping the bookmark between the pages of an open book, the yellow ribbon sticking out at the top.
+Cell 6 — Finished result, no hands: the same book, closed, on a bedside table or sofa armrest, the flowered bookmark inside and the yellow ribbon hanging out at the top.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones (same flowers, same yellow ribbon, same hole position), and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife. No text, letters, numbers, logos or captions anywhere, not even on the bookmark or the book cover. Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+3/7 — Cœur en origami (coeur-origami) → coeur-origami-atelier-6.png
+Défaut à corriger : feuille rectangulaire au lieu d’un carré, plis approximatifs.
+À vérifier : case 1 = vrai CARRÉ avec un pli en croix; chaque case reprend exactement la forme de la précédente; case 5 = cœur à deux bosses arrondies et pointe en bas.
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Origami heart" — a classic simple origami heart folded from ONE square of origami paper, pink on one side and white on the other. No glue, no scissors.
+
+Cell 1 — "Prends un carré de papier, couleur vers la table, et plie-le en deux dans les deux sens." An exactly SQUARE sheet (15 × 15 cm, all four sides equal), white side up, pink side against the table, lying unfolded and showing two crisp crease lines crossing in the middle like a plus sign; the child's hands smooth the last crease.
+Cell 2 — "Ramène le bas jusqu’au centre, puis le haut jusqu’au bord du bas." The bottom edge is folded up to the horizontal center crease, then the top edge is folded down to the bottom edge: the paper is now a wide rectangle with pink showing, the vertical center crease still visible. Hands press the fold flat.
+Cell 3 — "Plie les côtés vers le haut le long du milieu." Each half of the bottom edge is folded upward along the vertical center line, so the paper becomes a shape with a point at the bottom and two flaps standing up side by side (like a wide V with a flat top).
+Cell 4 — "Retourne, replie les petites pointes du haut et des côtés pour arrondir le cœur." The model turned over: hands fold the small top corners and the two side corners backward, so the top becomes two rounded humps.
+Cell 5 — "Glisse ton cœur sur le coin d’une page pour en faire un marque-page, ou offre-le." The finished pink heart (two rounded humps on top, a point at the bottom, clean straight folds) slipped over the corner of a page of an open book, held by the child's hand.
+Cell 6 — Finished result, no hands: the same pink origami heart sitting on the corner of a page of an open book on the table.
+
+STRICT: one single square sheet folded only along the creases described; every cell continues exactly from the shape of the previous cell; no cutting, no glue, no extra paper.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. Cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. No text, letters, numbers, logos or captions anywhere. Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+4/7 — Tangram en carton (tangram-carton) → tangram-carton-atelier-6.png
+Défaut à corriger : le découpage des pièces n’était pas montré, cases 4 et 5 presque identiques.
+À vérifier : cases 2-3 = carré encore entier; case 4 = découpe aux ciseaux; cases 4, 5 et 6 = 7 pièces seulement (2 grands triangles, 1 moyen, 2 petits, 1 carré, 1 parallélogramme); case 5 = une forme différente du chat.
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Cardboard tangram" — the classic seven-piece tangram puzzle cut from a 15 cm square of thin cardboard: two large triangles, one medium triangle, two small triangles, one small square and one parallelogram.
+
+Cell 1 — "Trace un carré de 15 centimètres sur du carton fin." Child's hands drawing a square on a sheet of thin cream cardboard with a ruler and pencil.
+Cell 2 — "Trace une diagonale, puis découpe le carré en sept pièces…" The square, still uncut, now shows the classic tangram pencil lines drawn with the ruler: one diagonal and the lines dividing it into the seven pieces.
+Cell 3 — "Colorie les sept pièces de couleurs différentes." The square is STILL ONE PIECE: hands color the seven areas inside the pencil lines in seven different pastel colors with coloured pencils.
+Cell 4 — "Découpe les pièces et essaie de former un chat ou une maison." Hands cutting along the lines with rounded-tip school scissors: some colored pieces are already separated, the rest of the square is still joined; small paper offcuts on the table.
+Cell 5 — "Invente d’autres formes avec les sept pièces : une maison, un oiseau, un bateau…" Hands placing the last piece of the same seven colored pieces arranged into a simple sailing boat shape.
+Cell 6 — Finished result, no hands: the same seven colored pieces arranged into a sitting cat on the table, ready to play.
+
+STRICT: exactly seven pieces, always the same shapes and colors from cell 4 onward; the pieces put together could form the original square.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife. No text, letters, numbers, logos or captions anywhere (no numbers on the ruler either). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+5/7 — Aimants frigo en argile (aimants-argile) → aimants-argile-atelier-6.png
+Défaut à corriger : la fraise était déjà peinte en case 1, avant l’étape peinture.
+À vérifier : cases 1 et 2 = formes BLANCHES; la couleur n’apparaît qu’en case 3; les 3 mêmes formes jusqu’au bout (fraise, nuage, étoile).
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Clay fridge magnets" — three small flat shapes in air-dry clay (a strawberry, a cloud, a star), painted, with a small round magnet glued on the back.
+
+Cell 1 — "Modèle de petites formes plates : fraise, nuage, étoile." Child's hands shaping three small flat shapes from WHITE, UNPAINTED air-dry clay: a strawberry, a cloud and a star, each about 5 cm wide.
+Cell 2 — "Lisse-les avec un doigt humide et laisse-les sécher complètement." A damp fingertip smoothing the white clay cloud; the three shapes are still plain white; a small bowl of water nearby.
+Cell 3 — "Peins-les et attends que la peinture soit sèche." Hands painting with a fine brush: the strawberry red with small green leaves and tiny seed dots, the cloud pale blue, the star soft yellow; a palette of paints beside them.
+Cell 4 — "Avec un adulte, colle un aimant au dos de chaque forme." Adult hands gluing a small round black magnet onto the back of the painted star, the child's hands holding the shape steady; the other two painted shapes lie face down, magnets already on.
+Cell 5 — "Teste chaque aimant sur le frigo et accroches-y un dessin." A child's hand pressing the painted strawberry magnet onto a white fridge door to hold up a child's crayon drawing of a flower.
+Cell 6 — Finished result, no hands: the same white fridge door with the three painted magnets (strawberry, cloud, star) holding up the same drawing.
+
+STRICT: the shapes are plain white clay in cells 1 and 2; colour appears for the first time in cell 3; the same three shapes and colours stay identical afterwards.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells (cells 5 and 6 are at the fridge in the same kitchen). Only hands, never a face. Cell 6 shows exactly the objects of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby. No text, letters, numbers, logos or captions anywhere, including on the drawing. Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+6/7 — Bougeoir étoile en argile (bougeoir-etoile) → bougeoir-etoile-atelier-6.png
+Défaut à corriger : le résultat montrait le bougeoir suspendu au sapin par une ficelle.
+À vérifier : jamais de ficelle ni de trou; résultat POSÉ sur une étagère ou une table, bougie LED allumée; vraie bougie LED (pas de flamme réelle).
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Clay star candle holder" — a thick five-pointed star of air-dry clay, about 10 cm wide and 2 cm thick, with a round hollow in the middle that holds a battery LED tea light.
+
+Cell 1 — "Étale une galette d’argile épaisse et découpe une étoile avec un cure-dent." Child's hands cutting a five-pointed star out of a thick slab of white air-dry clay with a toothpick; the leftover clay around it.
+Cell 2 — "Appuie la bougie LED au centre pour faire un creux." Hands pressing a white plastic LED tea light into the center of the clay star to make a round hollow.
+Cell 3 — "Lisse les bords avec un doigt humide." A damp fingertip smoothing the edges and points of the white star; the round hollow is visible in the middle, the LED tea light set aside.
+Cell 4 — "Laisse sécher, peins l’étoile et pose ta bougie LED." The dry star now painted a soft golden yellow; hands setting the LED tea light into the hollow.
+Cell 5 — "Pose ton bougeoir sur une étagère et allume la bougie LED pour une lumière douce." Hands placing the painted star with its LED tea light on a light-wood shelf and switching the tea light on; it glows softly.
+Cell 6 — Finished result, no hands: the same golden star candle holder standing on a shelf or windowsill in the evening, the LED tea light glowing warmly, a small sprig of fir and a few pine cones beside it.
+
+STRICT: the candle holder always rests flat on a surface; no string, no ribbon, no hanging, no hole through the star, never on a tree. The light is a battery LED tea light, not a real flame.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby. No text, letters, numbers, logos or captions anywhere. Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+7/7 — Trousse roulée en feutrine (trousse-roulee) → trousse-roulee-atelier-6.png
+Défaut à corriger : la case 4 sautait directement à la trousse roulée (collage des poches non montré, initiale en feutrine non décrite).
+À vérifier : case 3 = colle le long des lignes, poches visibles; case 4 = trousse encore à plat, ruban collé sur le côté; pas d’initiale ni de lettre; crayons rangés en case 5.
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Felt pencil roll" — a large sage-green felt rectangle with a lower peach felt strip glued along the bottom and divided into narrow pockets for coloured pencils, closed with a lavender ribbon. Glued with fabric glue, no sewing.
+
+Cell 1 — "Découpe un grand rectangle de feutrine et une bande moins haute." Child's hands cutting with rounded-tip school scissors: a large sage-green felt rectangle (about 30 × 22 cm) is already cut and lies flat, and the hands cut a lower peach felt strip of the same width.
+Cell 2 — "Colle la bande en bas du rectangle sur trois côtés." The peach strip laid along the bottom of the green rectangle; hands apply fabric glue along its bottom, left and right edges only, leaving the top edge open.
+Cell 3 — "Trace des lignes tous les trois centimètres et colle le long pour former des poches." Vertical chalk lines drawn every 3 cm across the peach strip with a ruler; hands run a thin line of glue along the lines and press them down, forming a row of narrow pockets.
+Cell 4 — "Colle un ruban sur le côté pour fermer la trousse roulée." The pencil roll is STILL FLAT and open on the table: hands glue the middle of a lavender ribbon onto the outside of one short side, its two ends hanging free.
+Cell 5 — "Range tes crayons dans les poches, roule la trousse et ferme-la avec un nœud de ruban." Coloured pencils now standing in the pockets; the felt rolled up into a tube and hands tying the lavender ribbon in a bow around it.
+Cell 6 — Finished result, no hands: the same rolled sage-green pencil roll, tied with its lavender bow, on a school desk next to a sketchbook, the coloured pencil tips peeking out of one end.
+
+STRICT: no initial, letter, patch or appliqué shape on the felt; the colours (sage green, peach, lavender ribbon) stay the same in every cell.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife, no hot-glue gun. No text, letters, numbers, logos or captions anywhere (no numbers on the ruler either). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.

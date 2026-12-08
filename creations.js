@@ -83,6 +83,7 @@ window.FABRIQUE_CONTENU = {
       "materiel": [
         "argile autodurcissante",
         "eau",
+        "cure-dent",
         "papier cuisson"
       ],
       "cout": 1,
@@ -90,34 +91,34 @@ window.FABRIQUE_CONTENU = {
         "cadeau",
         "à deux"
       ],
-      "description": "Un petit support à bague, avec une forme que tu peux inventer.",
+      "description": "Un petit chat en argile pour garder tes bagues, posé dans sa coupelle.",
       "etapes": [
         "Prends un petit morceau d’argile et roule-le en boule.",
         "Aplatis doucement la base pour qu’elle tienne debout.",
         "Pince le sommet pour former une petite pointe, puis lisse avec un doigt humide.",
-        "Laisse sécher selon les indications du paquet avant d’y poser une bague.",
+        "Pince deux petites oreilles, trace les yeux et les moustaches au cure-dent, puis pose ton chat dans une petite coupelle d’argile. Laisse sécher selon le paquet.",
         "Quand l’argile est bien sèche, pose ton porte-bague sur ta table de chevet et glisses-y tes bagues."
       ],
       "securite": "Ne pas manger l’argile. Protège la table et lave-toi les mains après. Demande à un adulte avant toute cuisson.",
       "en": {
         "titre": "Clay ring holder",
-        "description": "A little ring holder in a shape you can invent.",
+        "description": "A little clay cat to hold your rings, sitting in its own dish.",
         "etapes": [
           "Take a small piece of clay and roll it into a ball.",
           "Gently flatten the base so it can stand.",
           "Pinch the top into a small point, then smooth it with a damp finger.",
-          "Let it dry as directed on the package before placing a ring on it.",
+          "Pinch two little ears, draw the eyes and whiskers with a toothpick, then set your cat in a small clay dish. Let it dry as directed on the package.",
           "Once the clay is fully dry, set your ring holder on your bedside table and slide your rings on."
         ],
         "securite": "Do not eat the clay. Protect the table and wash your hands afterward. Ask an adult before baking anything."
       },
-      "promptImage": "a small white clay ring holder cone shape with a gold ring on top, on a bedside table",
+      "promptImage": "a small white clay cat-shaped cone ring holder sitting in a little clay dish, rings on its ears and in the dish, on a bedside table",
       "promptsEtapes": [
         "hands rolling a small ball of white air-dry clay",
         "hands flattening the base of a clay ball so it stands",
         "hands pinching the top of the clay into a soft point and smoothing it",
-        "a clay ring holder drying next to its clay packet",
-        "hand placing a ring on the finished dry clay ring holder"
+        "the cone now has two pinched ears and a cat face drawn with a toothpick, sitting in a small clay dish, drying next to its clay packet",
+        "hands touching the finished dry clay cat ring holder in its dish"
       ],
       "imagesEtapes": [
         "assets/creations/clay/etape-1.webp",
@@ -139,6 +140,7 @@ window.FABRIQUE_CONTENU = {
         "papier",
         "feutres",
         "ruban",
+        "perforatrice",
         "ciseaux"
       ],
       "cout": 0,
@@ -149,9 +151,9 @@ window.FABRIQUE_CONTENU = {
       "description": "Un marque-page unique à offrir ou à garder dans ton livre préféré.",
       "etapes": [
         "Découpe une bande de papier de la taille de ton livre.",
-        "Ajoute des couleurs, motifs ou un mini message.",
-        "Fais un trou en haut et passe un ruban (demande de l’aide pour le trou).",
-        "Laisse sécher les feutres si besoin, puis teste-le dans un livre.",
+        "Ajoute des couleurs et des motifs simples, par exemple des fleurs.",
+        "Fais un trou en haut avec une perforatrice (demande de l’aide si le papier est épais).",
+        "Passe un ruban dans le trou et noue-le.",
         "Glisse ton marque-page entre les pages de ton livre, le ruban dépassant en haut."
       ],
       "securite": "Utilise des ciseaux adaptés et demande de l’aide pour percer le papier épais.",
@@ -160,20 +162,20 @@ window.FABRIQUE_CONTENU = {
         "description": "A one-of-a-kind bookmark to give or keep in your favorite book.",
         "etapes": [
           "Cut a strip of paper to fit your book.",
-          "Add colors, patterns, or a tiny message.",
-          "Make a hole at the top and thread a ribbon through (ask for help with the hole).",
-          "Let the markers dry if needed, then try it in a book.",
+          "Add colors and simple patterns, such as flowers.",
+          "Punch a hole at the top with a hole punch (ask for help if the paper is thick).",
+          "Thread a ribbon through the hole and tie it.",
           "Slip your bookmark between the pages of your book, with the ribbon sticking out at the top."
         ],
         "securite": "Use child-safe scissors and ask for help with thick paper."
       },
       "promptImage": "a hand-painted bookmark with coral flowers and a yellow ribbon tassel next to a blue linen book",
       "promptsEtapes": [
-        "hands cutting a long strip of thick cream paper",
-        "hands drawing a flower design with markers on the bookmark",
-        "hands punching a hole at the top of the bookmark",
-        "hands tying a yellow ribbon through the bookmark hole",
-        "hands holding the finished bookmark with its ribbon, ready to slip into a book"
+        "hands cutting a long strip of thick cream paper with rounded-tip school scissors, a closed book beside it for size",
+        "hands drawing small pastel flowers and leaves with felt-tip markers on the bookmark strip",
+        "hands punching a neat round hole at the top of the decorated bookmark with a hole punch",
+        "hands threading a yellow ribbon through the hole and tying it",
+        "hands holding the finished bookmark with its yellow ribbon, ready to slip into a book"
       ],
       "imagesEtapes": [
         "assets/creations/bookmark/etape-1.webp",
@@ -1246,31 +1248,31 @@ window.FABRIQUE_CONTENU = {
       "description": "Le puzzle aux sept pièces pour inventer des chats, des bateaux et plus.",
       "etapes": [
         "Trace un carré de 15 centimètres sur du carton fin.",
-        "Trace une diagonale, puis découpe le carré en sept pièces : deux grands triangles, un triangle moyen, deux petits triangles, un carré et un parallélogramme (un adulte peut t’aider à trouver le dessin du tangram).",
-        "Colorie les sept pièces de couleurs différentes.",
-        "Découpe les pièces et essaie de former un chat ou une maison.",
-        "Invente d’autres formes avec les sept pièces : une maison, un oiseau, un bateau…"
+        "Trace une diagonale et les lignes du tangram sur le carré, sans le découper.",
+        "Colorie les sept zones de couleurs différentes en gardant le carton entier.",
+        "Un adulte peut t’aider à découper les sept pièces le long des lignes.",
+        "Avec les sept pièces, forme une silhouette simple comme un bateau."
       ],
       "securite": "Demande de l’aide si le carton est épais à découper.",
       "en": {
         "titre": "Cardboard tangram",
         "description": "The seven-piece puzzle to make cats, boats and more.",
         "etapes": [
-          "Draw a 15-centimeter square on cardstock.",
-          "Draw a diagonal, then divide the square into seven pieces: two large triangles, one medium triangle, two small triangles, a square and a parallelogram (an adult can help you find the tangram pattern).",
-          "Color the seven pieces in different colors.",
-          "Cut out the pieces and try to make a cat or a house.",
-          "Make up other shapes with the seven pieces: a house, a bird, a boat…"
+          "Draw a 15-centimeter square on thin cardboard.",
+          "Draw a diagonal and the tangram lines on the square without cutting it.",
+          "Color the seven areas in different colors while keeping the cardboard in one piece.",
+          "An adult can help you cut out the seven pieces along the lines.",
+          "Use the seven pieces to make a simple shape such as a boat."
         ],
         "securite": "Ask for help if the cardstock is too thick to cut."
       },
       "promptImage": "seven colorful cardboard tangram pieces arranged into a sitting cat shape on a wooden table",
       "promptsEtapes": [
-        "hands drawing a square on thin cardboard with a ruler and pencil",
-        "hands drawing straight tangram lines inside the square",
-        "hands coloring triangle shapes in different pastel colors",
-        "hands arranging cut tangram pieces into a cat shape",
-        "hands arranging the seven tangram pieces into a new shape"
+        "hands drawing a square on thin cream cardboard with a ruler and pencil",
+        "the uncut square showing the classic tangram pencil lines drawn with a ruler, one diagonal and all seven piece outlines",
+        "the same uncut square, hands coloring the seven areas inside the pencil lines in different pastel colors with colored pencils",
+        "the same colored square being cut along the pencil lines with rounded-tip school scissors; a few pieces separated and the remaining parts still joined",
+        "the same seven colored tangram pieces arranged by hands into a simple sailing boat silhouette"
       ],
       "image": "assets/creations/tangram-carton/resultat.webp",
       "imagesEtapes": [

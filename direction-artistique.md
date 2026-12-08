@@ -2,19 +2,19 @@
 
 ## Recommandation
 
-Adopter **Soft Creative**, choisie par Lucie, avec une attention particulière au contraste et à la lisibilité. Les surfaces pastel, les formes douces et la typographie souple créent un accueil rassurant; la photographie porte la promesse et les actions restent faciles à repérer. Le système parle à une préado sans devenir trop enfantin.
+Adopter **Soft Creative**, choisie par la testeuse, avec une attention particulière au contraste et à la lisibilité. Les surfaces pastel, les formes douces et la typographie souple créent un accueil rassurant; la photographie porte la promesse et les actions restent faciles à repérer. Le système parle à une préado sans devenir trop enfantin.
 
 La création du jour est traitée comme une proposition renouvelée : date lisible, grande photo, titre, faisabilité et action claire. Une archive des sept derniers jours garde le plaisir de la découverte sans série, compteur de visites ni sentiment de retard. Les créations personnelles restent dans le carnet privé; aucune comparaison ou publication n’est ajoutée.
 
 ## Trois directions explorées
 
-Les trois propositions sont maintenant présentées dans un comparateur visuel interactif : [ouvrir directions.html](</D:/Documents/- Documents David -/Projets ChatGPT/La Fabrique du Jour/directions.html>). Utilise les onglets A, B et C pour afficher le même écran d’accueil mobile dans chaque identité; les palettes, la typographie, les composants et les arguments s’actualisent avec la proposition.
+Les trois propositions sont maintenant présentées dans un comparateur visuel interactif : [ouvrir directions.html](directions.html). Utilise les onglets A, B et C pour afficher le même écran d’accueil mobile dans chaque identité; les palettes, la typographie, les composants et les arguments s’actualisent avec la proposition.
 
 | Direction | Intention | Palette proposée | Typographie | Formes / photos | Avantages et limites |
 |---|---|---|---|---|---|
 | **A — Creative Lifestyle éditorial** | Petit magazine d’atelier, moderne et expressif; chaque création est une couverture de jour. | Crème `#FFFDF9`, aubergine `#402848`, corail `#EF705B`, lilas `#EBE2F6`, sauge `#DDECE4`, beurre `#FFE5A5`. | Titres Georgia; interface et lecture en système sans sérif. | Grandes photos naturelles, petites étiquettes typographiques, cartes généreuses et coins doux. | Rend la création désirable sans pousser à l’achat; équilibre personnalité et lisibilité. Éviter la surcharge éditoriale et les photos trop « parfaites ». |
 | **B — Colorful Studio** | Atelier énergique, color-blocking et contrastes assumés; accent sur le geste et la personnalisation. | Ivoire `#FFF9E9`, bleu cobalt `#2852E8`, mandarine `#F06A3B`, jaune citron `#DDF05B`, encre `#202026`, blanc `#FFFFFF`. | Titres sans sérif très gras; corps system-ui. | Blocs francs, pastilles, motifs géométriques rares, photo détourée ou très contrastée. | Fort impact et mémorisation; le cobalt/mandarine peut vite prendre le dessus sur les photos et fatiguer l’interface si chaque écran est coloré. |
-| **C — Soft Creative** *(choisie par Lucie)* | Cocooning tactile, doux, simple et rassurant. | Oat `#FFF8F1`, lavande `#E8DDF7`, pêche `#FFD8C8`, vert doux `#DDEBDD`, prune `#49384F`, gris `#5C5660`. | Titres arrondis type Trebuchet; corps system-ui. | Grandes surfaces pastel, bordures douces, photos claires avec matières naturelles. | Très accessible et chaleureux; risque d’un résultat trop petit-enfant ou trop peu contrasté si les pastels servent aussi aux textes et aux boutons. |
+| **C — Soft Creative** *(choisie par la testeuse)* | Cocooning tactile, doux, simple et rassurant. | Oat `#FFF8F1`, lavande `#E8DDF7`, pêche `#FFD8C8`, vert doux `#DDEBDD`, prune `#49384F`, gris `#5C5660`. | Titres arrondis type Trebuchet; corps system-ui. | Grandes surfaces pastel, bordures douces, photos claires avec matières naturelles. | Très accessible et chaleureux; risque d’un résultat trop petit-enfant ou trop peu contrasté si les pastels servent aussi aux textes et aux boutons. |
 
 ## Identité choisie
 
@@ -89,7 +89,7 @@ Rapport d’usage : environ 70% de surfaces neutres et 30% de surfaces pastel. L
 }
 ```
 
-Le guide détaillé de composants, états, interactions et responsive est dans [systeme-ui.md](</D:/Documents/- Documents David -/Projets ChatGPT/La Fabrique du Jour/systeme-ui.md>).
+Le guide détaillé de composants, états, interactions et responsive est dans [systeme-ui.md](systeme-ui.md).
 
 ## Écrans et application du système
 

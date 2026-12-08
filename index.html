@@ -98,6 +98,10 @@
     .photo-placeholder[data-type="Modelage"] { background:linear-gradient(135deg,#F3F8F1,#DDEBDD) }
     .photo-placeholder[data-type="Bijoux"] { background:linear-gradient(135deg,#F6F0FC,#E8DDF7) }
     .photo-placeholder[data-type="Accessoire"] { background:linear-gradient(135deg,#DDEBDD,#E8DDF7) }
+    .photo-placeholder[data-type="Déco"], .photo-placeholder[data-type="Couture"] { background:linear-gradient(135deg,#FFF8F1,#FFD8C8) }
+    .photo-placeholder[data-type="Perles à repasser"], .photo-placeholder[data-type="Jeux"] { background:linear-gradient(135deg,#F6F0FC,#FFD8C8) }
+    .photo-placeholder[data-type="Origami"], .photo-placeholder[data-type="Dessin"] { background:linear-gradient(135deg,#FFF0EB,#E8DDF7) }
+    .photo-placeholder[data-type="Construction"], .photo-placeholder[data-type="Histoires et photos"] { background:linear-gradient(135deg,#F3F8F1,#E8DDF7) }
     .placeholder-icon { font-size:clamp(2.4rem,12vw,3.6rem); line-height:1; color:var(--ink) }
     .activity .placeholder-icon { font-size:2rem }
     .activity { grid-template-columns:112px 1fr; gap:.75rem; border:1px solid var(--line); border-radius:22px; padding:.6rem; box-shadow:0 4px 16px rgba(73,56,79,.045); align-items:start }
@@ -142,9 +146,11 @@
     .category-row { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.45rem; margin:.7rem 0 }
     .category-row button { min-height:74px; border-radius:20px; padding:.38rem .2rem; background:#FBF1E8; font-size:.82rem; line-height:1.2; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:.25rem }
     .category-row img { display:block; width:44px; height:34px; object-fit:cover; border-radius:8px }
-    .category-row button:nth-child(2) { background:#E8DDF7 }
-    .category-row button:nth-child(3) { background:#DDEBDD }
-    .category-row button:nth-child(4) { background:#FFD8C8 }
+    .category-row button:nth-child(4n+2) { background:#E8DDF7 }
+    .category-row button:nth-child(4n+3) { background:#DDEBDD }
+    .category-row button:nth-child(4n+4) { background:#FFD8C8 }
+    /* Catégories sans photo (types ajoutés en décembre 2026) : une icône à la place de la vignette. */
+    .category-icon { display:flex; align-items:center; justify-content:center; width:44px; height:34px; font-size:1.55rem; line-height:1 }
     .collection-card { min-width:155px; flex:1; border-radius:17px; background:#F5EDF6; padding:.8rem; border:1px solid var(--line) }
     .collection-card:nth-child(2) { background:#EAF3EE }
     .collection-card:nth-child(3) { background:#FFF0EB }
@@ -419,6 +425,7 @@
     const projectEnglish={
       'Accessoire':'Accessory','Modelage':'Clay','Papier':'Paper','Bijoux':'Jewelry','Déco':'Decor','Facile':'Easy','Très facile':'Very easy','Moyen':'Medium',
       'feutrine':'felt','peinture acrylique':'acrylic paint','terreau':'potting soil','aiguille à bout rond':'blunt needle','aimants':'magnets','assiette en carton':'paper plate','barrette vierge':'blank hair clip','bocal en verre':'glass jar','bougie LED':'LED candle','bouton':'button','boutons':'buttons','bâtonnets en bois':'wooden craft sticks','carton':'cardboard','chaussette':'sock','cure-dent':'toothpick','cure-pipes':'pipe cleaners','emporte-pièces':'cookie cutters','farine':'flour','feuilles d’arbre':'tree leaves','feutres textiles':'fabric markers','ficelle':'string','fil de coton':'embroidery thread','fil de scoubidou':'plastic lacing cord','fleurs séchées':'dried flowers','galets':'pebbles','gouache':'poster paint','graines':'seeds','graisse végétale':'vegetable fat','livre':'book','papier de soie':'tissue paper','perforatrice':'hole punch','perles alphabet':'letter beads','pinceau':'paintbrush','pinces à linge':'clothespins','plumes':'feathers','pot en terre':'clay pot','pâtes sèches':'dried pasta','riz':'rice','rouleau en carton':'cardboard tube','rouleau à pâtisserie':'rolling pin','règle':'ruler','sac en tissu':'cotton tote bag','sel':'salt','élastiques':'rubber bands','fil':'thread','ciseaux':'scissors','colle':'glue','argile autodurcissante':'air-dry clay','eau':'water','papier cuisson':'parchment paper','papier':'paper','feutres':'markers','ruban':'ribbon','perles':'beads','fil élastique':'elastic cord','ruban adhésif':'tape','crayon':'pencil','laine':'yarn','anneau de porte-clé':'key ring'
+    ,'paille':'straw','enveloppe':'envelope','gommettes':'stickers','Histoires et photos':'Stories & photos','agrafeuse':'stapler','papier origami':'origami paper','Origami':'Origami','Couture':'Sewing','pommes de pin':'pine cones','colle forte':'strong glue','perles à repasser':'fuse beads','plaque à picots':'pegboard','fer à repasser':'iron','Perles à repasser':'Fuse beads','fil de fer souple':'soft craft wire','pince':'pliers','photos imprimées':'printed photos','paillettes':'glitter','spirographe':'spirograph','Dessin':'Drawing','pastels gras':'oil pastels','liquide vaisselle':'dish soap','briques de construction':'building bricks','plaque de base':'baseplate','Construction':'Building','bille':'marble','cuillère en plastique':'plastic spoon','pompons':'pompoms','papier miroir':'mirror card','papier calque':'tracing paper','Jeux':'Games','bristol':'card stock','boîte à chaussures':'shoebox'
     };
     // Traductions des fiches (partie « en » de creations.js) ajoutées au dictionnaire des fiches.
     for(const p of projects){const add=(fr,en)=>{if(fr&&typeof en==='string'&&en)projectEnglish[fr]=en};add(p.title,p.en.titre);add(p.desc,p.en.description);add(p.safety,p.en.securite);if(Array.isArray(p.en.etapes))p.en.etapes.forEach((step,i)=>add(p.steps[i],step))}
@@ -534,7 +541,7 @@
     async function encodePhoto(file){if(!file)return null;try{const bitmap=await createImageBitmap(file);const scale=Math.min(1,1200/Math.max(bitmap.width,bitmap.height));const canvas=document.createElement('canvas');canvas.width=Math.round(bitmap.width*scale);canvas.height=Math.round(bitmap.height*scale);canvas.getContext('2d').drawImage(bitmap,0,0,canvas.width,canvas.height);bitmap.close?.();return await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',.8))}catch{return /^image\/(jpeg|png|webp|gif)$/.test(file.type)&&file.size<=3*1024*1024?file:null}}
     function updateCounts(){}
     function toast(msg){const el=document.querySelector('#toast');el.textContent=msg;el.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>el.style.display='none',2300)}
-    const typeIcons={Papier:'✂️',Modelage:'🏺',Bijoux:'📿','Déco':'🌼',Accessoire:'🧶'};
+    const typeIcons={Papier:'✂️',Modelage:'🏺',Bijoux:'📿','Déco':'🌼',Accessoire:'🧶','Perles à repasser':'🟣',Origami:'🦢',Dessin:'🖍️',Construction:'🧱',Jeux:'🎲','Histoires et photos':'📖',Couture:'🧵'};
     const placeholderIcon=type=>`<span class="placeholder-icon" aria-hidden="true">${typeIcons[type]||'✂️'}</span>`;
     function slot(text='Emplacement photo du résultat',src='',loading='lazy',type=''){return src?`<div class="image-slot"><img src="${esc(src)}" alt="${esc(text)}" loading="${loading}"></div>`:`<div class="image-slot photo-placeholder" data-type="${esc(type)}">${placeholderIcon(type)}</div>`}
     const waitText=min=>min>=1440?`${Math.round(min/1440)} jour${Math.round(min/1440)>1?'s':''}`:min>=60?`${Math.round(min/60)} h`:`${min} min`;
@@ -565,7 +572,7 @@
       main.innerHTML=`<button class="back" data-page="home">← Accueil</button><p class="eyebrow">Catalogue</p><h2>Trouver une activité</h2>
         <button class="collections-banner" data-page="collections"><span class="collections-banner-thumbs" aria-hidden="true">${thumbs.map(src=>`<img src="${esc(src)}" alt="" loading="lazy">`).join('')}</span><span class="collections-banner-text"><strong>Collections créatives</strong><span>Noël, Pâques, bijoux, nature… choisis un thème.</span></span><span class="collections-banner-arrow" aria-hidden="true">→</span></button>
         <div class="field"><label for="q">Je cherche…</label><input id="q" type="search" placeholder="Ex. argile, cadeau, papier" value="${esc(state.query)}"></div>
-        <p class="eyebrow">Par envie ou matière</p><div class="category-row"><button data-query="papier"><img src="assets/creation-marque-page.webp" alt="">Papier</button><button data-query="modelage"><img src="assets/creation-argile.webp" alt="">Modelage</button><button data-query="bijoux"><img src="assets/creation-bracelet.webp" alt="">Bijoux</button><button data-query="déco"><img src="assets/creation-fleurs-papier.webp" alt="">Déco</button></div>
+        <p class="eyebrow">Par envie ou matière</p><div class="category-row"><button data-query="papier"><img src="assets/creation-marque-page.webp" alt="">Papier</button><button data-query="modelage"><img src="assets/creation-argile.webp" alt="">Modelage</button><button data-query="bijoux"><img src="assets/creation-bracelet.webp" alt="">Bijoux</button><button data-query="déco"><img src="assets/creation-fleurs-papier.webp" alt="">Déco</button><button data-query="perles à repasser"><span class="category-icon" aria-hidden="true">🟣</span>Perles à repasser</button><button data-query="origami"><span class="category-icon" aria-hidden="true">🦢</span>Origami</button><button data-query="dessin"><span class="category-icon" aria-hidden="true">🖍️</span>Dessin</button><button data-query="construction"><span class="category-icon" aria-hidden="true">🧱</span>Construction</button><button data-query="jeux"><span class="category-icon" aria-hidden="true">🎲</span>Jeux</button><button data-query="histoires"><span class="category-icon" aria-hidden="true">📖</span>Histoires et photos</button><button data-query="couture"><span class="category-icon" aria-hidden="true">🧵</span>Couture</button></div>
         <details class="filters" id="filters" ${activeFilters()?'open':''}><summary><span class="filters-title">Affiner les idées</span><span class="filters-count" id="filtersCount"></span></summary>
           <div class="filter-group" role="group" aria-labelledby="fTime"><p class="filter-label" id="fTime">J’ai combien de temps ?</p><div class="chip-row">${chips('duration',[['15','15 min'],['20','20 min'],['30','30 min']])}</div></div>
           <div class="filter-group" role="group" aria-labelledby="fLevel"><p class="filter-label" id="fLevel">Difficulté</p><div class="chip-row">${chips('difficulty',[['Très facile','Très facile'],['Facile','Facile'],['Moyen','Moyen']])}</div></div>

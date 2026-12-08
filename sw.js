@@ -1,6 +1,6 @@
 // Service worker de La Fabrique du Jour.
 // Changer CACHE à chaque modification des fichiers hors ligne : la page appliquera la mise à jour toute seule.
-const CACHE='fabrique-jour-ui-v24';
+const CACHE='fabrique-jour-ui-v25';
 // Images des ateliers : cache à part, gardé d'une version à l'autre (la page y range aussi la semaine à venir).
 // Si des images sont remplacées sous le même nom, changer ce numéro ici ET dans index.html (IMAGE_CACHE).
 const IMAGE_CACHE='fdj-images-2';

@@ -50,7 +50,7 @@ Les pastels sont des fonds, jamais la seule différence entre états. Les textes
 | Bouton texte (`.text`) | Sans fond, libellé visible | Pour les actions moins fréquentes; zone tactile conservée |
 | Carte activité (`.activity`) | Photo carrée, titre, durée, difficulté, matériel | Favori avec `aria-pressed`; ouvrir la fiche par un bouton libellé; la photo (`.photo-link`, hors tabulation) ouvre aussi la fiche au toucher |
 | Carte vedette (`.today-hero`) | Grande photo, fond lavande, date, badges pratiques, action | Toujours unique sur l’accueil; donne le ton quotidien sans compteur de série |
-| Carte catégorie (`.category-row`) | Image illustrative, fond pastel et mot | Quatre raccourcis matière; la couleur n’est pas le seul repère |
+| Carte catégorie (`.category-row`) | Image illustrative (ou icône `.category-icon` pour les types sans photo), fond pastel et mot | Onze raccourcis sur trois lignes de quatre (Papier, Modelage, Bijoux, Déco, Perles à repasser, Origami, Dessin, Construction, Jeux, Histoires et photos, Couture); la couleur n’est pas le seul repère |
 | Badge / chip (`.badge`, `.chip`) | Pastille douce avec texte | Favori, matière, succès; état sélectionné contraste avec texte blanc sur prune |
 | Champ (`.field`) | Libellé au-dessus, contour, fond blanc | Libellé toujours visible; placeholder uniquement comme exemple |
 | Filtres (`details.filters`) | Bloc repliable « Affiner les idées » avec le nombre de choix actifs; pastilles (`.chip`, `aria-pressed`) pour temps, difficulté, budget et envie; liste pour le matériel | Une pastille se coche ou se décoche d’un toucher, résultats actualisés aussitôt; « Effacer les filtres » visible seulement s’il y a des choix |

@@ -58,14 +58,14 @@ const noter=(nom,ok,detail='')=>{resultats.push({nom,ok,detail});console.log(`${
     const avec=code=>aides+code;
 
     await controle('Accueil : idée du jour affichée',avec(`return !!$('.today-hero h3')?.textContent.trim()||'pas de carte du jour'`));
-    await controle('Contenu : 60 ateliers avec 5 étapes chacun',avec(`const c=window.FABRIQUE_CONTENU;const l=c?.creations||c?.fiches||[];return l.length>=60&&l.every(x=>(x.etapes||[]).length===5)||('ateliers : '+l.length)`));
+    await controle('Contenu : chaque atelier a 5 étapes en français et en anglais',avec(`const c=window.FABRIQUE_CONTENU;const l=c?.creations||c?.fiches||[];return l.length>=60&&l.every(x=>(x.etapes||[]).length===5&&(x.en?.etapes||[]).length===5&&x.en?.titre)||('ateliers incomplets : '+l.filter(x=>(x.etapes||[]).length!==5||(x.en?.etapes||[]).length!==5||!x.en?.titre).map(x=>x.id).join(', '))`));
     await controle('Contenu : toutes les images des ateliers existent',avec(`const c=JSON.stringify(window.FABRIQUE_CONTENU);
       const toutes=[...new Set([...c.matchAll(/assets\\/creations\\/[a-z0-9-]+\\/[a-z0-9-]+\\.webp/g)].map(m=>m[0]))];
       const manquantes=[];await Promise.all(toutes.map(async u=>{const r=await fetch(u,{method:'HEAD',cache:'no-store'});if(!r.ok)manquantes.push(u)}));
       return toutes.length>=300&&!manquantes.length||(manquantes.length?'manquantes : '+manquantes.slice(0,5).join(', '):'images trouvées : '+toutes.length)`));
     await controle('Navigation : les 4 onglets s’ouvrent',avec(`const vus=[];for(const b of $$('.bottom-nav button')){await clic(b);if(!$('main h2')?.textContent.trim())return 'onglet vide : '+b.textContent.trim();vus.push(b.dataset.page)}return vus.length===4||('onglets : '+vus.join(','))`));
     await controle('Explorer : 30 idées puis « Voir les idées suivantes »',avec(`await clic('.bottom-nav [data-page="explore"]');const avant=$('#results').children.length;await clic('[data-more]');const apres=$('#results').children.length;return avant===30&&apres>=60||('avant '+avant+', après '+apres)`));
-    await controle('Explorer : une pastille de filtre réduit la liste',avec(`const total=$('#results').children.length;const d=$('details.filters');if(d)d.open=true;await clic('[data-filter]');const n=$('#resultCount').textContent;const filtre=parseInt(n);const ok=filtre>0&&filtre<60;await clic('[data-filter][aria-pressed="true"]');return ok||('résultat : '+n)`));
+    await controle('Explorer : une pastille de filtre réduit la liste',avec(`const total=$('#results').children.length;const d=$('details.filters');if(d)d.open=true;await clic('[data-filter]');const n=$('#resultCount').textContent;const filtre=parseInt(n);const ok=filtre>0&&filtre<window.FABRIQUE_CONTENU.creations.length;await clic('[data-filter][aria-pressed="true"]');return ok||('résultat : '+n)`));
     await controle('Explorer : collections en haut de page',avec(`const b=$('.collections-banner');return !!b&&b.getBoundingClientRect().top<500||'bandeau absent ou trop bas'`));
 
     // Un atelier du début à la fin, jusqu'au carnet.

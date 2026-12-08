@@ -106,6 +106,14 @@ Le projet est au stade du prototype haute fidélité navigable. La recherche et 
 - Les 7 ateliers 🔴 sont réglés : nouvelles planches importées pour le cœur origami, le tangram, les aimants, le bougeoir et la trousse (cache d’images `fdj-images-2`); porte-bague et marque-page gardent leurs images et leurs étapes ont été réécrites pour les suivre.
 - Service worker `v24`.
 
+## Lot 1 de nouveaux ateliers (8 décembre 2026)
+
+- 300 idées proposées dans `idees-300-ateliers.md` pour atteindre 360 ateliers (une année sans répétition).
+- Lot 1 rédigé : 38 fiches (français, anglais, sécurité, descriptions d’images) — 16 de saison pour janvier et février (nouvel an, galette, hiver, Nouvel An lunaire, Saint-Valentin, carnaval) et 22 pour toute l’année dans les nouveaux types. Ils occupent 38 des 59 jours de janvier-février 2027 dans le calendrier.
+- Sept nouveaux types dans Explorer : Perles à repasser, Origami, Dessin, Construction, Jeux, Histoires et photos, Couture (icône à la place de la photo de catégorie).
+- Images : les 38 planches du lot 1 ont été importées le 8 décembre 2026 dans `assets/creations/<id>/` (cinq étapes et un résultat chacune); les 98 ateliers ont désormais tous leurs images. Les originaux sont rangés dans `images-a-importer/importees/`.
+- Non inclus dans ce lot : coloriages PDF et escape game (décisions en attente). Service worker `v25`.
+
 ## Limites du prototype
 
 - Toutes les données restent dans le navigateur. Effacer ses données de site peut supprimer le carnet et les réglages.

@@ -77,7 +77,7 @@ Les fonctions `slot`, `meta` et `activityRow` fournissent les motifs communs aux
 | Matériel | Fournitures disponibles et recommandations compatibles | Ajouter, retirer, voir les idées correspondant à une matière |
 | Carnet | Galerie privée en deux colonnes (`.notebook-grid`), dates, titres, photos personnelles ou image modèle; « Mes petites fiertés » (`.pride-grid`) | Enregistrer et supprimer après confirmation; état vide si aucune réalisation |
 | Favoris | Liste compacte des idées gardées | Ouvrir une fiche ou retirer le favori |
-| Collections / défis | Huit collections (dont « À imprimer ») tirées des ateliers (saisons et familles), cartes pastel en alternance, nombre d’idées et de réalisations; défi libre et petite fierté | Ouvrir une collection pour voir ses idées (`← Collections` pour revenir); explorer sans échéance |
+| Collections / défis | Neuf collections (dont « À imprimer » et « Fête des mères et des pères ») tirées des ateliers (saisons et familles), cartes pastel en alternance, nombre d’idées et de réalisations; défi libre et petite fierté | Ouvrir une collection pour voir ses idées (`← Collections` pour revenir); explorer sans échéance |
 | Archive | Les sept idées quotidiennes précédentes | Ouvrir une activité antérieure; aucun indicateur de retard ou de série |
 | Réglages | Profil enfant, transfert, langue, installation, retours et crédits | Enregistrer le profil, importer/exporter une sauvegarde, changer de langue, partager un retour |
 

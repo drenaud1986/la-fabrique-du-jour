@@ -126,6 +126,15 @@ Le projet est au stade du prototype haute fidélité navigable. La recherche et 
 - Le bouton de téléchargement apparaît aussi à l’étape 1 du tutoriel, et la consigne dit « Touche « Télécharger le coloriage » ».
 - Images : les 39 planches sont importées (8 décembre 2026; prompts dans `outils/prompts-lot-2.txt`). Celle des « Œufs vidés décorés » a été refaite une fois (4 cases sur une ligne et un bout de visage dans la première version). Les 137 ateliers ont tous leurs images. Service worker `v26`.
 
+## Lot 3 : fête des mères, fête des pères et début de l’été (8 décembre 2026)
+
+- 39 fiches pour mai-juin 2027 : 4 pour la fête des mères (30 mai), 5 pour la fête des pères (20 juin), 2 pour la fin de l’année scolaire, 5 pour le début de l’été (dont un coloriage de plage) et 23 pour toute l’année. Elles occupent 39 des 61 jours de mai-juin; les ateliers de fête sont placés quelques jours avant pour préparer le cadeau, et les jours de fête gardent un atelier déjà connu.
+- Deux nouveaux PDF sans texte dans `outils/coloriages/dessins.js` : le **coloriage de vacances à la plage** et le **carnet de bons pour** (huit coupons à découper, avec lignes pour écrire et un rond pour dessiner; « Télécharger le modèle à imprimer »).
+- Nouvelle collection « Fête des mères et des pères »; Petits cadeaux reçoit quatre idées de plus. Les fiches restent neutres : « une personne qui compte », sans supposer la famille.
+- Deux contrôles de plus dans le testeur (collection des fêtes, PDF du carnet de bons) : 26 contrôles.
+- Taille indiquée pour « Tout garder pour le hors ligne » : environ 30 Mo une fois les images du lot 3 importées.
+- Images : les 39 planches, générées avec `outils/prompts-lot-3.txt`, ont été découpées et importées le 8 décembre 2026 (originaux dans `images-a-importer/importees/`). Service worker `v27`.
+
 ## Limites du prototype
 
 - Toutes les données restent dans le navigateur. Effacer ses données de site peut supprimer le carnet et les réglages.
@@ -153,5 +162,10 @@ Ces points sont une liste de reprise pour Claude Code; les changements récents 
 ## Lot 2 de nouveaux ateliers (8 décembre 2026)
 
 - Les 39 planches du lot 2 ont été générées depuis le document de prompts fourni, sous la forme <id>-atelier-6.png, dans images-a-importer/.
-- Contrôle visuel d’ensemble effectué : 39 fichiers présents, grilles 3 × 2 avec cinq étapes et un résultat final sans mains. oeufs-decores-atelier-6.png a été régénérée le 8 décembre à la demande de David. Le contenu n’a pas encore été découpé ni importé dans l’application; les planches restent à importer avec outils/importer-images.html.
+- Contrôle visuel d’ensemble effectué : 39 fichiers présents, grilles 3 × 2 avec cinq étapes et un résultat final sans mains. oeufs-decores-atelier-6.png a été régénérée le 8 décembre à la demande de David. Les planches ont ensuite été découpées et importées dans l’application.
 
+
+## Lot 3 de nouveaux ateliers (8 décembre 2026)
+
+- Les 39 planches du lot 3 ont été générées dans images-a-importer/ depuis le document de prompts. Les aperçus d’origine ont été joints pour carnet-bons-pour et coloriage-vacances.
+- Contrôle : 39 noms attendus présents, toutes les images lisibles au format 1774 × 887 px (grille 3 × 2, cases paysage 4:3). Elles ont ensuite été découpées et importées dans l’application (grilles régulières vérifiées).

@@ -7619,6 +7619,2179 @@ window.FABRIQUE_CONTENU = {
         "assets/creations/escargots-argile/etape-4.webp",
         "assets/creations/escargots-argile/etape-5.webp"
       ]
+    },
+    {
+      "id": "carte-bouquet-3d",
+      "image": "assets/creations/carte-bouquet-3d/resultat.webp",
+      "titre": "Carte bouquet en relief",
+      "type": "Papier",
+      "duree": 30,
+      "attente": 0,
+      "difficulte": "Facile",
+      "materiel": [
+        "bristol",
+        "papier",
+        "ciseaux",
+        "colle",
+        "crayon",
+        "feutres"
+      ],
+      "cout": 0,
+      "occasions": [
+        "cadeau"
+      ],
+      "description": "Une carte qui s’ouvre sur un bouquet de fleurs en relief, pour une personne qui compte.",
+      "etapes": [
+        "Plie un bristol en deux pour faire la carte.",
+        "Au milieu du pli, fais deux entailles parallèles de 2 cm, écartées de 3 cm, puis pousse la languette vers l’intérieur : c’est le support du bouquet.",
+        "Découpe cinq ou six fleurs et quelques feuilles dans du papier de couleur.",
+        "Colle les fleurs et les feuilles sur une bande de papier, puis colle la bande sur l’avant de la languette.",
+        "Écris un mot doux à l’intérieur et décore la couverture."
+      ],
+      "securite": "Utilise des ciseaux à bouts ronds.",
+      "en": {
+        "titre": "Pop-up bouquet card",
+        "description": "A card that opens onto a pop-up bouquet of flowers, for someone special.",
+        "etapes": [
+          "Fold a sheet of card stock in half to make the card.",
+          "In the middle of the fold, cut two parallel 2 cm slits, 3 cm apart, then push the tab inside: it holds the bouquet.",
+          "Cut five or six flowers and a few leaves from colored paper.",
+          "Glue the flowers and leaves onto a strip of paper, then glue the strip to the front of the tab.",
+          "Write a kind message inside and decorate the cover."
+        ],
+        "securite": "Use round-tip scissors."
+      },
+      "promptImage": "the same pastel greeting card standing half open on the table, a paper bouquet of pink, lavender and peach flowers popping up from the fold, next to a small vase",
+      "promptsEtapes": [
+        "hands folding a sheet of white card stock in half and pressing the crease",
+        "hands cutting two short parallel slits in the middle of the fold with round-tip scissors, then pushing the small tab inside the card",
+        "hands cutting paper flowers and leaves from pink, lavender, peach and sage paper",
+        "hands gluing a strip of paper flowers onto the front of the pop-up tab inside the open card",
+        "hands drawing small hearts and dots on the front of the closed card with a marker"
+      ],
+      "imagesEtapes": [
+        "assets/creations/carte-bouquet-3d/etape-1.webp",
+        "assets/creations/carte-bouquet-3d/etape-2.webp",
+        "assets/creations/carte-bouquet-3d/etape-3.webp",
+        "assets/creations/carte-bouquet-3d/etape-4.webp",
+        "assets/creations/carte-bouquet-3d/etape-5.webp"
+      ]
+    },
+    {
+      "id": "empreinte-main-pate-sel",
+      "image": "assets/creations/empreinte-main-pate-sel/resultat.webp",
+      "titre": "Empreinte de main en pâte à sel",
+      "type": "Modelage",
+      "duree": 40,
+      "attente": 1440,
+      "difficulte": "Facile",
+      "materiel": [
+        "farine",
+        "sel",
+        "eau",
+        "saladier",
+        "rouleau à pâtisserie",
+        "papier cuisson",
+        "cure-dent",
+        "gouache",
+        "pinceau",
+        "ruban"
+      ],
+      "cout": 0,
+      "occasions": [
+        "cadeau"
+      ],
+      "description": "Ton empreinte de main dans un médaillon à offrir, avec un ruban pour l’accrocher.",
+      "etapes": [
+        "Mélange 2 verres de farine, 1 verre de sel et 1 verre d’eau tiède, puis pétris jusqu’à obtenir une pâte lisse.",
+        "Étale la pâte sur du papier cuisson en un disque de 1 cm d’épaisseur, un peu plus grand que ta main.",
+        "Pose ta main bien à plat, appuie doucement sur chaque doigt, puis retire-la sans glisser.",
+        "Perce un trou en haut avec le cure-dent pour le ruban et ajoute de petits motifs autour.",
+        "Un adulte la fait cuire au four à 100 °C pendant 2 à 3 heures; le lendemain, peins-la et passe le ruban."
+      ],
+      "securite": "La cuisson au four est faite par un adulte. Lave-toi les mains après la peinture.",
+      "en": {
+        "titre": "Salt dough handprint",
+        "description": "Your handprint in a keepsake medallion to give, with a ribbon to hang it.",
+        "etapes": [
+          "Mix 2 glasses of flour, 1 glass of salt and 1 glass of warm water, then knead until the dough is smooth.",
+          "Roll the dough out on baking paper into a 1 cm thick disc, a little bigger than your hand.",
+          "Lay your hand flat, press gently on each finger, then lift it without sliding.",
+          "Make a hole at the top with the toothpick for the ribbon and add little patterns around.",
+          "An adult bakes it at 100 °C for 2 to 3 hours; the next day, paint it and thread the ribbon."
+        ],
+        "securite": "An adult does the oven baking. Wash your hands after painting."
+      },
+      "promptImage": "the same painted salt dough handprint medallion in soft pastel colors hanging from a ribbon on a wall hook",
+      "promptsEtapes": [
+        "hands kneading a ball of pale salt dough in a mixing bowl, flour and salt nearby",
+        "hands rolling the dough into a thick disc on baking paper with a rolling pin",
+        "a child's hand pressing flat into the dough disc, fingers spread",
+        "a hand making a hole at the top of the handprint disc with a toothpick and drawing small dots around it",
+        "hands painting the baked handprint medallion in lavender and peach, the ribbon ready beside it"
+      ],
+      "imagesEtapes": [
+        "assets/creations/empreinte-main-pate-sel/etape-1.webp",
+        "assets/creations/empreinte-main-pate-sel/etape-2.webp",
+        "assets/creations/empreinte-main-pate-sel/etape-3.webp",
+        "assets/creations/empreinte-main-pate-sel/etape-4.webp",
+        "assets/creations/empreinte-main-pate-sel/etape-5.webp"
+      ]
+    },
+    {
+      "id": "carnet-bons-pour",
+      "image": "assets/creations/carnet-bons-pour/resultat.webp",
+      "titre": "Carnet de bons pour",
+      "type": "Papier",
+      "duree": 30,
+      "attente": 0,
+      "difficulte": "Très facile",
+      "materiel": [
+        "modèle imprimé",
+        "ciseaux",
+        "feutres",
+        "bristol",
+        "agrafeuse"
+      ],
+      "cout": 0,
+      "occasions": [
+        "cadeau"
+      ],
+      "description": "Des bons à offrir : un petit-déjeuner au lit, un câlin, une table mise sans qu’on le demande…",
+      "etapes": [
+        "Touche « Télécharger le modèle à imprimer » et imprime la page des huit bons.",
+        "Sur les lignes de chaque bon, écris une promesse : « Bon pour un petit-déjeuner au lit », « Bon pour mettre la table »…",
+        "Fais un petit dessin dans le rond pointillé, en lien avec la promesse, et colorie les motifs.",
+        "Découpe les bons en suivant le pointillé extérieur.",
+        "Découpe une couverture dans le bristol, empile les bons dessous et agrafe le côté gauche."
+      ],
+      "securite": "Utilise des ciseaux à bouts ronds. Demande à un adulte d’imprimer la page si tu n’as pas l’habitude de l’imprimante.",
+      "en": {
+        "titre": "Gift coupon booklet",
+        "description": "Coupons to give: breakfast in bed, a hug, setting the table without being asked…",
+        "etapes": [
+          "Tap “Download the printable template” and print the page of eight coupons.",
+          "On the lines of each coupon, write a promise: “Good for one breakfast in bed”, “Good for setting the table”…",
+          "Draw a little picture in the dotted circle that goes with the promise, and color the patterns.",
+          "Cut out the coupons along the outer dotted line.",
+          "Cut a cover from card stock, stack the coupons under it and staple the left side."
+        ],
+        "securite": "Use round-tip scissors. Ask an adult to print the page if you are not used to the printer."
+      },
+      "promptImage": "the same small stapled coupon booklet with a pastel card cover, a few coupons fanned out showing colored hearts, stars, flowers and suns, tied with a ribbon",
+      "promptsEtapes": [
+        "a hand picking up the printed black and white sheet of eight dashed coupons from a printer tray",
+        "a hand writing on the lines of one coupon with a fine marker, the writing shown as abstract unreadable marks",
+        "a hand drawing a small picture in the dotted circle of a coupon and coloring the little heart in pink",
+        "hands cutting out a coupon along its outer dashed line with round-tip scissors",
+        "hands stapling the stack of coupons under a lavender card cover"
+      ],
+      "imagesEtapes": [
+        "assets/creations/carnet-bons-pour/etape-1.webp",
+        "assets/creations/carnet-bons-pour/etape-2.webp",
+        "assets/creations/carnet-bons-pour/etape-3.webp",
+        "assets/creations/carnet-bons-pour/etape-4.webp",
+        "assets/creations/carnet-bons-pour/etape-5.webp"
+      ],
+      "modele": "assets/creations/carnet-bons-pour/modele.pdf"
+    },
+    {
+      "id": "bouquet-tissu",
+      "image": "assets/creations/bouquet-tissu/resultat.webp",
+      "titre": "Bouquet de fleurs en tissu",
+      "type": "Déco",
+      "duree": 40,
+      "attente": 0,
+      "difficulte": "Facile",
+      "materiel": [
+        "tissu en coton",
+        "ciseaux",
+        "boutons",
+        "colle",
+        "cure-pipes",
+        "pot en terre",
+        "pâte à modeler"
+      ],
+      "cout": 0,
+      "occasions": [
+        "cadeau"
+      ],
+      "description": "Des fleurs en tissu qui ne fanent jamais, piquées dans un petit pot.",
+      "etapes": [
+        "Découpe trois ronds de tissu de tailles différentes : 8, 6 et 4 cm.",
+        "Fais de petites entailles tout autour de chaque rond pour dessiner des pétales.",
+        "Empile les trois ronds, du plus grand au plus petit, et colle un bouton au centre.",
+        "Enroule le bout d’un cure-pipe derrière la fleur et fixe-le avec un point de colle : c’est la tige.",
+        "Fais quatre ou cinq fleurs et pique-les dans une boule de pâte à modeler au fond du pot."
+      ],
+      "securite": "Utilise des ciseaux à bouts ronds.",
+      "en": {
+        "titre": "Fabric flower bouquet",
+        "description": "Fabric flowers that never wilt, standing in a little pot.",
+        "etapes": [
+          "Cut three fabric circles of different sizes: 8, 6 and 4 cm.",
+          "Snip small cuts all around each circle to shape petals.",
+          "Stack the three circles from biggest to smallest and glue a button in the center.",
+          "Wrap the end of a pipe cleaner behind the flower and fix it with a dot of glue: that is the stem.",
+          "Make four or five flowers and push them into a ball of modeling clay at the bottom of the pot."
+        ],
+        "securite": "Use round-tip scissors."
+      },
+      "promptImage": "the same bouquet of five layered fabric flowers with button centers on green pipe cleaner stems, standing in a small terracotta pot by a window",
+      "promptsEtapes": [
+        "hands cutting three circles of different sizes from floral cotton fabric with round-tip scissors",
+        "hands snipping small cuts around the edge of a fabric circle to make petals",
+        "hands stacking three fabric circles and gluing a button in the center",
+        "hands wrapping the end of a green pipe cleaner behind the fabric flower",
+        "hands pushing the fabric flowers into modeling clay inside a small terracotta pot"
+      ],
+      "imagesEtapes": [
+        "assets/creations/bouquet-tissu/etape-1.webp",
+        "assets/creations/bouquet-tissu/etape-2.webp",
+        "assets/creations/bouquet-tissu/etape-3.webp",
+        "assets/creations/bouquet-tissu/etape-4.webp",
+        "assets/creations/bouquet-tissu/etape-5.webp"
+      ]
+    },
+    {
+      "id": "porte-cles-cravate",
+      "image": "assets/creations/porte-cles-cravate/resultat.webp",
+      "titre": "Porte-clés cravate en feutrine",
+      "type": "Accessoire",
+      "duree": 35,
+      "attente": 0,
+      "difficulte": "Facile",
+      "materiel": [
+        "feutrine",
+        "crayon",
+        "ciseaux",
+        "aiguille à bout rond",
+        "fil de coton",
+        "ruban",
+        "anneau de porte-clé"
+      ],
+      "cout": 1,
+      "occasions": [
+        "cadeau"
+      ],
+      "description": "Une petite cravate cousue main à accrocher aux clés, pour la fête des pères ou un anniversaire.",
+      "etapes": [
+        "Dessine une cravate de 8 cm de haut sur la feutrine, puis découpe-la deux fois.",
+        "Découpe des rayures fines dans une autre couleur et un petit rectangle pour le nœud.",
+        "Couds les rayures sur l’une des cravates avec quelques points.",
+        "Pose les deux cravates l’une sur l’autre, glisse en haut un bout de ruban plié en boucle, et couds tout le tour à points avant.",
+        "Enroule le nœud autour du haut, fixe-le d’un point, puis passe l’anneau dans la boucle de ruban."
+      ],
+      "securite": "Utilise des ciseaux à bouts ronds. Pique l’aiguille loin de tes doigts et range-la dans sa boîte après.",
+      "en": {
+        "titre": "Felt tie key ring",
+        "description": "A little hand-sewn tie for a key ring, for Father’s Day or a birthday.",
+        "etapes": [
+          "Draw an 8 cm tall tie on the felt, then cut it out twice.",
+          "Cut thin stripes from another color and a small rectangle for the knot.",
+          "Sew the stripes onto one of the ties with a few stitches.",
+          "Lay the two ties together, slip a folded loop of ribbon in at the top, and running-stitch all the way around.",
+          "Wrap the knot around the top, fix it with a stitch, then thread the ring through the ribbon loop."
+        ],
+        "securite": "Use round-tip scissors. Point the needle away from your fingers and put it back in its box afterwards."
+      },
+      "promptImage": "the same small striped felt tie key ring with a metal ring and a set of keys, lying on the table",
+      "promptsEtapes": [
+        "hands cutting a small tie shape from navy felt with round-tip scissors, a pencil outline visible",
+        "hands cutting thin peach felt stripes and a tiny rectangle",
+        "hands sewing the felt stripes onto the navy tie with a blunt needle and cotton thread",
+        "hands sewing around the edge of two stacked felt ties with a ribbon loop at the top",
+        "hands threading a metal key ring through the ribbon loop of the finished tie"
+      ],
+      "imagesEtapes": [
+        "assets/creations/porte-cles-cravate/etape-1.webp",
+        "assets/creations/porte-cles-cravate/etape-2.webp",
+        "assets/creations/porte-cles-cravate/etape-3.webp",
+        "assets/creations/porte-cles-cravate/etape-4.webp",
+        "assets/creations/porte-cles-cravate/etape-5.webp"
+      ]
+    },
+    {
+      "id": "trophee-papier-mache",
+      "image": "assets/creations/trophee-papier-mache/resultat.webp",
+      "titre": "Trophée en papier mâché",
+      "type": "Déco",
+      "duree": 60,
+      "attente": 1440,
+      "difficulte": "Moyen",
+      "materiel": [
+        "rouleau en carton",
+        "carton",
+        "papier journal",
+        "ruban adhésif",
+        "colle",
+        "eau",
+        "bol",
+        "peinture acrylique",
+        "pinceau"
+      ],
+      "cout": 0,
+      "occasions": [
+        "cadeau"
+      ],
+      "description": "Un trophée maison pour célébrer la personne de ton choix : meilleur cuisinier, champion des blagues…",
+      "etapes": [
+        "Scotche un rouleau en carton debout sur un carré de carton : c’est le pied.",
+        "Froisse du papier journal en boule, aplatis le dessus et scotche-la en haut du rouleau; ajoute deux anses en bandes de carton.",
+        "Mélange autant de colle blanche que d’eau dans un bol, trempe des bandes de journal et recouvre tout le trophée de trois couches.",
+        "Laisse sécher une nuit, debout, dans un endroit aéré.",
+        "Peins le trophée en doré ou en couleur, puis décore le socle d’étoiles."
+      ],
+      "securite": "Protège la table avec du papier journal. Lave-toi les mains après la colle et la peinture.",
+      "en": {
+        "titre": "Papier-mâché trophy",
+        "description": "A homemade trophy to celebrate whoever you choose: best cook, champion of jokes…",
+        "etapes": [
+          "Tape a cardboard tube upright onto a square of cardboard: that is the base.",
+          "Scrunch newspaper into a ball, flatten the top and tape it to the top of the tube; add two handles made of cardboard strips.",
+          "Mix equal amounts of white glue and water in a bowl, dip newspaper strips and cover the whole trophy with three layers.",
+          "Let it dry overnight, standing up, somewhere airy.",
+          "Paint the trophy gold or in colors, then decorate the base with stars."
+        ],
+        "securite": "Cover the table with newspaper. Wash your hands after the glue and paint."
+      },
+      "promptImage": "the same gold painted papier-mache trophy cup with two handles and a star-decorated base, standing on a shelf",
+      "promptsEtapes": [
+        "hands taping a cardboard tube upright onto a square piece of cardboard",
+        "hands taping a flattened ball of scrunched newspaper on top of the tube and adding two cardboard strip handles",
+        "hands laying glue-soaked newspaper strips over the trophy shape, a bowl of glue mixture beside it",
+        "the newspaper-covered trophy drying on the table, a hand placing it near a window",
+        "hands painting the dry trophy gold with a brush and adding small stars on the base"
+      ],
+      "imagesEtapes": [
+        "assets/creations/trophee-papier-mache/etape-1.webp",
+        "assets/creations/trophee-papier-mache/etape-2.webp",
+        "assets/creations/trophee-papier-mache/etape-3.webp",
+        "assets/creations/trophee-papier-mache/etape-4.webp",
+        "assets/creations/trophee-papier-mache/etape-5.webp"
+      ]
+    },
+    {
+      "id": "marque-page-cravate",
+      "image": "assets/creations/marque-page-cravate/resultat.webp",
+      "titre": "Marque-page coin chemise et cravate",
+      "type": "Papier",
+      "duree": 15,
+      "attente": 0,
+      "difficulte": "Très facile",
+      "materiel": [
+        "papier",
+        "ciseaux",
+        "colle",
+        "feutres"
+      ],
+      "cout": 0,
+      "occasions": [
+        "cadeau"
+      ],
+      "description": "Un marque-page qui se glisse sur le coin de la page, habillé d’un col et d’une cravate.",
+      "etapes": [
+        "Plie un carré de papier de 10 cm en triangle, la pointe vers le haut.",
+        "Ramène les deux pointes du bas vers la pointe du haut : tu obtiens un petit carré.",
+        "Rouvre ces deux pointes, plie la pointe du haut (une seule couche) vers le bas, puis glisse les deux pointes dans la poche ainsi formée.",
+        "Découpe deux petits triangles blancs pour le col et une cravate dans un papier à motifs.",
+        "Colle le col et la cravate sur le coin, et dessine des boutons au feutre."
+      ],
+      "securite": "Utilise des ciseaux à bouts ronds.",
+      "en": {
+        "titre": "Shirt and tie corner bookmark",
+        "description": "A bookmark that slips over the corner of the page, dressed with a collar and a tie.",
+        "etapes": [
+          "Fold a 10 cm square of paper into a triangle, point up.",
+          "Bring the two bottom points up to the top point: you get a small square.",
+          "Open those two points again, fold the top point (one layer only) down, then tuck both points into the pocket you made.",
+          "Cut two small white triangles for the collar and a tie from patterned paper.",
+          "Glue the collar and the tie onto the corner and draw buttons with a marker."
+        ],
+        "securite": "Use round-tip scissors."
+      },
+      "promptImage": "the same blue paper corner bookmark with a white collar and a small patterned tie, slipped over the corner of an open book",
+      "promptsEtapes": [
+        "hands folding a blue paper square into a triangle",
+        "hands bringing the two bottom points of the triangle up to the top point",
+        "hands tucking the points into the pocket of the folded corner bookmark",
+        "hands cutting two small white collar triangles and a patterned paper tie",
+        "hands gluing the collar and tie onto the corner bookmark and drawing button dots"
+      ],
+      "imagesEtapes": [
+        "assets/creations/marque-page-cravate/etape-1.webp",
+        "assets/creations/marque-page-cravate/etape-2.webp",
+        "assets/creations/marque-page-cravate/etape-3.webp",
+        "assets/creations/marque-page-cravate/etape-4.webp",
+        "assets/creations/marque-page-cravate/etape-5.webp"
+      ]
+    },
+    {
+      "id": "pot-crayons-perso",
+      "image": "assets/creations/pot-crayons-perso/resultat.webp",
+      "titre": "Pot à crayons personnalisé",
+      "type": "Déco",
+      "duree": 30,
+      "attente": 0,
+      "difficulte": "Facile",
+      "materiel": [
+        "boîte de conserve",
+        "ruban adhésif",
+        "papier",
+        "ciseaux",
+        "feutres",
+        "colle",
+        "ficelle"
+      ],
+      "cout": 0,
+      "occasions": [
+        "cadeau"
+      ],
+      "description": "Un pot à crayons décoré avec ce que la personne aime : son sport, ses couleurs, ses initiales.",
+      "etapes": [
+        "Lave une boîte de conserve vide, fais vérifier le bord par un adulte et couvre-le de ruban adhésif.",
+        "Découpe une bande de papier à la hauteur de la boîte, assez longue pour en faire le tour.",
+        "Décore la bande avec ce que la personne aime : ses initiales, son sport, ses couleurs préférées.",
+        "Colle la bande autour de la boîte en serrant bien, le raccord à l’arrière.",
+        "Enroule de la ficelle en haut et en bas, fais un nœud, et range quelques crayons dedans."
+      ],
+      "securite": "Un adulte vérifie que le bord de la boîte ne coupe pas avant de commencer. Utilise des ciseaux à bouts ronds.",
+      "en": {
+        "titre": "Personalized pencil pot",
+        "description": "A pencil pot decorated with what the person loves: their sport, colors, initials.",
+        "etapes": [
+          "Wash an empty tin can, have an adult check the rim and cover it with tape.",
+          "Cut a strip of paper as tall as the can and long enough to go all the way around.",
+          "Decorate the strip with what the person loves: their initials, their sport, their favorite colors.",
+          "Glue the strip tightly around the can, the join at the back.",
+          "Wind string around the top and bottom, tie a knot, and put a few pencils inside."
+        ],
+        "securite": "An adult checks that the rim of the can is not sharp before you start. Use round-tip scissors."
+      },
+      "promptImage": "the same tin can pencil pot wrapped in decorated paper with string at top and bottom, filled with colored pencils on a desk",
+      "promptsEtapes": [
+        "hands covering the rim of a clean empty tin can with a strip of tape",
+        "hands cutting a long strip of paper as tall as the can",
+        "hands decorating the paper strip with markers, drawing little balls, stars and stripes",
+        "hands wrapping and gluing the decorated strip around the can",
+        "hands winding string around the top of the pot and placing pencils inside"
+      ],
+      "imagesEtapes": [
+        "assets/creations/pot-crayons-perso/etape-1.webp",
+        "assets/creations/pot-crayons-perso/etape-2.webp",
+        "assets/creations/pot-crayons-perso/etape-3.webp",
+        "assets/creations/pot-crayons-perso/etape-4.webp",
+        "assets/creations/pot-crayons-perso/etape-5.webp"
+      ]
+    },
+    {
+      "id": "chemise-cravate-origami",
+      "image": "assets/creations/chemise-cravate-origami/resultat.webp",
+      "titre": "Chemise et cravate en origami",
+      "type": "Origami",
+      "duree": 25,
+      "attente": 0,
+      "difficulte": "Moyen",
+      "materiel": [
+        "papier",
+        "papier origami",
+        "ciseaux",
+        "feutres"
+      ],
+      "cout": 0,
+      "occasions": [
+        "cadeau"
+      ],
+      "description": "Une petite chemise pliée avec sa cravate, à glisser dans une carte.",
+      "etapes": [
+        "Prends un rectangle de papier deux fois plus long que large, plie-le en deux dans la longueur et rouvre.",
+        "Plie les deux grands bords vers le pli du milieu, puis retourne la feuille.",
+        "Replie une bande de 1 cm en haut, retourne de nouveau et plie les deux coins du haut vers le centre pour former le col.",
+        "Plie le bas vers le haut et glisse-le sous les pointes du col : la chemise est prête.",
+        "Découpe une petite cravate dans un papier origami à motifs et glisse-la sous le col."
+      ],
+      "securite": "Utilise des ciseaux à bouts ronds.",
+      "en": {
+        "titre": "Origami shirt and tie",
+        "description": "A little folded shirt with its tie, to slip into a card.",
+        "etapes": [
+          "Take a rectangle of paper twice as long as it is wide, fold it in half lengthwise and open it again.",
+          "Fold both long edges to the middle crease, then turn the paper over.",
+          "Fold a 1 cm strip down at the top, turn it over again and fold the two top corners to the center to make the collar.",
+          "Fold the bottom up and tuck it under the points of the collar: the shirt is ready.",
+          "Cut a little tie from patterned origami paper and slip it under the collar."
+        ],
+        "securite": "Use round-tip scissors."
+      },
+      "promptImage": "the same light blue origami shirt with a small patterned paper tie, lying on a pastel greeting card",
+      "promptsEtapes": [
+        "hands folding a light blue paper rectangle in half lengthwise",
+        "hands folding both long edges of the paper to the middle crease",
+        "hands folding the top corners down to form a shirt collar",
+        "hands folding the bottom of the paper up and tucking it under the collar points",
+        "hands slipping a small patterned paper tie under the collar of the origami shirt"
+      ],
+      "imagesEtapes": [
+        "assets/creations/chemise-cravate-origami/etape-1.webp",
+        "assets/creations/chemise-cravate-origami/etape-2.webp",
+        "assets/creations/chemise-cravate-origami/etape-3.webp",
+        "assets/creations/chemise-cravate-origami/etape-4.webp",
+        "assets/creations/chemise-cravate-origami/etape-5.webp"
+      ]
+    },
+    {
+      "id": "carte-merci-empreintes",
+      "image": "assets/creations/carte-merci-empreintes/resultat.webp",
+      "titre": "Carte merci aux empreintes de doigts",
+      "type": "Papier",
+      "duree": 20,
+      "attente": 0,
+      "difficulte": "Très facile",
+      "materiel": [
+        "bristol",
+        "gouache",
+        "assiette en carton",
+        "essuie-tout",
+        "feutres"
+      ],
+      "cout": 0,
+      "occasions": [
+        "cadeau"
+      ],
+      "description": "Une carte de fin d’année pleine de petits personnages faits avec tes doigts, pour dire merci.",
+      "etapes": [
+        "Plie un bristol en deux pour faire une carte.",
+        "Verse un peu de gouache de trois couleurs sur une assiette en carton.",
+        "Pose le bout de ton doigt dans la gouache et imprime des empreintes sur la couverture; essuie ton doigt entre deux couleurs.",
+        "Laisse sécher dix minutes, puis transforme les empreintes au feutre fin : ballons, fleurs, coccinelles, petits visages.",
+        "À l’intérieur, écris un merci à la personne qui t’a accompagné pendant l’année."
+      ],
+      "securite": "Lave-toi les mains après la gouache.",
+      "en": {
+        "titre": "Fingerprint thank-you card",
+        "description": "An end-of-year card full of little characters made with your fingers, to say thank you.",
+        "etapes": [
+          "Fold a sheet of card stock in half to make a card.",
+          "Pour a little paint of three colors onto a paper plate.",
+          "Dip your fingertip in the paint and print fingerprints on the cover; wipe your finger between colors.",
+          "Let it dry for ten minutes, then turn the prints into balloons, flowers, ladybugs or little faces with a fine marker.",
+          "Inside, write a thank-you to the person who helped you through the year."
+        ],
+        "securite": "Wash your hands after painting."
+      },
+      "promptImage": "the same card standing on a desk, its cover full of fingerprint balloons, ladybugs and flowers drawn with fine lines",
+      "promptsEtapes": [
+        "hands folding a sheet of white card stock in half",
+        "a hand squeezing three dots of pastel paint onto a paper plate",
+        "a fingertip pressing paint fingerprints onto the front of the card",
+        "a hand drawing balloon strings and ladybug legs around the dry fingerprints with a fine black marker",
+        "a hand writing inside the open card, the writing shown as abstract unreadable marks"
+      ],
+      "imagesEtapes": [
+        "assets/creations/carte-merci-empreintes/etape-1.webp",
+        "assets/creations/carte-merci-empreintes/etape-2.webp",
+        "assets/creations/carte-merci-empreintes/etape-3.webp",
+        "assets/creations/carte-merci-empreintes/etape-4.webp",
+        "assets/creations/carte-merci-empreintes/etape-5.webp"
+      ]
+    },
+    {
+      "id": "medaille-champion",
+      "image": "assets/creations/medaille-champion/resultat.webp",
+      "titre": "Médailles de champion en carton",
+      "type": "Déco",
+      "duree": 25,
+      "attente": 0,
+      "difficulte": "Facile",
+      "materiel": [
+        "carton",
+        "verre",
+        "crayon",
+        "ciseaux",
+        "peinture acrylique",
+        "pinceau",
+        "feutres",
+        "perforatrice",
+        "ruban"
+      ],
+      "cout": 0,
+      "occasions": [
+        "à deux"
+      ],
+      "description": "Des médailles pour une fête de fin d’année ou des jeux entre amis.",
+      "etapes": [
+        "Trace des ronds sur le carton autour d’un verre, puis découpe-les.",
+        "Peins-les en doré, argenté ou cuivré.",
+        "Quand elles sont sèches, dessine au feutre noir une étoile, un chiffre ou un symbole.",
+        "Perce un trou en haut de chaque médaille avec la perforatrice.",
+        "Passe un ruban de 70 cm dans le trou et fais un nœud : la médaille est prête à remettre."
+      ],
+      "securite": "Utilise des ciseaux à bouts ronds. La médaille se porte pendant le jeu, jamais pour dormir.",
+      "en": {
+        "titre": "Cardboard champion medals",
+        "description": "Medals for an end-of-year party or games with friends.",
+        "etapes": [
+          "Draw circles on the cardboard around a glass, then cut them out.",
+          "Paint them gold, silver or bronze.",
+          "When they are dry, draw a star, a number or a symbol with a black marker.",
+          "Punch a hole at the top of each medal.",
+          "Thread a 70 cm ribbon through the hole and tie a knot: the medal is ready to award."
+        ],
+        "securite": "Use round-tip scissors. Wear the medal during the game, never to sleep."
+      },
+      "promptImage": "the same three cardboard medals painted gold, silver and bronze with stars, on colorful ribbons, laid out on the table",
+      "promptsEtapes": [
+        "hands tracing circles around a glass on a sheet of cardboard",
+        "hands painting cardboard circles gold and silver with a brush",
+        "a hand drawing a star on a dry gold cardboard medal with a black marker",
+        "hands punching a hole at the top of a cardboard medal",
+        "hands threading a lavender ribbon through the medal and tying a knot"
+      ],
+      "imagesEtapes": [
+        "assets/creations/medaille-champion/etape-1.webp",
+        "assets/creations/medaille-champion/etape-2.webp",
+        "assets/creations/medaille-champion/etape-3.webp",
+        "assets/creations/medaille-champion/etape-4.webp",
+        "assets/creations/medaille-champion/etape-5.webp"
+      ]
+    },
+    {
+      "id": "bateau-bouchons",
+      "image": "assets/creations/bateau-bouchons/resultat.webp",
+      "titre": "Radeau en bouchons de liège",
+      "type": "Construction",
+      "duree": 25,
+      "attente": 0,
+      "difficulte": "Facile",
+      "materiel": [
+        "bouchons en liège",
+        "élastiques",
+        "cure-dent",
+        "papier",
+        "ciseaux",
+        "bassine",
+        "eau"
+      ],
+      "cout": 0,
+      "occasions": [
+        "à deux"
+      ],
+      "description": "Un petit radeau qui flotte vraiment, à faire naviguer dans une bassine.",
+      "etapes": [
+        "Aligne trois ou quatre bouchons en liège côte à côte.",
+        "Serre-les ensemble avec deux élastiques, un près de chaque bout.",
+        "Découpe une voile triangulaire en papier.",
+        "Enfile la voile sur un cure-dent, en le faisant entrer en haut et ressortir en bas, puis plante-le dans le bouchon du milieu.",
+        "Pose ton radeau dans une bassine d’eau et souffle dans la voile pour le faire avancer."
+      ],
+      "securite": "Utilise des ciseaux à bouts ronds. Joue avec l’eau près d’un adulte.",
+      "en": {
+        "titre": "Cork raft",
+        "description": "A little raft that really floats, to sail in a basin.",
+        "etapes": [
+          "Line up three or four corks side by side.",
+          "Hold them together with two rubber bands, one near each end.",
+          "Cut a triangular sail from paper.",
+          "Thread the sail onto a toothpick, in at the top and out at the bottom, then push it into the middle cork.",
+          "Put your raft in a basin of water and blow on the sail to make it move."
+        ],
+        "securite": "Use round-tip scissors. Play with water with an adult nearby."
+      },
+      "promptImage": "the same cork raft with a peach paper sail floating in a basin of water on the table",
+      "promptsEtapes": [
+        "hands lining up four wine corks side by side on the table",
+        "hands stretching two rubber bands around the corks",
+        "hands cutting a small triangle sail from peach paper with round-tip scissors",
+        "hands threading the paper sail onto a toothpick and pushing it into the middle cork",
+        "hands placing the cork raft in a basin of water, ripples around it"
+      ],
+      "imagesEtapes": [
+        "assets/creations/bateau-bouchons/etape-1.webp",
+        "assets/creations/bateau-bouchons/etape-2.webp",
+        "assets/creations/bateau-bouchons/etape-3.webp",
+        "assets/creations/bateau-bouchons/etape-4.webp",
+        "assets/creations/bateau-bouchons/etape-5.webp"
+      ]
+    },
+    {
+      "id": "ombres-jouets",
+      "image": "assets/creations/ombres-jouets/resultat.webp",
+      "titre": "Dessiner les ombres des jouets",
+      "type": "Dessin",
+      "duree": 30,
+      "attente": 0,
+      "difficulte": "Très facile",
+      "materiel": [
+        "papier",
+        "crayon",
+        "feutres",
+        "figurines"
+      ],
+      "cout": 0,
+      "occasions": [
+        "à deux"
+      ],
+      "description": "Un jour de soleil, les ombres de tes figurines deviennent un dessin… qui change avec l’heure.",
+      "etapes": [
+        "Un jour de soleil, pose une grande feuille dehors ou près d’une fenêtre ensoleillée.",
+        "Place une figurine au bord de la feuille pour que son ombre tombe sur le papier.",
+        "Trace le contour de l’ombre au crayon, sans bouger la figurine.",
+        "Repasse le contour au feutre et colorie l’ombre ou remplis-la de motifs.",
+        "Reviens une heure plus tard : l’ombre a bougé ! Trace-la d’une autre couleur pour comparer."
+      ],
+      "securite": "Ne regarde jamais le soleil directement.",
+      "en": {
+        "titre": "Drawing toy shadows",
+        "description": "On a sunny day, the shadows of your toy figures turn into a drawing… that changes with the time.",
+        "etapes": [
+          "On a sunny day, lay a big sheet of paper outside or by a sunny window.",
+          "Place a toy figure at the edge of the sheet so its shadow falls on the paper.",
+          "Trace the outline of the shadow in pencil without moving the figure.",
+          "Go over the outline in marker and color the shadow or fill it with patterns.",
+          "Come back an hour later: the shadow has moved! Trace it in another color to compare."
+        ],
+        "securite": "Never look straight at the sun."
+      },
+      "promptImage": "the same sheet of paper in sunlight with colorful patterned shadow drawings of toy animal figures, the figures standing at the edge",
+      "promptsEtapes": [
+        "hands laying a big sheet of white paper on the sunny table by the window",
+        "hands placing small toy animal figures at the edge of the paper, their shadows falling across it",
+        "a hand tracing the outline of a toy giraffe shadow in pencil",
+        "a hand filling the traced shadow shape with stripes and dots in marker",
+        "a hand tracing the moved shadow in a second color beside the first drawing"
+      ],
+      "imagesEtapes": [
+        "assets/creations/ombres-jouets/etape-1.webp",
+        "assets/creations/ombres-jouets/etape-2.webp",
+        "assets/creations/ombres-jouets/etape-3.webp",
+        "assets/creations/ombres-jouets/etape-4.webp",
+        "assets/creations/ombres-jouets/etape-5.webp"
+      ]
+    },
+    {
+      "id": "trou-trompe-oeil-craie",
+      "image": "assets/creations/trou-trompe-oeil-craie/resultat.webp",
+      "titre": "Trompe-l’œil à la craie",
+      "type": "Dessin",
+      "duree": 40,
+      "attente": 0,
+      "difficulte": "Moyen",
+      "materiel": [
+        "craies de trottoir"
+      ],
+      "cout": 0,
+      "occasions": [
+        "à deux"
+      ],
+      "description": "Un faux trou dessiné au sol, si réaliste qu’on croirait tomber dedans sur la photo.",
+      "etapes": [
+        "Choisis un coin de cour ou de trottoir autorisé par un adulte, loin des voitures.",
+        "Dessine un grand ovale irrégulier à la craie blanche : c’est l’ouverture du trou.",
+        "Colorie l’intérieur en bleu foncé ou en noir, de plus en plus sombre vers le fond.",
+        "Ajoute le bord en terre marron, quelques cailloux, et une ombre grise d’un seul côté.",
+        "Allonge-toi au bord, comme si tu t’y accrochais, et demande qu’on te prenne en photo depuis tes pieds."
+      ],
+      "securite": "Dessine seulement là où un adulte l’autorise, loin des voitures.",
+      "en": {
+        "titre": "Chalk trompe-l’œil",
+        "description": "A fake hole drawn on the ground, so realistic you look like you are falling in on the photo.",
+        "etapes": [
+          "Choose a spot in a yard or on a sidewalk that an adult allows, away from cars.",
+          "Draw a big uneven oval in white chalk: it is the opening of the hole.",
+          "Color the inside dark blue or black, darker and darker toward the bottom.",
+          "Add a brown earth edge, a few pebbles and a gray shadow on one side only.",
+          "Lie down at the edge as if you were holding on, and ask someone to take your photo from your feet."
+        ],
+        "securite": "Only draw where an adult allows it, away from cars."
+      },
+      "promptImage": "the same finished chalk drawing of a deep dark hole with a brown earthy rim and pebbles on light gray pavement, seen from above in sunlight",
+      "promptsEtapes": [
+        "a hand holding a stick of sidewalk chalk above a clean patch of light gray pavement",
+        "a hand drawing a big uneven white chalk oval on the pavement",
+        "hands coloring the inside of the oval dark blue and black with chalk, darker in the middle",
+        "a hand adding a brown chalk rim and small drawn pebbles around the hole",
+        "two child's hands gripping the edge of the chalk hole drawing as if holding on, seen from above, only hands and sleeves"
+      ],
+      "imagesEtapes": [
+        "assets/creations/trou-trompe-oeil-craie/etape-1.webp",
+        "assets/creations/trou-trompe-oeil-craie/etape-2.webp",
+        "assets/creations/trou-trompe-oeil-craie/etape-3.webp",
+        "assets/creations/trou-trompe-oeil-craie/etape-4.webp",
+        "assets/creations/trou-trompe-oeil-craie/etape-5.webp"
+      ]
+    },
+    {
+      "id": "bateau-origami",
+      "image": "assets/creations/bateau-origami/resultat.webp",
+      "titre": "Bateau en origami",
+      "type": "Origami",
+      "duree": 15,
+      "attente": 0,
+      "difficulte": "Facile",
+      "materiel": [
+        "papier",
+        "feutres"
+      ],
+      "cout": 0,
+      "occasions": [],
+      "description": "Le grand classique : un bateau plié dans une feuille, qui flotte quelques minutes.",
+      "etapes": [
+        "Plie une feuille A4 en deux dans la largeur, le pli en haut.",
+        "Plie les deux coins du haut vers le milieu pour former un triangle.",
+        "Replie la bande du bas vers le haut, d’un côté puis de l’autre : tu obtiens un chapeau.",
+        "Ouvre le chapeau par le bas et aplatis-le en carré; replie les deux pointes du bas vers le haut et ouvre encore en carré.",
+        "Tire doucement les deux pointes du haut vers l’extérieur : le bateau s’ouvre. Décore-le."
+      ],
+      "securite": "Joue avec l’eau près d’un adulte.",
+      "en": {
+        "titre": "Origami boat",
+        "description": "The great classic: a boat folded from one sheet that floats for a few minutes.",
+        "etapes": [
+          "Fold an A4 sheet in half across its width, fold at the top.",
+          "Fold the two top corners to the middle to make a triangle.",
+          "Fold the bottom strip up, one side then the other: you get a hat.",
+          "Open the hat from the bottom and flatten it into a square; fold the two bottom points up and open it into a square again.",
+          "Gently pull the two top points outward: the boat opens. Decorate it."
+        ],
+        "securite": "Play with water with an adult nearby."
+      },
+      "promptImage": "the same paper boat decorated with small waves and dots, floating in a shallow basin of water on the table",
+      "promptsEtapes": [
+        "hands folding a sheet of pastel paper in half across its width",
+        "hands folding the two top corners down to the middle to make a triangle",
+        "hands folding the bottom strip up to make a paper hat",
+        "hands opening the paper hat into a square and folding the bottom points up",
+        "hands pulling the two top points outward as the paper boat opens"
+      ],
+      "imagesEtapes": [
+        "assets/creations/bateau-origami/etape-1.webp",
+        "assets/creations/bateau-origami/etape-2.webp",
+        "assets/creations/bateau-origami/etape-3.webp",
+        "assets/creations/bateau-origami/etape-4.webp",
+        "assets/creations/bateau-origami/etape-5.webp"
+      ]
+    },
+    {
+      "id": "coloriage-vacances",
+      "image": "assets/creations/coloriage-vacances/resultat.webp",
+      "titre": "Coloriage des vacances à la plage",
+      "type": "Dessin",
+      "duree": 30,
+      "attente": 0,
+      "difficulte": "Très facile",
+      "materiel": [
+        "coloriage imprimé",
+        "crayons de couleur",
+        "feutres"
+      ],
+      "cout": 0,
+      "occasions": [],
+      "description": "Une plage avec un voilier, un parasol, un château de sable et un crabe à colorier.",
+      "etapes": [
+        "Touche « Télécharger le coloriage » et imprime la page.",
+        "Commence par le ciel et la mer : plusieurs bleus, plus clairs vers l’horizon.",
+        "Colorie le sable en beige ou jaune doux, puis le château et le seau.",
+        "Donne des couleurs vives au parasol, à la serviette rayée, au ballon et aux tongs.",
+        "Termine par le crabe, l’étoile de mer, le coquillage et la glace, puis affiche ta plage."
+      ],
+      "securite": "Demande à un adulte d’imprimer la page si tu n’as pas l’habitude de l’imprimante.",
+      "en": {
+        "titre": "Beach holiday coloring page",
+        "description": "A beach with a sailboat, a parasol, a sandcastle and a crab to color.",
+        "etapes": [
+          "Tap “Download the coloring page” and print it.",
+          "Start with the sky and the sea: several blues, lighter toward the horizon.",
+          "Color the sand soft beige or yellow, then the castle and the bucket.",
+          "Give bright colors to the parasol, the striped towel, the ball and the flip-flops.",
+          "Finish with the crab, the starfish, the shell and the ice cream, then display your beach."
+        ],
+        "securite": "Ask an adult to print the page if you are not used to the printer."
+      },
+      "promptImage": "the same beach coloring page fully colored in soft blues, sand yellow and bright parasol stripes, pinned on a cork board",
+      "promptsEtapes": [
+        "a hand picking up the printed black and white beach coloring page from a printer tray",
+        "a hand coloring the sky and sea of the beach page in several soft blues",
+        "a hand coloring the sand and the sandcastle in pale yellow and beige",
+        "a hand coloring the parasol and striped towel in coral, lavender and mint",
+        "hands holding up the fully colored beach page"
+      ],
+      "imagesEtapes": [
+        "assets/creations/coloriage-vacances/etape-1.webp",
+        "assets/creations/coloriage-vacances/etape-2.webp",
+        "assets/creations/coloriage-vacances/etape-3.webp",
+        "assets/creations/coloriage-vacances/etape-4.webp",
+        "assets/creations/coloriage-vacances/etape-5.webp"
+      ],
+      "coloriage": "assets/creations/coloriage-vacances/coloriage.pdf"
+    },
+    {
+      "id": "aimants-animaux-perles",
+      "image": "assets/creations/aimants-animaux-perles/resultat.webp",
+      "titre": "Aimants animaux en perles à repasser",
+      "type": "Perles à repasser",
+      "duree": 35,
+      "attente": 0,
+      "difficulte": "Facile",
+      "materiel": [
+        "perles à repasser",
+        "plaque à picots",
+        "papier cuisson",
+        "fer à repasser",
+        "livre",
+        "aimants",
+        "colle forte"
+      ],
+      "cout": 1,
+      "occasions": [
+        "cadeau"
+      ],
+      "description": "De petits animaux en perles pour décorer le frigo ou un tableau magnétique.",
+      "etapes": [
+        "Choisis un petit animal : chat, renard, poisson ou abeille.",
+        "Pose les perles sur la plaque à picots, d’abord le contour puis l’intérieur.",
+        "Ajoute les yeux et le nez d’une couleur foncée.",
+        "Un adulte couvre les perles de papier cuisson et repasse jusqu’à ce qu’elles fondent un peu, puis retourne et repasse l’autre face.",
+        "Laisse refroidir sous un livre, puis un adulte colle un aimant au dos."
+      ],
+      "securite": "Le repassage est fait par un adulte : le fer est très chaud. La colle forte est utilisée par un adulte.",
+      "en": {
+        "titre": "Fuse bead animal magnets",
+        "description": "Little bead animals to decorate the fridge or a magnetic board.",
+        "etapes": [
+          "Pick a small animal: cat, fox, fish or bee.",
+          "Place the beads on the pegboard, outline first, then the inside.",
+          "Add the eyes and nose in a dark color.",
+          "An adult covers the beads with baking paper and irons until they melt a little, then turns them over and irons the other side.",
+          "Let them cool under a book, then an adult glues a magnet on the back."
+        ],
+        "securite": "An adult does the ironing: the iron gets very hot. An adult uses the strong glue."
+      },
+      "promptImage": "the same three fuse bead animal magnets, a fox, a cat and a bee, stuck on a white fridge door",
+      "promptsEtapes": [
+        "hands choosing orange, white and black fuse beads from small pots beside a square pegboard",
+        "hands placing fuse beads on the pegboard to outline a small fox",
+        "hands adding dark beads for the eyes and nose of the bead fox",
+        "an adult's hands ironing baking paper over the bead fox on the pegboard",
+        "an adult's hands gluing a small round magnet on the back of the cooled bead fox"
+      ],
+      "imagesEtapes": [
+        "assets/creations/aimants-animaux-perles/etape-1.webp",
+        "assets/creations/aimants-animaux-perles/etape-2.webp",
+        "assets/creations/aimants-animaux-perles/etape-3.webp",
+        "assets/creations/aimants-animaux-perles/etape-4.webp",
+        "assets/creations/aimants-animaux-perles/etape-5.webp"
+      ]
+    },
+    {
+      "id": "papillon-origami",
+      "image": "assets/creations/papillon-origami/resultat.webp",
+      "titre": "Papillon en origami",
+      "type": "Origami",
+      "duree": 15,
+      "attente": 0,
+      "difficulte": "Facile",
+      "materiel": [
+        "papier origami"
+      ],
+      "cout": 0,
+      "occasions": [],
+      "description": "Un papillon plié aux ailes relevées, à poser sur une carte ou un cadeau.",
+      "etapes": [
+        "Plie un carré en deux dans les deux diagonales et dans les deux sens, puis rouvre.",
+        "Rabats en suivant les plis pour obtenir un triangle à deux épaisseurs, la pointe en haut.",
+        "Plie les deux pointes de la couche du dessus vers la pointe du haut.",
+        "Retourne et plie la pointe du haut vers le bas, pour qu’elle dépasse du bord, puis rabats ce petit bout.",
+        "Plie le papillon en deux au milieu, puis rouvre à moitié pour relever les ailes."
+      ],
+      "securite": "Aucun outil dangereux.",
+      "en": {
+        "titre": "Origami butterfly",
+        "description": "A folded butterfly with raised wings, to put on a card or a gift.",
+        "etapes": [
+          "Fold a square in half along both diagonals and both ways, then open it.",
+          "Collapse along the folds to get a two-layer triangle, point up.",
+          "Fold the two points of the top layer up to the top point.",
+          "Turn it over and fold the top point down so it sticks out past the edge, then fold that little tip back.",
+          "Fold the butterfly in half down the middle, then open it halfway to lift the wings."
+        ],
+        "securite": "No dangerous tools."
+      },
+      "promptImage": "the same pink and lavender origami butterfly with raised wings sitting on a wrapped gift box",
+      "promptsEtapes": [
+        "hands creasing a pink origami paper square along its diagonals",
+        "hands collapsing the creased square into a two-layer triangle",
+        "hands folding the two top-layer points up to the top of the triangle",
+        "hands folding the top point down past the edge and folding the tip back",
+        "hands folding the butterfly in half and lifting its wings"
+      ],
+      "imagesEtapes": [
+        "assets/creations/papillon-origami/etape-1.webp",
+        "assets/creations/papillon-origami/etape-2.webp",
+        "assets/creations/papillon-origami/etape-3.webp",
+        "assets/creations/papillon-origami/etape-4.webp",
+        "assets/creations/papillon-origami/etape-5.webp"
+      ]
+    },
+    {
+      "id": "baleine-origami",
+      "image": "assets/creations/baleine-origami/resultat.webp",
+      "titre": "Baleine en origami",
+      "type": "Origami",
+      "duree": 10,
+      "attente": 0,
+      "difficulte": "Très facile",
+      "materiel": [
+        "papier origami",
+        "feutres"
+      ],
+      "cout": 0,
+      "occasions": [],
+      "description": "Une baleine toute simple en cinq plis, pour commencer l’origami.",
+      "etapes": [
+        "Plie un carré en triangle pour marquer une diagonale, puis rouvre.",
+        "Plie deux bords voisins vers la diagonale, comme un cerf-volant.",
+        "Rabats la pointe large vers l’arrière, d’environ 3 cm, pour arrondir la tête.",
+        "Plie la baleine en deux dans la longueur, les rabats à l’extérieur.",
+        "Relève la pointe fine pour faire la queue, puis dessine un œil et un jet d’eau."
+      ],
+      "securite": "Aucun outil dangereux.",
+      "en": {
+        "titre": "Origami whale",
+        "description": "A very simple whale in five folds, to start origami.",
+        "etapes": [
+          "Fold a square into a triangle to crease a diagonal, then open it.",
+          "Fold two neighboring edges to the diagonal, like a kite.",
+          "Fold the wide point back about 3 cm to round the head.",
+          "Fold the whale in half lengthwise, flaps on the outside.",
+          "Lift the thin point to make the tail, then draw an eye and a water spout."
+        ],
+        "securite": "No dangerous tools."
+      },
+      "promptImage": "the same small blue origami whale with a drawn eye and water spout, sitting on the table beside a few shells",
+      "promptsEtapes": [
+        "hands folding a blue origami square into a triangle and opening it again",
+        "hands folding two edges of the square to the diagonal to make a kite shape",
+        "hands folding the wide point of the kite backward",
+        "hands folding the whale shape in half lengthwise",
+        "hands lifting the thin point of the whale to form the tail"
+      ],
+      "imagesEtapes": [
+        "assets/creations/baleine-origami/etape-1.webp",
+        "assets/creations/baleine-origami/etape-2.webp",
+        "assets/creations/baleine-origami/etape-3.webp",
+        "assets/creations/baleine-origami/etape-4.webp",
+        "assets/creations/baleine-origami/etape-5.webp"
+      ]
+    },
+    {
+      "id": "pompons-papier-soie",
+      "image": "assets/creations/pompons-papier-soie/resultat.webp",
+      "titre": "Pompons en papier de soie",
+      "type": "Déco",
+      "duree": 30,
+      "attente": 0,
+      "difficulte": "Facile",
+      "materiel": [
+        "papier de soie",
+        "ciseaux",
+        "fil"
+      ],
+      "cout": 0,
+      "occasions": [],
+      "description": "De grosses boules légères à suspendre pour une fête ou dans ta chambre.",
+      "etapes": [
+        "Empile huit feuilles de papier de soie de la même taille.",
+        "Plie la pile en accordéon dans la largeur, avec des plis de 3 cm.",
+        "Serre le milieu avec un fil noué et garde une longueur pour l’accrocher.",
+        "Arrondis les deux bouts aux ciseaux, ou coupe-les en pointe.",
+        "Écarte doucement les feuilles une par une, d’un côté puis de l’autre, jusqu’à former une boule."
+      ],
+      "securite": "Utilise des ciseaux à bouts ronds. Écarte les feuilles doucement : le papier de soie se déchire facilement.",
+      "en": {
+        "titre": "Tissue paper pom-poms",
+        "description": "Big light balls to hang for a party or in your room.",
+        "etapes": [
+          "Stack eight sheets of tissue paper of the same size.",
+          "Fold the stack accordion-style across its width, with 3 cm folds.",
+          "Tie the middle tightly with thread and keep a length to hang it.",
+          "Round off both ends with scissors, or cut them into points.",
+          "Gently pull the sheets apart one by one, on one side then the other, until it becomes a ball."
+        ],
+        "securite": "Use round-tip scissors. Separate the sheets gently: tissue paper tears easily."
+      },
+      "promptImage": "the same three fluffy tissue paper pom-poms in peach, lavender and mint hanging from the ceiling by a window",
+      "promptsEtapes": [
+        "hands stacking sheets of peach tissue paper on the table",
+        "hands folding the stack of tissue paper into an accordion",
+        "hands tying a thread tightly around the middle of the folded stack",
+        "hands rounding the ends of the folded tissue paper with round-tip scissors",
+        "hands gently separating the tissue paper layers into a fluffy pom-pom"
+      ],
+      "imagesEtapes": [
+        "assets/creations/pompons-papier-soie/etape-1.webp",
+        "assets/creations/pompons-papier-soie/etape-2.webp",
+        "assets/creations/pompons-papier-soie/etape-3.webp",
+        "assets/creations/pompons-papier-soie/etape-4.webp",
+        "assets/creations/pompons-papier-soie/etape-5.webp"
+      ]
+    },
+    {
+      "id": "attrape-soleil-vitrail",
+      "image": "assets/creations/attrape-soleil-vitrail/resultat.webp",
+      "titre": "Attrape-soleil façon vitrail",
+      "type": "Déco",
+      "duree": 35,
+      "attente": 0,
+      "difficulte": "Facile",
+      "materiel": [
+        "papier noir",
+        "crayon",
+        "ciseaux",
+        "papier adhésif transparent",
+        "papier de soie",
+        "ficelle"
+      ],
+      "cout": 0,
+      "occasions": [],
+      "description": "Un vitrail en papier qui s’illumine de couleurs quand on le colle à la fenêtre.",
+      "etapes": [
+        "Dessine une grande forme sur le papier noir, un cercle, un papillon ou un poisson, avec des fenêtres à l’intérieur.",
+        "Découpe le contour, puis les fenêtres, en pliant le papier pour commencer chaque fenêtre; garde un cadre noir de 1 cm partout.",
+        "Pose le cadre sur la face collante d’une feuille adhésive transparente.",
+        "Remplis les fenêtres de petits morceaux de papier de soie, en les faisant un peu se chevaucher.",
+        "Couvre d’une seconde feuille adhésive, découpe le tour et accroche-le à une fenêtre avec une ficelle."
+      ],
+      "securite": "Utilise des ciseaux à bouts ronds.",
+      "en": {
+        "titre": "Stained glass suncatcher",
+        "description": "A paper stained glass that glows with colors when you put it on the window.",
+        "etapes": [
+          "Draw a big shape on the black paper, a circle, a butterfly or a fish, with windows inside.",
+          "Cut out the outline, then the windows, folding the paper to start each window; keep a 1 cm black frame everywhere.",
+          "Lay the frame on the sticky side of a sheet of clear contact paper.",
+          "Fill the windows with small pieces of tissue paper, overlapping them a little.",
+          "Cover with a second sheet of contact paper, cut around it and hang it in a window with string."
+        ],
+        "securite": "Use round-tip scissors."
+      },
+      "promptImage": "the same black-framed butterfly suncatcher filled with pastel tissue paper glowing in a sunny window",
+      "promptsEtapes": [
+        "a hand drawing a butterfly with inner windows on black paper with a white pencil",
+        "hands cutting out the windows of the black paper butterfly with round-tip scissors",
+        "hands laying the black butterfly frame on the sticky side of clear contact paper",
+        "hands filling the windows with small pieces of pink, lavender and mint tissue paper",
+        "hands hanging the finished suncatcher in a window with a string"
+      ],
+      "imagesEtapes": [
+        "assets/creations/attrape-soleil-vitrail/etape-1.webp",
+        "assets/creations/attrape-soleil-vitrail/etape-2.webp",
+        "assets/creations/attrape-soleil-vitrail/etape-3.webp",
+        "assets/creations/attrape-soleil-vitrail/etape-4.webp",
+        "assets/creations/attrape-soleil-vitrail/etape-5.webp"
+      ]
+    },
+    {
+      "id": "chaine-personnages",
+      "image": "assets/creations/chaine-personnages/resultat.webp",
+      "titre": "Guirlande de personnages en papier",
+      "type": "Papier",
+      "duree": 20,
+      "attente": 0,
+      "difficulte": "Facile",
+      "materiel": [
+        "papier",
+        "crayon",
+        "ciseaux",
+        "feutres"
+      ],
+      "cout": 0,
+      "occasions": [
+        "à deux"
+      ],
+      "description": "Une ribambelle de personnages qui se tiennent la main, chacun avec sa tenue.",
+      "etapes": [
+        "Coupe une longue bande de papier de 10 cm de haut.",
+        "Plie-la en accordéon, chaque pli de la largeur d’un personnage, environ 6 cm.",
+        "Dessine un personnage sur le dessus, les mains et les pieds touchant les deux bords pliés.",
+        "Découpe le contour, sans couper les mains ni les pieds aux plis.",
+        "Déplie la guirlande et donne à chaque personnage sa tenue et son visage."
+      ],
+      "securite": "Utilise des ciseaux à bouts ronds.",
+      "en": {
+        "titre": "Paper doll chain",
+        "description": "A row of characters holding hands, each with their own outfit.",
+        "etapes": [
+          "Cut a long strip of paper 10 cm tall.",
+          "Fold it accordion-style, each fold as wide as one character, about 6 cm.",
+          "Draw a character on top, hands and feet touching both folded edges.",
+          "Cut around the outline without cutting the hands or feet at the folds.",
+          "Unfold the chain and give each character an outfit and a face."
+        ],
+        "securite": "Use round-tip scissors."
+      },
+      "promptImage": "the same paper doll chain of six colorful characters holding hands, standing in a zigzag on a shelf",
+      "promptsEtapes": [
+        "hands cutting a long strip of cream paper",
+        "hands folding the paper strip into an accordion",
+        "a hand drawing a simple character on the folded paper, hands and feet touching the edges",
+        "hands cutting around the character outline through all layers with round-tip scissors",
+        "hands coloring the outfits of the unfolded paper doll chain"
+      ],
+      "imagesEtapes": [
+        "assets/creations/chaine-personnages/etape-1.webp",
+        "assets/creations/chaine-personnages/etape-2.webp",
+        "assets/creations/chaine-personnages/etape-3.webp",
+        "assets/creations/chaine-personnages/etape-4.webp",
+        "assets/creations/chaine-personnages/etape-5.webp"
+      ]
+    },
+    {
+      "id": "invitation-cinema",
+      "image": "assets/creations/invitation-cinema/resultat.webp",
+      "titre": "Invitation pour une soirée cinéma",
+      "type": "Papier",
+      "duree": 25,
+      "attente": 0,
+      "difficulte": "Facile",
+      "materiel": [
+        "bristol",
+        "règle",
+        "crayon",
+        "ciseaux",
+        "feutres"
+      ],
+      "cout": 0,
+      "occasions": [
+        "à deux"
+      ],
+      "description": "Des invitations en forme de tickets de cinéma pour une séance à la maison.",
+      "etapes": [
+        "Découpe des rectangles de bristol de 15 × 7 cm : ce seront les tickets.",
+        "Découpe un petit demi-cercle à chaque coin pour la forme de ticket.",
+        "Trace une ligne pointillée près d’un bout : c’est la partie qu’on détache à l’entrée.",
+        "Écris le film, la date, l’heure, la salle (ton salon) et un numéro de siège.",
+        "Décore avec du pop-corn et des étoiles, et prépare un ticket par invité."
+      ],
+      "securite": "Utilise des ciseaux à bouts ronds.",
+      "en": {
+        "titre": "Movie night invitation",
+        "description": "Invitations shaped like movie tickets for a show at home.",
+        "etapes": [
+          "Cut 15 × 7 cm rectangles of card stock: they will be the tickets.",
+          "Cut a small half circle at each corner for the ticket shape.",
+          "Draw a dotted line near one end: that is the stub torn off at the door.",
+          "Write the movie, the date, the time, the theater (your living room) and a seat number.",
+          "Decorate with popcorn and stars, and make one ticket per guest."
+        ],
+        "securite": "Use round-tip scissors."
+      },
+      "promptImage": "the same pastel movie-ticket invitations fanned out next to a striped paper bowl of popcorn",
+      "promptsEtapes": [
+        "hands cutting rectangles from peach card stock with round-tip scissors",
+        "hands cutting small half circles at the corners of a card rectangle",
+        "a hand drawing a dotted line near one end of the ticket with a ruler",
+        "a hand writing on the ticket with a marker, the writing shown as abstract unreadable marks",
+        "a hand drawing little popcorn and stars on the ticket invitations"
+      ],
+      "imagesEtapes": [
+        "assets/creations/invitation-cinema/etape-1.webp",
+        "assets/creations/invitation-cinema/etape-2.webp",
+        "assets/creations/invitation-cinema/etape-3.webp",
+        "assets/creations/invitation-cinema/etape-4.webp",
+        "assets/creations/invitation-cinema/etape-5.webp"
+      ]
+    },
+    {
+      "id": "main-3d",
+      "image": "assets/creations/main-3d/resultat.webp",
+      "titre": "Main en relief, illusion d’optique",
+      "type": "Dessin",
+      "duree": 20,
+      "attente": 0,
+      "difficulte": "Facile",
+      "materiel": [
+        "papier",
+        "crayon",
+        "règle",
+        "feutres"
+      ],
+      "cout": 0,
+      "occasions": [],
+      "description": "Des lignes qui se courbent et ta main semble sortir de la feuille.",
+      "etapes": [
+        "Pose ta main sur la feuille, doigts écartés, et trace son contour au crayon.",
+        "Avec la règle, trace au feutre des lignes horizontales d’un bord de la feuille jusqu’au contour.",
+        "Dans la main, relie chaque ligne par une courbe qui monte comme une bosse.",
+        "Continue les lignes droites de l’autre côté de la main, jusqu’au bord.",
+        "Recommence sur toute la hauteur, en changeant de couleur une ligne sur deux, et regarde ta main en relief."
+      ],
+      "securite": "Aucun outil dangereux.",
+      "en": {
+        "titre": "3D hand optical illusion",
+        "description": "Lines that curve, and your hand seems to rise off the page.",
+        "etapes": [
+          "Lay your hand on the paper, fingers apart, and trace around it in pencil.",
+          "With the ruler, draw horizontal lines in marker from one edge of the paper to the outline.",
+          "Inside the hand, join each line with a curve that rises like a bump.",
+          "Continue the straight lines on the other side of the hand to the edge.",
+          "Repeat down the whole page, switching color every other line, and watch your hand pop out."
+        ],
+        "securite": "No dangerous tools."
+      },
+      "promptImage": "the same optical illusion drawing of a hand made of colorful curved lines that appears 3D, lying on the table",
+      "promptsEtapes": [
+        "a child's hand flat on white paper while the other hand traces around it in pencil",
+        "a hand drawing a straight horizontal line with a ruler and marker up to the hand outline",
+        "a hand drawing a curved arch inside the hand outline, joining two straight lines",
+        "a hand continuing the straight line on the other side of the hand outline",
+        "a hand drawing the last colored lines, the hand now looking 3D on the page"
+      ],
+      "imagesEtapes": [
+        "assets/creations/main-3d/etape-1.webp",
+        "assets/creations/main-3d/etape-2.webp",
+        "assets/creations/main-3d/etape-3.webp",
+        "assets/creations/main-3d/etape-4.webp",
+        "assets/creations/main-3d/etape-5.webp"
+      ]
+    },
+    {
+      "id": "personnage-manga",
+      "image": "assets/creations/personnage-manga/resultat.webp",
+      "titre": "Dessiner un personnage manga",
+      "type": "Dessin",
+      "duree": 40,
+      "attente": 0,
+      "difficulte": "Moyen",
+      "materiel": [
+        "papier",
+        "crayon",
+        "gomme",
+        "feutres",
+        "crayons de couleur"
+      ],
+      "cout": 0,
+      "occasions": [],
+      "description": "Les étapes pour dessiner un visage manga : grands yeux, mèches pointues et expression.",
+      "etapes": [
+        "Dessine un cercle léger au crayon, puis ajoute un menton en pointe douce dessous.",
+        "Trace une croix légère : la ligne horizontale, à mi-hauteur, indique où vont les yeux.",
+        "Dessine de grands yeux sur la ligne, avec deux reflets blancs, puis un petit nez et une bouche.",
+        "Ajoute les cheveux en grandes mèches pointues, par-dessus le haut de la tête.",
+        "Repasse les traits au feutre fin, gomme le crayon et mets en couleur."
+      ],
+      "securite": "Aucun outil dangereux.",
+      "en": {
+        "titre": "Drawing a manga character",
+        "description": "The steps to draw a manga face: big eyes, spiky locks and an expression.",
+        "etapes": [
+          "Draw a light circle in pencil, then add a softly pointed chin below.",
+          "Draw a light cross: the horizontal line, halfway down, shows where the eyes go.",
+          "Draw big eyes on the line with two white highlights, then a small nose and a mouth.",
+          "Add the hair in big spiky locks over the top of the head.",
+          "Go over the lines with a fine marker, erase the pencil and add color."
+        ],
+        "securite": "No dangerous tools."
+      },
+      "promptImage": "the same finished colored drawing of a friendly manga-style face with big shiny eyes and lavender spiky hair, on a sketchbook page",
+      "promptsEtapes": [
+        "a hand drawing a light pencil circle with a soft pointed chin on white paper",
+        "a hand drawing a light guide cross on the face shape",
+        "a hand drawing big manga eyes with white highlights on the guide line",
+        "a hand drawing big spiky locks of hair over the head",
+        "a hand coloring the inked manga face with colored pencils, an eraser beside the paper"
+      ],
+      "imagesEtapes": [
+        "assets/creations/personnage-manga/etape-1.webp",
+        "assets/creations/personnage-manga/etape-2.webp",
+        "assets/creations/personnage-manga/etape-3.webp",
+        "assets/creations/personnage-manga/etape-4.webp",
+        "assets/creations/personnage-manga/etape-5.webp"
+      ]
+    },
+    {
+      "id": "aquarelle-sel",
+      "image": "assets/creations/aquarelle-sel/resultat.webp",
+      "titre": "Aquarelle au sel",
+      "type": "Dessin",
+      "duree": 25,
+      "attente": 60,
+      "difficulte": "Très facile",
+      "materiel": [
+        "bristol",
+        "peinture aquarelle",
+        "pinceau",
+        "eau",
+        "sel"
+      ],
+      "cout": 0,
+      "occasions": [],
+      "description": "Un ciel ou une mer à l’aquarelle, où le sel fait apparaître des étoiles.",
+      "etapes": [
+        "Peins une grande zone bien mouillée sur le bristol : un ciel, une mer ou une galaxie.",
+        "Ajoute une deuxième couleur qui se mélange à la première.",
+        "Pendant que c’est encore très mouillé, saupoudre une pincée de sel.",
+        "Laisse sécher complètement, à plat, environ une heure.",
+        "Frotte doucement avec la main pour faire tomber le sel : des étoiles et des cristaux apparaissent."
+      ],
+      "securite": "Le sel ne se met ni dans les yeux ni dans la bouche. Lave-toi les mains après.",
+      "en": {
+        "titre": "Salt watercolor",
+        "description": "A watercolor sky or sea where salt makes stars appear.",
+        "etapes": [
+          "Paint a big, very wet area on the card stock: a sky, a sea or a galaxy.",
+          "Add a second color that blends into the first.",
+          "While it is still very wet, sprinkle a pinch of salt.",
+          "Let it dry completely, lying flat, for about an hour.",
+          "Gently rub with your hand to brush off the salt: stars and crystals appear."
+        ],
+        "securite": "Keep salt away from your eyes and mouth. Wash your hands afterwards."
+      },
+      "promptImage": "the same watercolor painting of a deep blue and violet sky with star-like salt crystal textures, propped against a wall",
+      "promptsEtapes": [
+        "a hand painting a wide wet wash of blue watercolor on white card stock",
+        "a hand adding violet watercolor that blends into the wet blue",
+        "fingers sprinkling a pinch of salt over the wet watercolor",
+        "the painting drying flat on the table beside the paints, salt grains visible",
+        "a hand gently brushing the dry salt off the painting, star patterns appearing"
+      ],
+      "imagesEtapes": [
+        "assets/creations/aquarelle-sel/etape-1.webp",
+        "assets/creations/aquarelle-sel/etape-2.webp",
+        "assets/creations/aquarelle-sel/etape-3.webp",
+        "assets/creations/aquarelle-sel/etape-4.webp",
+        "assets/creations/aquarelle-sel/etape-5.webp"
+      ]
+    },
+    {
+      "id": "tampons-pomme-de-terre",
+      "image": "assets/creations/tampons-pomme-de-terre/resultat.webp",
+      "titre": "Tampons en pomme de terre",
+      "type": "Papier",
+      "duree": 30,
+      "attente": 0,
+      "difficulte": "Facile",
+      "materiel": [
+        "pomme de terre",
+        "emporte-pièces",
+        "essuie-tout",
+        "gouache",
+        "pinceau",
+        "papier"
+      ],
+      "cout": 0,
+      "occasions": [
+        "à deux"
+      ],
+      "description": "Des tampons faits maison pour imprimer un papier cadeau ou des cartes.",
+      "etapes": [
+        "Un adulte coupe une pomme de terre en deux, bien droit.",
+        "Enfonce un emporte-pièce dans la face coupée, sur 1 cm.",
+        "Un adulte enlève au couteau la chair autour de l’emporte-pièce, puis tu le retires : la forme ressort.",
+        "Sèche le tampon sur un essuie-tout et mets de la gouache dessus au pinceau.",
+        "Appuie le tampon sur le papier, en alternant les couleurs, pour faire un papier cadeau ou des cartes."
+      ],
+      "securite": "Le couteau est utilisé par un adulte. Lave-toi les mains après la gouache.",
+      "en": {
+        "titre": "Potato stamps",
+        "description": "Homemade stamps to print wrapping paper or cards.",
+        "etapes": [
+          "An adult cuts a potato in half, nice and straight.",
+          "Push a cookie cutter 1 cm into the cut side.",
+          "An adult cuts away the potato around the cutter with a knife, then you pull it out: the shape stands out.",
+          "Dry the stamp on a paper towel and brush paint onto it.",
+          "Press the stamp onto the paper, switching colors, to make wrapping paper or cards."
+        ],
+        "securite": "An adult uses the knife. Wash your hands after painting."
+      },
+      "promptImage": "the same sheet of kraft paper printed with rows of pastel heart and star potato stamps, the stamps resting beside it",
+      "promptsEtapes": [
+        "an adult's hands cutting a potato in half on a cutting board",
+        "hands pressing a heart cookie cutter into the cut side of the potato",
+        "an adult's hands trimming the potato around the cookie cutter with a knife",
+        "a hand brushing peach paint onto the potato heart stamp",
+        "hands pressing the potato stamp onto kraft paper, a row of printed hearts visible"
+      ],
+      "imagesEtapes": [
+        "assets/creations/tampons-pomme-de-terre/etape-1.webp",
+        "assets/creations/tampons-pomme-de-terre/etape-2.webp",
+        "assets/creations/tampons-pomme-de-terre/etape-3.webp",
+        "assets/creations/tampons-pomme-de-terre/etape-4.webp",
+        "assets/creations/tampons-pomme-de-terre/etape-5.webp"
+      ]
+    },
+    {
+      "id": "briques-robot",
+      "image": "assets/creations/briques-robot/resultat.webp",
+      "titre": "Robot en briques",
+      "type": "Construction",
+      "duree": 30,
+      "attente": 0,
+      "difficulte": "Très facile",
+      "materiel": [
+        "briques de construction",
+        "plaque de base"
+      ],
+      "cout": 0,
+      "occasions": [
+        "à deux"
+      ],
+      "description": "Un robot à ton style, avec antenne, écran et propulseurs.",
+      "etapes": [
+        "Choisis une couleur principale pour ton robot et mets de côté les briques dont tu as besoin.",
+        "Monte deux jambes de quatre briques sur la plaque.",
+        "Ajoute un corps plus large et deux bras sur les côtés.",
+        "Pose une tête carrée avec deux yeux ronds et une antenne.",
+        "Ajoute des détails : un écran sur le ventre, des propulseurs dans le dos."
+      ],
+      "securite": "Range les petites briques loin des tout-petits.",
+      "en": {
+        "titre": "Brick robot",
+        "description": "A robot in your own style, with an antenna, a screen and boosters.",
+        "etapes": [
+          "Pick a main color for your robot and set aside the bricks you need.",
+          "Build two legs four bricks tall on the baseplate.",
+          "Add a wider body and two arms on the sides.",
+          "Put on a square head with two round eyes and an antenna.",
+          "Add details: a screen on the belly, boosters on the back."
+        ],
+        "securite": "Keep small bricks away from little children."
+      },
+      "promptImage": "the same small mint and white brick robot with an antenna and round eyes standing on a baseplate",
+      "promptsEtapes": [
+        "hands sorting mint and white plain building bricks on the table",
+        "hands building two short brick legs on a baseplate",
+        "hands adding a wider brick body and arms to the legs",
+        "hands placing a square brick head with round eyes and an antenna",
+        "hands adding a small screen tile and boosters to the robot"
+      ],
+      "imagesEtapes": [
+        "assets/creations/briques-robot/etape-1.webp",
+        "assets/creations/briques-robot/etape-2.webp",
+        "assets/creations/briques-robot/etape-3.webp",
+        "assets/creations/briques-robot/etape-4.webp",
+        "assets/creations/briques-robot/etape-5.webp"
+      ]
+    },
+    {
+      "id": "pantin-articule",
+      "image": "assets/creations/pantin-articule/resultat.webp",
+      "titre": "Pantin articulé en carton",
+      "type": "Papier",
+      "duree": 45,
+      "attente": 0,
+      "difficulte": "Moyen",
+      "materiel": [
+        "bristol",
+        "crayon",
+        "feutres",
+        "ciseaux",
+        "pâte à modeler",
+        "cure-dent",
+        "attache parisienne",
+        "ficelle"
+      ],
+      "cout": 0,
+      "occasions": [],
+      "description": "Un pantin qui lève les bras et les jambes quand on tire sur sa ficelle.",
+      "etapes": [
+        "Dessine sur le bristol un corps avec la tête, deux bras et deux jambes, en pièces séparées.",
+        "Colorie chaque pièce avant de la découper.",
+        "Découpe les pièces et perce un trou à chaque articulation avec le cure-dent, sur une boule de pâte à modeler.",
+        "Assemble bras et jambes au corps avec des attaches parisiennes, sans trop serrer.",
+        "Derrière, relie les deux bras par une ficelle, puis les deux jambes, et noue une ficelle qui pend au milieu : tire dessus pour le faire bouger."
+      ],
+      "securite": "Utilise des ciseaux à bouts ronds. Perce toujours en appuyant sur la pâte à modeler, jamais sur ta main.",
+      "en": {
+        "titre": "Jointed cardboard puppet",
+        "description": "A puppet that lifts its arms and legs when you pull its string.",
+        "etapes": [
+          "Draw on the card stock a body with the head, two arms and two legs, as separate pieces.",
+          "Color each piece before cutting it out.",
+          "Cut out the pieces and make a hole at each joint with the toothpick, over a ball of modeling clay.",
+          "Attach the arms and legs to the body with split pins, not too tight.",
+          "At the back, link the two arms with string, then the two legs, and tie a string hanging down the middle: pull it to make it move."
+        ],
+        "securite": "Use round-tip scissors. Always pierce over the modeling clay, never over your hand."
+      },
+      "promptImage": "the same colorful cardboard jumping jack puppet with split pin joints, arms and legs raised, hanging on a wall",
+      "promptsEtapes": [
+        "a hand drawing the separate body, arm and leg pieces of a puppet on white card stock",
+        "a hand coloring the puppet pieces in pastel markers",
+        "hands piercing a hole in a puppet arm with a toothpick over a ball of modeling clay",
+        "hands joining an arm to the body with a split pin",
+        "hands tying strings behind the puppet, then pulling the middle string as the arms lift"
+      ],
+      "imagesEtapes": [
+        "assets/creations/pantin-articule/etape-1.webp",
+        "assets/creations/pantin-articule/etape-2.webp",
+        "assets/creations/pantin-articule/etape-3.webp",
+        "assets/creations/pantin-articule/etape-4.webp",
+        "assets/creations/pantin-articule/etape-5.webp"
+      ]
+    },
+    {
+      "id": "bilboquet",
+      "image": "assets/creations/bilboquet/resultat.webp",
+      "titre": "Bilboquet en gobelet",
+      "type": "Jeux",
+      "duree": 20,
+      "attente": 0,
+      "difficulte": "Facile",
+      "materiel": [
+        "gobelet en carton",
+        "feutres",
+        "pâte à modeler",
+        "cure-dent",
+        "ficelle",
+        "pompons"
+      ],
+      "cout": 0,
+      "occasions": [
+        "à deux"
+      ],
+      "description": "Un jeu d’adresse : lancer le pompon et le rattraper dans le gobelet.",
+      "etapes": [
+        "Décore un gobelet en carton avec tes feutres.",
+        "Perce un petit trou au fond du gobelet avec le cure-dent, en appuyant sur de la pâte à modeler.",
+        "Coupe une ficelle de 40 cm, fais un gros nœud à un bout et passe l’autre bout dans le trou, de l’intérieur vers l’extérieur.",
+        "Noue solidement l’autre bout de la ficelle autour d’un gros pompon.",
+        "Tiens le gobelet, lance le pompon vers le haut et essaie de le rattraper dedans."
+      ],
+      "securite": "Perce toujours en appuyant sur la pâte à modeler, jamais sur ta main. Joue loin des visages et des objets fragiles.",
+      "en": {
+        "titre": "Cup and ball game",
+        "description": "A game of skill: toss the pom-pom and catch it in the cup.",
+        "etapes": [
+          "Decorate a paper cup with your markers.",
+          "Pierce a small hole in the bottom of the cup with the toothpick, pressing on modeling clay.",
+          "Cut 40 cm of string, tie a big knot at one end and thread the other end through the hole from the inside out.",
+          "Tie the other end of the string firmly around a big pom-pom.",
+          "Hold the cup, toss the pom-pom up and try to catch it inside."
+        ],
+        "securite": "Always pierce over the modeling clay, never over your hand. Play away from faces and breakable things."
+      },
+      "promptImage": "the same decorated paper cup with a big peach pom-pom on a string, lying on the table",
+      "promptsEtapes": [
+        "a hand decorating a white paper cup with colored stripes and dots",
+        "hands piercing a small hole in the bottom of the cup with a toothpick over modeling clay",
+        "hands threading a knotted string through the hole in the cup",
+        "hands tying the end of the string around a big peach pom-pom",
+        "a hand holding the cup with the pom-pom flying up above it"
+      ],
+      "imagesEtapes": [
+        "assets/creations/bilboquet/etape-1.webp",
+        "assets/creations/bilboquet/etape-2.webp",
+        "assets/creations/bilboquet/etape-3.webp",
+        "assets/creations/bilboquet/etape-4.webp",
+        "assets/creations/bilboquet/etape-5.webp"
+      ]
+    },
+    {
+      "id": "theatre-ombres",
+      "image": "assets/creations/theatre-ombres/resultat.webp",
+      "titre": "Théâtre d’ombres",
+      "type": "Jeux",
+      "duree": 50,
+      "attente": 0,
+      "difficulte": "Moyen",
+      "materiel": [
+        "boîte à chaussures",
+        "ciseaux",
+        "papier calque",
+        "ruban adhésif",
+        "papier noir",
+        "crayon",
+        "bâtonnets en bois",
+        "lampe de poche"
+      ],
+      "cout": 0,
+      "occasions": [
+        "à deux"
+      ],
+      "description": "Un petit théâtre dans une boîte, avec des personnages en ombre chinoise.",
+      "etapes": [
+        "Avec l’aide d’un adulte, découpe un grand rectangle dans le fond de la boîte, en laissant un cadre de 2 cm.",
+        "Scotche une feuille de papier calque bien tendue sur l’ouverture : c’est l’écran.",
+        "Dessine des personnages et un décor sur le papier noir, puis découpe-les.",
+        "Scotche chaque personnage au bout d’un bâtonnet en bois.",
+        "Éteins la lumière, éclaire l’écran par derrière avec une lampe et raconte ton histoire."
+      ],
+      "securite": "Utilise des ciseaux à bouts ronds. Le carton épais est découpé avec un adulte.",
+      "en": {
+        "titre": "Shadow theater",
+        "description": "A little theater in a box, with shadow puppet characters.",
+        "etapes": [
+          "With an adult’s help, cut a big rectangle out of the bottom of the box, leaving a 2 cm frame.",
+          "Tape a sheet of tracing paper tightly over the opening: it is the screen.",
+          "Draw characters and scenery on the black paper, then cut them out.",
+          "Tape each character to the end of a wooden stick.",
+          "Turn off the light, shine a flashlight on the screen from behind and tell your story."
+        ],
+        "securite": "Use round-tip scissors. Thick cardboard is cut with an adult."
+      },
+      "promptImage": "the same shoebox shadow theater standing on its side, a glowing tracing paper screen showing the shadows of a cat and a tree",
+      "promptsEtapes": [
+        "an adult's and a child's hands cutting a rectangle out of the bottom of a shoebox",
+        "hands taping tracing paper tightly over the opening of the box",
+        "hands cutting a cat silhouette out of black paper with round-tip scissors",
+        "hands taping the black paper cat to a wooden craft stick",
+        "hands holding the stick puppet behind the glowing screen, a flashlight shining from behind"
+      ],
+      "imagesEtapes": [
+        "assets/creations/theatre-ombres/etape-1.webp",
+        "assets/creations/theatre-ombres/etape-2.webp",
+        "assets/creations/theatre-ombres/etape-3.webp",
+        "assets/creations/theatre-ombres/etape-4.webp",
+        "assets/creations/theatre-ombres/etape-5.webp"
+      ]
+    },
+    {
+      "id": "fanzine",
+      "image": "assets/creations/fanzine/resultat.webp",
+      "titre": "Mini fanzine en une feuille",
+      "type": "Histoires et photos",
+      "duree": 30,
+      "attente": 0,
+      "difficulte": "Facile",
+      "materiel": [
+        "papier",
+        "ciseaux",
+        "crayon",
+        "feutres"
+      ],
+      "cout": 0,
+      "occasions": [],
+      "description": "Un petit livret de huit pages plié dans une seule feuille, sur le sujet de ton choix.",
+      "etapes": [
+        "Plie une feuille A4 en deux, puis en quatre, puis en huit, et rouvre : tu vois huit cases.",
+        "Replie-la en deux dans la largeur et coupe au milieu du pli, du bord jusqu’à la moitié seulement.",
+        "Rouvre, replie dans la longueur et pousse les deux bouts vers le centre : la fente s’ouvre, puis aplatis en livret.",
+        "Choisis un sujet : ton animal, une recette, un guide de ta ville ou une histoire.",
+        "Remplis la couverture et les sept pages de dessins et de textes courts."
+      ],
+      "securite": "Utilise des ciseaux à bouts ronds.",
+      "en": {
+        "titre": "One-sheet mini zine",
+        "description": "A little eight-page booklet folded from a single sheet, on the topic of your choice.",
+        "etapes": [
+          "Fold an A4 sheet in half, then in four, then in eight, and open it: you see eight boxes.",
+          "Fold it in half across its width again and cut in the middle of the fold, from the edge to halfway only.",
+          "Open it, fold it lengthwise and push both ends toward the center: the slit opens, then flatten it into a booklet.",
+          "Choose a topic: your pet, a recipe, a guide to your town or a story.",
+          "Fill the cover and the seven pages with drawings and short texts."
+        ],
+        "securite": "Use round-tip scissors."
+      },
+      "promptImage": "the same small folded zine booklet with a doodled cover, standing slightly open on the table beside markers",
+      "promptsEtapes": [
+        "hands folding a sheet of white paper into eighths and creasing it",
+        "hands cutting a slit in the middle of the folded paper with round-tip scissors",
+        "hands pushing the ends of the paper together so the slit opens into a booklet",
+        "hands flattening the folded paper into a small eight-page zine",
+        "a hand drawing doodles on the pages of the zine, any writing shown as abstract unreadable marks"
+      ],
+      "imagesEtapes": [
+        "assets/creations/fanzine/etape-1.webp",
+        "assets/creations/fanzine/etape-2.webp",
+        "assets/creations/fanzine/etape-3.webp",
+        "assets/creations/fanzine/etape-4.webp",
+        "assets/creations/fanzine/etape-5.webp"
+      ]
+    },
+    {
+      "id": "faux-instantanes",
+      "image": "assets/creations/faux-instantanes/resultat.webp",
+      "titre": "Cadres façon photo instantanée",
+      "type": "Histoires et photos",
+      "duree": 25,
+      "attente": 0,
+      "difficulte": "Très facile",
+      "materiel": [
+        "bristol",
+        "règle",
+        "crayon",
+        "ciseaux",
+        "photos imprimées",
+        "colle",
+        "feutres",
+        "ficelle",
+        "pinces à linge"
+      ],
+      "cout": 0,
+      "occasions": [
+        "cadeau"
+      ],
+      "description": "Tes photos préférées dans des cadres blancs avec une bande pour écrire un souvenir.",
+      "etapes": [
+        "Découpe des rectangles de bristol blanc de 9 × 11 cm.",
+        "Colle une photo carrée de 7,5 cm en haut, avec la même marge sur les côtés.",
+        "Laisse la grande bande blanche du bas libre pour écrire.",
+        "Écris un mot, une date ou un lieu sur la bande, et ajoute un petit dessin.",
+        "Accroche tes cadres sur une ficelle avec des pinces à linge."
+      ],
+      "securite": "Utilise des ciseaux à bouts ronds.",
+      "en": {
+        "titre": "Instant photo frames",
+        "description": "Your favorite photos in white frames with a strip to write a memory.",
+        "etapes": [
+          "Cut 9 × 11 cm rectangles of white card stock.",
+          "Glue a 7.5 cm square photo at the top, with the same margin on each side.",
+          "Leave the wide white strip at the bottom free for writing.",
+          "Write a word, a date or a place on the strip and add a little drawing.",
+          "Hang your frames on a string with clothespins."
+        ],
+        "securite": "Use round-tip scissors."
+      },
+      "promptImage": "the same row of white instant-photo style frames with colorful landscape photos, hanging on a string with wooden clothespins above a desk",
+      "promptsEtapes": [
+        "hands cutting white card stock rectangles with round-tip scissors, a ruler beside them",
+        "hands gluing a square printed photo of a beach near the top of a white card frame",
+        "a hand smoothing the photo, the wide white strip left free at the bottom",
+        "a hand writing on the bottom strip with a marker, the writing shown as abstract unreadable marks",
+        "hands clipping the photo frames onto a string with wooden clothespins"
+      ],
+      "imagesEtapes": [
+        "assets/creations/faux-instantanes/etape-1.webp",
+        "assets/creations/faux-instantanes/etape-2.webp",
+        "assets/creations/faux-instantanes/etape-3.webp",
+        "assets/creations/faux-instantanes/etape-4.webp",
+        "assets/creations/faux-instantanes/etape-5.webp"
+      ]
+    },
+    {
+      "id": "bracelet-morse",
+      "image": "assets/creations/bracelet-morse/resultat.webp",
+      "titre": "Bracelet message en morse",
+      "type": "Bijoux",
+      "duree": 25,
+      "attente": 0,
+      "difficulte": "Facile",
+      "materiel": [
+        "fil élastique",
+        "perles",
+        "ciseaux"
+      ],
+      "cout": 0,
+      "occasions": [
+        "cadeau"
+      ],
+      "description": "Un bracelet qui cache un mot secret, écrit en perles avec l’alphabet morse.",
+      "etapes": [
+        "Choisis un mot court, comme un prénom ou « ami ».",
+        "Cherche chaque lettre en morse : un point est une petite perle ronde, un trait une perle longue. Exemple : AMI = ·– / –– / ··",
+        "Enfile les perles lettre par lettre, avec une perle d’une autre couleur entre deux lettres.",
+        "Complète des deux côtés avec des perles neutres jusqu’à la taille de ton poignet.",
+        "Fais un double nœud serré et cache-le dans une perle."
+      ],
+      "securite": "Range les perles loin des tout-petits.",
+      "en": {
+        "titre": "Morse code message bracelet",
+        "description": "A bracelet that hides a secret word, written in beads with Morse code.",
+        "etapes": [
+          "Choose a short word, like a name or “friend”.",
+          "Look up each letter in Morse code: a dot is a small round bead, a dash a long bead. Example: AMI = ·– / –– / ··",
+          "Thread the beads letter by letter, with a bead of another color between two letters.",
+          "Fill both sides with plain beads up to the size of your wrist.",
+          "Tie a tight double knot and hide it inside a bead."
+        ],
+        "securite": "Keep beads away from little children."
+      },
+      "promptImage": "the same elastic bracelet of small round and long tube beads with colored separator beads, lying in a coil on the table",
+      "promptsEtapes": [
+        "hands choosing small round beads and long tube beads in separate little pots",
+        "hands threading a small round bead and a long tube bead onto elastic cord",
+        "hands adding a coral separator bead between two bead letters",
+        "hands adding plain beads on both sides and measuring the bracelet around a wrist",
+        "hands tying a double knot in the elastic bracelet"
+      ],
+      "imagesEtapes": [
+        "assets/creations/bracelet-morse/etape-1.webp",
+        "assets/creations/bracelet-morse/etape-2.webp",
+        "assets/creations/bracelet-morse/etape-3.webp",
+        "assets/creations/bracelet-morse/etape-4.webp",
+        "assets/creations/bracelet-morse/etape-5.webp"
+      ]
+    },
+    {
+      "id": "coussin-sans-couture",
+      "image": "assets/creations/coussin-sans-couture/resultat.webp",
+      "titre": "Coussin noué sans couture",
+      "type": "Couture",
+      "duree": 40,
+      "attente": 0,
+      "difficulte": "Facile",
+      "materiel": [
+        "tissu polaire",
+        "règle",
+        "ciseaux",
+        "rembourrage"
+      ],
+      "cout": 1,
+      "occasions": [
+        "cadeau"
+      ],
+      "description": "Un coussin tout doux fait de franges nouées, sans aiguille ni fil.",
+      "etapes": [
+        "Superpose deux carrés de tissu polaire de 40 cm.",
+        "Découpe un carré de 8 cm dans chaque coin, à travers les deux épaisseurs.",
+        "Coupe des franges de 8 cm de long tout autour, tous les 2,5 cm.",
+        "Noue chaque frange du dessus avec celle du dessous, en double nœud, sur trois côtés.",
+        "Remplis de rembourrage, puis noue les franges du dernier côté."
+      ],
+      "securite": "Utilise des ciseaux à bouts ronds.",
+      "en": {
+        "titre": "No-sew knotted cushion",
+        "description": "A soft cushion made of knotted fringes, with no needle or thread.",
+        "etapes": [
+          "Stack two 40 cm squares of fleece fabric.",
+          "Cut an 8 cm square out of each corner, through both layers.",
+          "Cut 8 cm long fringes all around, every 2.5 cm.",
+          "Tie each top fringe to the one below it with a double knot, on three sides.",
+          "Fill with stuffing, then knot the fringes on the last side."
+        ],
+        "securite": "Use round-tip scissors."
+      },
+      "promptImage": "the same soft lavender and peach fleece knotted cushion with fringes all around, sitting on a bed",
+      "promptsEtapes": [
+        "hands smoothing two stacked squares of lavender and peach fleece fabric on the table",
+        "hands cutting a small square out of the corner of the stacked fleece with round-tip scissors",
+        "hands cutting fringes along the edge of the fleece",
+        "hands tying the top and bottom fleece fringes together in double knots",
+        "hands pushing stuffing into the open side of the knotted cushion"
+      ],
+      "imagesEtapes": [
+        "assets/creations/coussin-sans-couture/etape-1.webp",
+        "assets/creations/coussin-sans-couture/etape-2.webp",
+        "assets/creations/coussin-sans-couture/etape-3.webp",
+        "assets/creations/coussin-sans-couture/etape-4.webp",
+        "assets/creations/coussin-sans-couture/etape-5.webp"
+      ]
+    },
+    {
+      "id": "sachet-lavande",
+      "image": "assets/creations/sachet-lavande/resultat.webp",
+      "titre": "Sachet de lavande",
+      "type": "Couture",
+      "duree": 30,
+      "attente": 0,
+      "difficulte": "Facile",
+      "materiel": [
+        "tissu en coton",
+        "ciseaux",
+        "aiguille à bout rond",
+        "fil de coton",
+        "lavande séchée",
+        "ruban"
+      ],
+      "cout": 1,
+      "occasions": [
+        "cadeau"
+      ],
+      "description": "Un petit sachet parfumé à glisser dans un tiroir ou sous un oreiller.",
+      "etapes": [
+        "Découpe deux carrés de tissu de 12 cm.",
+        "Pose-les endroit contre endroit et couds trois côtés à points avant, à 1 cm du bord.",
+        "Retourne le sachet sur l’endroit en poussant bien les coins.",
+        "Remplis-le à moitié de lavande séchée.",
+        "Ferme le haut en le serrant avec un ruban noué en joli nœud."
+      ],
+      "securite": "Utilise des ciseaux à bouts ronds. Pique l’aiguille loin de tes doigts et range-la dans sa boîte après. La lavande ne se mange pas.",
+      "en": {
+        "titre": "Lavender sachet",
+        "description": "A little scented sachet to slip into a drawer or under a pillow.",
+        "etapes": [
+          "Cut two 12 cm squares of fabric.",
+          "Place them right sides together and running-stitch three sides, 1 cm from the edge.",
+          "Turn the sachet right side out, pushing out the corners.",
+          "Fill it halfway with dried lavender.",
+          "Close the top by gathering it with a ribbon tied in a pretty bow."
+        ],
+        "securite": "Use round-tip scissors. Point the needle away from your fingers and put it back in its box afterwards. Lavender is not for eating."
+      },
+      "promptImage": "the same small floral cotton lavender sachet tied with a lavender ribbon bow, resting on folded towels beside lavender sprigs",
+      "promptsEtapes": [
+        "hands cutting two squares of small floral cotton fabric with round-tip scissors",
+        "hands sewing around three sides of the stacked fabric squares with a blunt needle",
+        "hands turning the little fabric pouch right side out",
+        "hands spooning dried lavender buds into the pouch",
+        "hands tying a lavender ribbon bow around the top of the sachet"
+      ],
+      "imagesEtapes": [
+        "assets/creations/sachet-lavande/etape-1.webp",
+        "assets/creations/sachet-lavande/etape-2.webp",
+        "assets/creations/sachet-lavande/etape-3.webp",
+        "assets/creations/sachet-lavande/etape-4.webp",
+        "assets/creations/sachet-lavande/etape-5.webp"
+      ]
+    },
+    {
+      "id": "jardin-zen",
+      "image": "assets/creations/jardin-zen/resultat.webp",
+      "titre": "Mini jardin zen",
+      "type": "Déco",
+      "duree": 25,
+      "attente": 0,
+      "difficulte": "Très facile",
+      "materiel": [
+        "plateau",
+        "sable",
+        "galets",
+        "bâtonnets en bois",
+        "cure-dent",
+        "colle"
+      ],
+      "cout": 0,
+      "occasions": [],
+      "description": "Un petit jardin de sable où tracer des vagues pour se poser.",
+      "etapes": [
+        "Choisis un petit plateau ou un couvercle avec des bords.",
+        "Verse 2 cm de sable fin et lisse-le avec la main.",
+        "Fabrique un râteau : colle quatre cure-dents côte à côte au bout d’un bâtonnet, pointes vers le bas, et laisse sécher.",
+        "Pose trois galets et trace autour des lignes droites ou des vagues avec le râteau.",
+        "Lisse et change le dessin quand tu veux, pour te détendre."
+      ],
+      "securite": "Garde le sable loin des yeux. Lave-toi les mains après.",
+      "en": {
+        "titre": "Mini zen garden",
+        "description": "A little sand garden to draw waves in and unwind.",
+        "etapes": [
+          "Choose a small tray or a lid with edges.",
+          "Pour in 2 cm of fine sand and smooth it with your hand.",
+          "Make a rake: glue four toothpicks side by side at the end of a craft stick, points down, and let it dry.",
+          "Place three pebbles and draw straight lines or waves around them with the rake.",
+          "Smooth it and change the pattern whenever you like, to relax."
+        ],
+        "securite": "Keep sand away from your eyes. Wash your hands afterwards."
+      },
+      "promptImage": "the same small wooden tray zen garden with raked wave patterns around three smooth gray pebbles and a tiny rake beside it",
+      "promptsEtapes": [
+        "hands placing a small wooden tray with edges on the table",
+        "hands pouring fine pale sand into the tray and smoothing it",
+        "hands gluing four toothpicks side by side to the end of a wooden craft stick",
+        "hands placing three smooth pebbles in the sand and raking wavy lines around them",
+        "a hand smoothing part of the sand to draw a new pattern"
+      ],
+      "imagesEtapes": [
+        "assets/creations/jardin-zen/etape-1.webp",
+        "assets/creations/jardin-zen/etape-2.webp",
+        "assets/creations/jardin-zen/etape-3.webp",
+        "assets/creations/jardin-zen/etape-4.webp",
+        "assets/creations/jardin-zen/etape-5.webp"
+      ]
+    },
+    {
+      "id": "mini-gateaux-argile",
+      "image": "assets/creations/mini-gateaux-argile/resultat.webp",
+      "titre": "Mini pâtisseries en argile",
+      "type": "Modelage",
+      "duree": 40,
+      "attente": 1440,
+      "difficulte": "Facile",
+      "materiel": [
+        "argile autodurcissante",
+        "cure-dent",
+        "peinture acrylique",
+        "pinceau"
+      ],
+      "cout": 1,
+      "occasions": [
+        "cadeau"
+      ],
+      "description": "De petits gâteaux et macarons en argile, pour une dînette ou une étagère.",
+      "etapes": [
+        "Forme un petit cylindre d’argile de 2 cm pour le gâteau, et un disque plus fin pour la crème.",
+        "Ondule le bord du disque avec le cure-dent et pose-le sur le cylindre, comme un glaçage qui coule.",
+        "Roule une petite boule pour la cerise et de minuscules bâtonnets pour les vermicelles.",
+        "Fais aussi un macaron : deux petits disques et un boudin fin entre les deux.",
+        "Laisse sécher un jour, puis peins tes pâtisseries aux couleurs pastel."
+      ],
+      "securite": "Ces pâtisseries ne se mangent pas : garde-les loin des tout-petits. Lave-toi les mains après le modelage.",
+      "en": {
+        "titre": "Mini clay pastries",
+        "description": "Little clay cakes and macarons, for a play kitchen or a shelf.",
+        "etapes": [
+          "Shape a small 2 cm clay cylinder for the cake and a thinner disc for the frosting.",
+          "Make the edge of the disc wavy with the toothpick and lay it on the cylinder, like dripping frosting.",
+          "Roll a little ball for the cherry and tiny sticks for the sprinkles.",
+          "Make a macaron too: two small discs with a thin coil between them.",
+          "Let them dry for a day, then paint your pastries in pastel colors."
+        ],
+        "securite": "These pastries are not for eating: keep them away from little children. Wash your hands after modeling."
+      },
+      "promptImage": "the same tiny painted clay cupcakes and pastel macarons arranged on a small plate on a shelf",
+      "promptsEtapes": [
+        "hands shaping a small cylinder of white air-dry clay",
+        "hands laying a wavy clay frosting disc on top of the little cake",
+        "hands rolling a tiny ball of clay for the cherry",
+        "hands assembling a mini clay macaron from two discs and a thin coil",
+        "hands painting the dry mini pastries in pink, mint and lavender"
+      ],
+      "imagesEtapes": [
+        "assets/creations/mini-gateaux-argile/etape-1.webp",
+        "assets/creations/mini-gateaux-argile/etape-2.webp",
+        "assets/creations/mini-gateaux-argile/etape-3.webp",
+        "assets/creations/mini-gateaux-argile/etape-4.webp",
+        "assets/creations/mini-gateaux-argile/etape-5.webp"
+      ]
+    },
+    {
+      "id": "baton-de-pluie",
+      "image": "assets/creations/baton-de-pluie/resultat.webp",
+      "titre": "Bâton de pluie",
+      "type": "Déco",
+      "duree": 40,
+      "attente": 0,
+      "difficulte": "Facile",
+      "materiel": [
+        "rouleau en carton",
+        "carton",
+        "ruban adhésif",
+        "papier aluminium",
+        "riz",
+        "papier",
+        "feutres",
+        "ciseaux"
+      ],
+      "cout": 0,
+      "occasions": [
+        "à deux"
+      ],
+      "description": "Un instrument qui imite le bruit de la pluie quand on le retourne doucement.",
+      "etapes": [
+        "Prends un long rouleau en carton et ferme un bout avec un rond de carton scotché.",
+        "Froisse une longue bande de papier aluminium en boudin et tords-la en spirale, comme un ressort.",
+        "Glisse la spirale dans le rouleau : elle ralentira la chute des grains.",
+        "Verse deux poignées de riz, puis ferme l’autre bout avec un second rond de carton et beaucoup de ruban adhésif.",
+        "Habille le rouleau de papier décoré, puis retourne-le lentement pour écouter la pluie."
+      ],
+      "securite": "Utilise des ciseaux à bouts ronds. Vérifie que les deux bouts sont bien fermés avant de secouer.",
+      "en": {
+        "titre": "Rain stick",
+        "description": "An instrument that sounds like rain when you turn it over slowly.",
+        "etapes": [
+          "Take a long cardboard tube and close one end with a taped cardboard circle.",
+          "Scrunch a long strip of aluminum foil into a rope and twist it into a spiral, like a spring.",
+          "Slide the spiral into the tube: it will slow the falling grains.",
+          "Pour in two handfuls of rice, then close the other end with a second cardboard circle and lots of tape.",
+          "Cover the tube with decorated paper, then turn it over slowly to listen to the rain."
+        ],
+        "securite": "Use round-tip scissors. Check that both ends are firmly closed before shaking."
+      },
+      "promptImage": "the same decorated cardboard rain stick wrapped in pastel patterned paper, lying on the table beside a few grains of rice",
+      "promptsEtapes": [
+        "hands taping a cardboard circle over one end of a long cardboard tube",
+        "hands twisting a long rope of aluminum foil into a spiral",
+        "hands sliding the foil spiral into the cardboard tube",
+        "hands pouring rice into the tube from a small bowl",
+        "hands wrapping the tube in pastel patterned paper"
+      ],
+      "imagesEtapes": [
+        "assets/creations/baton-de-pluie/etape-1.webp",
+        "assets/creations/baton-de-pluie/etape-2.webp",
+        "assets/creations/baton-de-pluie/etape-3.webp",
+        "assets/creations/baton-de-pluie/etape-4.webp",
+        "assets/creations/baton-de-pluie/etape-5.webp"
+      ]
     }
   ],
   "calendrier": {
@@ -7780,67 +9953,67 @@ window.FABRIQUE_CONTENU = {
     "2027-04-28": "bracelet",
     "2027-04-29": "escargots-argile",
     "2027-04-30": "card",
-    "2027-05-01": "eventail-decore",
-    "2027-05-02": "box",
+    "2027-05-01": "aimants-animaux-perles",
+    "2027-05-02": "papillon-origami",
     "2027-05-03": "coupelle-argile",
-    "2027-05-04": "bracelet-bresilien",
+    "2027-05-04": "baleine-origami",
     "2027-05-05": "guirlande-fanions",
-    "2027-05-06": "boite-secrets",
-    "2027-05-07": "aimants-argile",
+    "2027-05-06": "pompons-papier-soie",
+    "2027-05-07": "attrape-soleil-vitrail",
     "2027-05-08": "collier-pates",
-    "2027-05-09": "lanterne-papier",
+    "2027-05-09": "chaine-personnages",
     "2027-05-10": "scoubidou",
-    "2027-05-11": "animal-argile",
-    "2027-05-12": "bracelet-tresse",
+    "2027-05-11": "invitation-cinema",
+    "2027-05-12": "main-3d",
     "2027-05-13": "papillons-accordeon",
-    "2027-05-14": "trousse-roulee",
+    "2027-05-14": "personnage-manga",
     "2027-05-15": "bracelet-prenom",
-    "2027-05-16": "cadre-carton",
-    "2027-05-17": "porte-cle-coeur",
+    "2027-05-16": "aquarelle-sel",
+    "2027-05-17": "tampons-pomme-de-terre",
     "2027-05-18": "bougeoir-etoile",
-    "2027-05-19": "perles-papier",
+    "2027-05-19": "briques-robot",
     "2027-05-20": "herbier-cadre",
-    "2027-05-21": "planeur-papier",
-    "2027-05-22": "barrette-fleurie",
-    "2027-05-23": "perles-argile",
+    "2027-05-21": "pantin-articule",
+    "2027-05-22": "empreinte-main-pate-sel",
+    "2027-05-23": "bilboquet",
     "2027-05-24": "bracelet-boutons",
-    "2027-05-25": "sac-decore",
-    "2027-05-26": "medaillons-pate-sel",
-    "2027-05-27": "coeur-origami",
+    "2027-05-25": "theatre-ombres",
+    "2027-05-26": "carnet-bons-pour",
+    "2027-05-27": "bouquet-tissu",
     "2027-05-28": "cocotte-papier",
-    "2027-05-29": "marque-page-monstre",
+    "2027-05-29": "carte-bouquet-3d",
     "2027-05-30": "tulipes-papier",
-    "2027-05-31": "carnet-cousu",
-    "2027-06-01": "enveloppes-pliees",
+    "2027-05-31": "fanzine",
+    "2027-06-01": "faux-instantanes",
     "2027-06-02": "mobile-nuages",
-    "2027-06-03": "mosaique-papier",
+    "2027-06-03": "bracelet-morse",
     "2027-06-04": "tableau-laine",
-    "2027-06-05": "galets-peints",
-    "2027-06-06": "tangram-carton",
+    "2027-06-05": "coussin-sans-couture",
+    "2027-06-06": "sachet-lavande",
     "2027-06-07": "bocal-lumineux",
-    "2027-06-08": "attrape-reves",
+    "2027-06-08": "jardin-zen",
     "2027-06-09": "monstres-pompons",
-    "2027-06-10": "pinces-decorees",
+    "2027-06-10": "mini-gateaux-argile",
     "2027-06-11": "pot-peint",
-    "2027-06-12": "pompon",
+    "2027-06-12": "trophee-papier-mache",
     "2027-06-13": "pocket",
     "2027-06-14": "clay",
     "2027-06-15": "bookmark",
-    "2027-06-16": "bracelet",
-    "2027-06-17": "flower",
-    "2027-06-18": "card",
-    "2027-06-19": "eventail-decore",
+    "2027-06-16": "porte-cles-cravate",
+    "2027-06-17": "marque-page-cravate",
+    "2027-06-18": "chemise-cravate-origami",
+    "2027-06-19": "pot-crayons-perso",
     "2027-06-20": "boite-secrets",
-    "2027-06-21": "box",
+    "2027-06-21": "baton-de-pluie",
     "2027-06-22": "coupelle-argile",
-    "2027-06-23": "bracelet-bresilien",
-    "2027-06-24": "guirlande-fanions",
+    "2027-06-23": "bateau-bouchons",
+    "2027-06-24": "ombres-jouets",
     "2027-06-25": "aimants-argile",
-    "2027-06-26": "collier-pates",
-    "2027-06-27": "lanterne-papier",
-    "2027-06-28": "scoubidou",
-    "2027-06-29": "animal-argile",
-    "2027-06-30": "bracelet-tresse",
+    "2027-06-26": "medaille-champion",
+    "2027-06-27": "trou-trompe-oeil-craie",
+    "2027-06-28": "coloriage-vacances",
+    "2027-06-29": "carte-merci-empreintes",
+    "2027-06-30": "bateau-origami",
     "2027-07-01": "papillons-accordeon",
     "2027-07-02": "trousse-roulee",
     "2027-07-03": "bracelet-prenom",

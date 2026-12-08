@@ -155,9 +155,73 @@ function roue(){
   return [page1,page(p2,pied(12,'start'))];
 }
 
+// ---------- Coloriage de vacances : la plage ----------
+function plage(){
+  let s='';
+  // Soleil et nuage
+  s+=`<circle cx="168" cy="40" r="13" stroke-width=".8"/>`+Array.from({length:12},(_,i)=>{const a=i*Math.PI/6;return `<path d="M${r2(168+17*Math.cos(a))},${r2(40+17*Math.sin(a))} L${r2(168+(i%2?21:24)*Math.cos(a))},${r2(40+(i%2?21:24)*Math.sin(a))}" stroke-width=".8"/>`}).join('');
+  const nuage=(x,y,k)=>{const c=[[0,0,8],[9,-5,10],[20,0,8]].map(([dx,dy,r])=>[x+dx*k,y+dy*k,r*k]);return c.map(([a,b,r])=>`<circle cx="${a}" cy="${b}" r="${r}" stroke-width="1.4" fill="#fff"/>`).join('')+c.map(([a,b,r])=>`<circle cx="${a}" cy="${b}" r="${r}" fill="#fff" stroke="none"/>`).join('')};
+  s+=nuage(34,40,1)+nuage(96,28,.7);
+  // Mouettes
+  for(const [x,y] of [[120,56],[132,62],[110,66]])s+=`<path d="M${x-4},${y} Q${x-2},${y-3} ${x},${y} Q${x+2},${y-3} ${x+4},${y}" stroke-width=".6"/>`;
+  // Mer : horizon, vagues
+  s+=`<path d="M10,96 L200,96" stroke-width=".7"/>`;
+  for(const [y,d] of [[118,0],[136,6],[152,2]]){let p=`M${12+d},${y}`;for(let x=12+d;x<186;x+=12)p+=` q3,-3 6,0 q3,3 6,0`;s+=`<path d="${p}" stroke-width=".55"/>`}
+  // Voilier sur l'horizon
+  s+=`<path d="M48,100 L92,100 L86,110 L54,110 Z" fill="#fff" stroke-width=".8"/><path d="M70,100 L70,64" stroke-width=".8"/><path d="M71,66 L71,97 L90,97 Z" fill="#fff" stroke-width=".7"/><path d="M69,70 L69,97 L54,97 Z" fill="#fff" stroke-width=".7"/><path d="M70,64 L78,67 L70,70" fill="#fff" stroke-width=".6"/>`;
+  // Rivage (le sable commence ici)
+  s+=`<path d="M10,166 C40,158 70,172 105,164 C140,156 170,170 200,162 L200,280 L10,280 Z" fill="#fff" stroke-width=".8"/>`;
+  // Parasol
+  s+=`<path d="M150,176 L150,240" stroke-width="2.2"/><path d="M150,176 L150,240" stroke="#fff" stroke-width="1"/>`;
+  const bords=[112,127,142,158,173,188];
+  let toile=`M112,186 C118,158 182,158 188,186`;for(let i=bords.length-1;i>0;i--){const a=bords[i],b=bords[i-1];toile+=` Q${(a+b)/2},180 ${b},186`}
+  s+=`<path d="${toile} Z" fill="#fff" stroke-width=".8"/>`+bords.slice(1,-1).map(x=>`<path d="M150,162 Q${150+(x-150)*.7},172 ${x},186" stroke-width=".6"/>`).join('')+`<circle cx="150" cy="161" r="2" fill="#fff" stroke-width=".6"/>`;
+  // Serviette rayée sous le parasol
+  s+=`<path d="M104,228 L176,225 L180,251 L108,254 Z" fill="#fff" stroke-width=".8"/>`+[1,2,3,4,5].map(i=>{const t=i/6;return `<path d="M${r2(104+72*t)},${r2(228-3*t)} L${r2(108+72*t)},${r2(254-3*t)}" stroke-width=".55"/>`}).join('');
+  // Paire de tongs
+  for(const x of [80,95])s+=`<path d="M${x},176 C${x+7},176 ${x+7},196 ${x+4},198 C${x+1},200 ${x-4},199 ${x-4},192 C${x-4},184 ${x-6},176 ${x},176 Z" fill="#fff" stroke-width=".7"/><path d="M${x-4},186 L${x+1},181 L${x+5},186" stroke-width=".7"/>`;
+  // Ballon de plage
+  s+=`<circle cx="120" cy="208" r="10" fill="#fff" stroke-width=".8"/><path d="M120,198 C113,202 113,214 120,218 M120,198 C127,202 127,214 120,218 M110,208 C115,205 125,205 130,208" stroke-width=".6"/>`;
+  // Château de sable
+  s+=`<path d="M22,256 L22,226 L28,226 L28,222 L34,222 L34,226 L40,226 L40,222 L46,222 L46,226 L52,226 L52,222 L58,222 L58,226 L64,226 L64,256 Z" fill="#fff" stroke-width=".8"/>`;
+  s+=`<path d="M16,256 L16,210 L22,210 L22,206 L27,206 L27,210 L32,210 L32,256 Z" fill="#fff" stroke-width=".8"/><path d="M54,256 L54,210 L59,210 L59,206 L64,206 L64,210 L70,210 L70,256 Z" fill="#fff" stroke-width=".8"/>`;
+  s+=`<path d="M24,206 L24,194 L31,197 L24,200 M62,206 L62,194 L69,197 L62,200" fill="#fff" stroke-width=".6"/><path d="M37,256 L37,244 C37,238 49,238 49,244 L49,256" fill="#fff" stroke-width=".7"/><circle cx="43" cy="234" r="2.4" stroke-width=".5"/>`;
+  // Seau et pelle
+  s+=`<path d="M78,238 L98,238 L95,258 L81,258 Z" fill="#fff" stroke-width=".8"/><path d="M79,240 C80,228 96,228 97,240" stroke-width=".6"/><path d="M78,244 L98,244" stroke-width=".5"/>`;
+  s+=`<path d="M100,226 L92,248" stroke-width="1.2"/><path d="M88,246 L96,250 L92,258 L85,254 Z" fill="#fff" stroke-width=".7"/>`;
+  // Cornet de glace planté dans le sable, deux boules
+  s+=`<path d="M184,259 L196,259 L190,277 Z" fill="#fff" stroke-width=".7"/><path d="M186,263 L194,263 M187,267 L193,267 M188,271 L192,271" stroke-width=".4"/><circle cx="190" cy="254" r="6" fill="#fff" stroke-width=".7"/><circle cx="190" cy="245" r="5" fill="#fff" stroke-width=".7"/>`;
+  // Étoile de mer, coquillage, crabe
+  const etoile=(x,y,r)=>{let p='';for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,rr=i%2?r*.45:r;p+=(i?' L':'M')+r2(x+rr*Math.cos(a))+','+r2(y+rr*Math.sin(a))}return `<path d="${p} Z" fill="#fff" stroke-width=".7"/>`};
+  s+=etoile(34,270,8)+`<circle cx="31" cy="268" r=".8" stroke-width=".4"/><circle cx="37" cy="268" r=".8" stroke-width=".4"/><circle cx="34" cy="273" r=".8" stroke-width=".4"/>`;
+  s+=`<path d="M62,276 C56,276 54,264 66,262 C78,264 76,276 70,276 Z" fill="#fff" stroke-width=".7"/><path d="M66,262 L64,276 M66,262 L68,276 M66,262 L60,275 M66,262 L72,275" stroke-width=".45"/>`;
+  s+=`<ellipse cx="128" cy="272" rx="10" ry="6" fill="#fff" stroke-width=".8"/><path d="M119,270 L112,264 L110,268 M119,270 L112,261 M137,270 L144,264 L146,268 M137,270 L144,261 M121,276 L116,279 M124,277 L121,280 M135,276 L140,279 M132,277 L135,280" stroke-width=".6"/><path d="M125,266 L124,261 M131,266 L132,261" stroke-width=".5"/><circle cx="124" cy="260" r="1.2" fill="#fff" stroke-width=".5"/><circle cx="132" cy="260" r="1.2" fill="#fff" stroke-width=".5"/>`;
+  return page(cadre()+s);
+}
+
+// ---------- Carnet de bons pour : coupons vierges ----------
+function coupons(){
+  const coeur=(x,y,k)=>`<path d="M${x},${y+3*k} C${x-5*k},${y-1*k} ${x-4*k},${y-6*k} ${x},${y-3*k} C${x+4*k},${y-6*k} ${x+5*k},${y-1*k} ${x},${y+3*k} Z" stroke-width=".6"/>`;
+  const etoile=(x,y,r)=>{let p='';for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,rr=i%2?r*.45:r;p+=(i?' L':'M')+r2(x+rr*Math.cos(a))+','+r2(y+rr*Math.sin(a))}return `<path d="${p} Z" stroke-width=".6"/>`};
+  const fleur=(x,y,r)=>Array.from({length:5},(_,i)=>{const a=i*2*Math.PI/5;return `<circle cx="${r2(x+r*Math.cos(a))}" cy="${r2(y+r*Math.sin(a))}" r="${r*.75}" stroke-width=".5"/>`}).join('')+`<circle cx="${x}" cy="${y}" r="${r*.6}" fill="#fff" stroke-width=".5"/>`;
+  const soleil=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" stroke-width=".6"/>`+Array.from({length:8},(_,i)=>{const a=i*Math.PI/4;return `<path d="M${r2(x+(r+1.2)*Math.cos(a))},${r2(y+(r+1.2)*Math.sin(a))} L${r2(x+(r+3)*Math.cos(a))},${r2(y+(r+3)*Math.sin(a))}" stroke-width=".6"/>`}).join('');
+  const motifs=[(x,y)=>coeur(x,y,1.6),(x,y)=>etoile(x,y,5),(x,y)=>fleur(x,y,2.6),(x,y)=>soleil(x,y,3)];
+  let s='';
+  for(let r=0;r<4;r++)for(let c=0;c<2;c++){const x=14+c*94,y=14+r*68,i=r*2+c,m=motifs[i%4];
+    s+=`<rect x="${x}" y="${y}" width="88" height="62" rx="5" stroke-width=".7" stroke-dasharray="2.2 1.6"/><rect x="${x+4}" y="${y+4}" width="80" height="54" rx="3.5" stroke-width=".55"/>`;
+    s+=m(x+13,y+14)+m(x+75,y+48);
+    // Grand rond pour un dessin, trois lignes pour écrire
+    s+=`<circle cx="${x+70}" cy="${y+18}" r="8" stroke-width=".5" stroke-dasharray="1 1.2"/>`;
+    for(let l=0;l<3;l++)s+=`<path d="M${x+10},${y+30+l*8} L${x+(l===2?60:78)},${y+30+l*8}" stroke-width=".35"/>`;
+  }
+  return page(s,pied(105));
+}
+
 module.exports={
   'coloriage-mandala':{titre:'Coloriage mandala',fichier:'coloriage.pdf',pages:()=>[mandala()]},
   'coloriage-numeros':{titre:'Coloriage par numéros, montgolfières',fichier:'coloriage.pdf',pages:()=>[numeros()]},
   'coloriage-printemps':{titre:'Coloriage du jardin de printemps',fichier:'coloriage.pdf',pages:()=>[printemps()]},
   'journee-escape-game':{titre:'Journée escape game, roue de chiffrement et cartes',fichier:'modele.pdf',pages:roue},
+  'coloriage-vacances':{titre:'Coloriage de vacances à la plage',fichier:'coloriage.pdf',pages:()=>[plage()]},
+  'carnet-bons-pour':{titre:'Carnet de bons pour, coupons à remplir',fichier:'modele.pdf',pages:()=>[coupons()]},
 };

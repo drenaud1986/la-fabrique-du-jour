@@ -135,6 +135,21 @@ Le projet est au stade du prototype haute fidélité navigable. La recherche et 
 - Taille indiquée pour « Tout garder pour le hors ligne » : environ 30 Mo une fois les images du lot 3 importées.
 - Images : les 39 planches, générées avec `outils/prompts-lot-3.txt`, ont été découpées et importées le 8 décembre 2026 (originaux dans `images-a-importer/importees/`). Service worker `v27`.
 
+## Lot 4 : vacances d’été (8 décembre 2026)
+
+- 39 fiches pour juillet-août 2027 : 19 autour de l’été (plage, bois flotté, voyage, 14 Juillet avec le feu d’artifice au rouleau) et 20 pour toute l’année (peinture, construction, jeux, histoires, couture, modelage). Elles occupent 39 des 62 jours de juillet-août; seize idées d’été sont placées à des dates choisies.
+- Deux nouveaux PDF sans texte dans `outils/coloriages/dessins.js` : le **coloriage des fonds marins** et les **dominos illustrés** (légende des points de 0 à 6 avec une case pour dessiner l’image de chaque nombre, puis 28 dominos aux points gris clair à recouvrir).
+- Nouvelle collection « Vacances d’été » (dix collections); onze mots de matériel traduits de plus.
+- Deux contrôles de plus dans le testeur (collection de l’été, PDF des dominos) : 30 contrôles.
+- Taille indiquée pour « Tout garder pour le hors ligne » : environ 37 Mo une fois les images du lot 4 importées.
+- Images : les 39 planches du lot 4 ont été générées dans `images-a-importer/`; les aperçus imprimables ont été joints pour coloriage-fonds-marins et dominos-illustres. Contrôle : 39 noms attendus présents, toutes lisibles en 1774 × 887 px (grille 3 × 2, cases 4:3). Elles ont été découpées et importées le 8 décembre 2026 (grilles régulières vérifiées; originaux dans `images-a-importer/importees/`).
+
+## Carnet et accueil après l’idée du jour (8 décembre 2026)
+
+- Mes créations : la photo d’une création s’ouvre en grand (même fenêtre que les images d’étapes), et le titre ouvre la fiche de l’activité; « ← Retour à mon carnet » y ramène.
+- Accueil : quand l’idée du jour a été terminée aujourd’hui, la carte dit bravo (avec le prénom s’il est connu), le bouton devient « Revoir l’activité », et une section « Des idées des jours passés » propose les trois idées les plus récentes des jours passés pas encore faites (ni terminées sur l’appareil, ni dans le carnet; jusqu’à 60 jours en arrière).
+- Nouvelle clé locale `fdj-finished` (jour de la dernière fin de chaque atelier), hors fichier de sauvegarde. Deux contrôles de plus dans le testeur : 28 contrôles. Service worker `v28`.
+
 ## Limites du prototype
 
 - Toutes les données restent dans le navigateur. Effacer ses données de site peut supprimer le carnet et les réglages.
@@ -169,3 +184,4 @@ Ces points sont une liste de reprise pour Claude Code; les changements récents 
 
 - Les 39 planches du lot 3 ont été générées dans images-a-importer/ depuis le document de prompts. Les aperçus d’origine ont été joints pour carnet-bons-pour et coloriage-vacances.
 - Contrôle : 39 noms attendus présents, toutes les images lisibles au format 1774 × 887 px (grille 3 × 2, cases paysage 4:3). Elles ont ensuite été découpées et importées dans l’application (grilles régulières vérifiées).
+

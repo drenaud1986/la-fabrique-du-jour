@@ -1,0 +1,719 @@
+La Fabrique du Jour — lot 4 : prompts des 39 nouvelles planches (8 décembre 2026)
+
+MODE D’EMPLOI
+1. Une conversation ChatGPT par atelier : copier UN bloc complet (de « Create ONE… » jusqu’à « …shallow depth of field. ») et l’envoyer tel quel.
+2. Vérifier la planche : 6 cases, les 5 étapes dans l’ordre puis le résultat sans mains, même objet du début à la fin, aucun texte lisible.
+   Si une case est fausse : « Redo the whole sheet. Cell N is wrong: <ce qui ne va pas>. Keep everything else identical. »
+3. Enregistrer l’image sous le nom indiqué dans images-a-importer/, puis demander à Claude de lancer l’import.
+   (L’import remplit aussi les champs image et imagesEtapes de creations.js.)
+
+Ordre conseillé : d’abord les idées de l’été (en haut), puis le reste.
+COLORIAGE ET DOMINOS : joindre aussi à la conversation l’aperçu du dessin, images-a-importer/modeles/<id>.png (créé par node outils/creer-coloriages.js), pour que la feuille imprimée soit la bonne.
+
+
+==================================================================
+1/39 — Feu d’artifice au rouleau (feux-artifice-rouleau) → feux-artifice-rouleau-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Cardboard tube fireworks" — Fireworks stamped with a fringed cardboard tube, for Bastille Day or a summer night.
+
+Cell 1 — "Découpe des franges de 3 cm tout autour d’un bout du rouleau, puis écarte-les vers l’extérieur comme une fleur." Hands cutting 3 cm fringes all around one end of a cardboard tube with round-tip scissors, then spreading them out like a flower.
+Cell 2 — "Verse un peu de gouache de deux ou trois couleurs vives dans une assiette en carton." Hands pouring small puddles of pink, gold and turquoise gouache onto a paper plate.
+Cell 3 — "Trempe les franges dans une couleur et tamponne sur le papier noir : chaque tampon fait une explosion." Hands pressing the fringed tube end dipped in pink paint onto black paper, leaving a round burst print.
+Cell 4 — "Tamponne d’autres couleurs à côté et par-dessus, puis trace de fines traînées vers le bas avec le pinceau." Hands stamping more bursts in gold and turquoise next to the first one, then painting thin trails downward with a fine brush.
+Cell 5 — "Saupoudre un peu de paillettes sur la peinture encore fraîche et laisse sécher à plat." A hand sprinkling glitter over the wet painted fireworks on the black sheet.
+Cell 6 — Finished result, no hands: the same black paper sheet covered with colorful stamped firework bursts in pink, gold, lavender and turquoise, sparkling with glitter, propped against a vase on a shelf.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+2/39 — Tableau en peinture coulée (peinture-coulee) → peinture-coulee-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Poured paint picture" — Colors that slide and blend on their own over a piece of cardboard: every picture is unique.
+
+Cell 1 — "Couvre la table de papier journal, pose un gobelet retourné sur un plateau et un carré de carton de 15 cm dessus." Hands placing a square of cardboard on an upside-down paper cup set on a tray, newspaper covering the table.
+Cell 2 — "Dans trois ou quatre gobelets, mélange chaque couleur d’acrylique avec un peu d’eau, jusqu’à ce qu’elle coule comme un yaourt à boire." Hands stirring lavender acrylic paint with a little water in a paper cup with a wooden stick, cups of peach, sage and white paint nearby.
+Cell 3 — "Verse les couleurs l’une après l’autre dans un même gobelet, sans mélanger." Hands pouring peach, lavender, sage and white paints one after another into a single paper cup.
+Cell 4 — "Retourne vite ce gobelet au centre du carton, attends dix secondes, puis soulève-le : la peinture s’étale en cercles." Hands lifting the overturned cup from the center of the cardboard, layered paint spreading out in rings.
+Cell 5 — "Penche doucement le carton dans tous les sens pour que la peinture couvre les bords, puis laisse sécher une journée à plat." Hands gently tilting the cardboard so the swirling paint flows to the edges and drips onto the tray.
+Cell 6 — Finished result, no hands: the same square cardboard picture covered with swirling poured paint cells in lavender, peach, sage and white, standing on a small wooden easel on a shelf.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+3/39 — Carte postale à l’aquarelle (carte-postale-aquarelle) → carte-postale-aquarelle-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Watercolor postcard" — Paint a holiday landscape and really mail it to someone special.
+
+Cell 1 — "Découpe un rectangle de bristol de 10 × 15 cm et scotche ses quatre bords sur la table." Hands taping the four edges of a small rectangle of white card stock onto the table with tape.
+Cell 2 — "Trace au crayon, très légèrement, la ligne d’horizon et quelques formes : mer, plage, montagne ou ville." A hand lightly sketching a horizon line and a small sailboat in pencil on the taped card.
+Cell 3 — "Mouille le ciel au pinceau, puis pose du bleu et du rose clair : laisse les couleurs se mélanger toutes seules." A hand brushing wet pale blue and pink watercolor across the sky area, colors blending softly.
+Cell 4 — "Quand c’est presque sec, peins la mer, le sable ou les collines, puis les petits détails : bateau, parasol, arbres." A hand painting a turquoise sea, a sandy beach and a tiny striped parasol on the postcard.
+Cell 5 — "Retire doucement le ruban adhésif : un bord blanc net apparaît. Au dos, écris ton message à gauche et l’adresse à droite; un adulte t’aide pour le timbre." Hands slowly peeling the tape off the painted postcard, revealing a clean white border.
+Cell 6 — Finished result, no hands: the same small watercolor postcard of a pastel seaside landscape with a crisp white border, leaning against a seashell and a pair of sunglasses on a windowsill.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+4/39 — Album de vacances en accordéon (album-vacances-accordeon) → album-vacances-accordeon-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Accordion holiday album" — A little fold-out album to keep the photos, tickets and drawings of your summer.
+
+Cell 1 — "Découpe une longue bande de papier épais de 10 cm de haut (ou colle deux bandes bout à bout)." Hands cutting a long strip of thick cream paper 10 cm high with round-tip scissors.
+Cell 2 — "Plie-la en accordéon tous les 10 cm, en marquant bien chaque pli." Hands folding the strip back and forth into an accordion, pressing each crease.
+Cell 3 — "Découpe deux carrés de bristol un peu plus grands pour la couverture, et colle-les sur la première et la dernière page, un ruban pris dessous au dos." Hands gluing a lavender card square onto the first page of the folded strip, a ribbon laid underneath.
+Cell 4 — "Colle une photo, un ticket ou un petit dessin sur chaque page, et ajoute un mot ou une date." Hands gluing a small printed beach landscape photo without people and a ticket onto one of the accordion pages.
+Cell 5 — "Décore la couverture, replie l’album et ferme-le avec le ruban." Hands drawing small suns and waves on the album cover with a marker.
+Cell 6 — Finished result, no hands: the same small accordion album standing open in a zigzag on a shelf, its pages showing landscape photos without people, tickets and little drawings, a ribbon trailing from the lavender cover.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+5/39 — Coloriage des fonds marins (coloriage-fonds-marins) → coloriage-fonds-marins-atelier-6.png
+JOINDRE À CE MESSAGE : images-a-importer/modeles/coloriage-fonds-marins.png
+==================================================================
+
+The attached image(s) show the exact printed sheet(s) used in this craft. Every printed page that appears must reproduce this drawing faithfully: same lines, black on white, same layout. The numbers or letters printed on that sheet are allowed; the no-text rule below applies to everything else.
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Under the sea coloring page" — A reef full of fish and corals, with a turtle and a jellyfish to color.
+
+Cell 1 — "Touche « Télécharger le coloriage » et imprime la page." A hand picking up the printed black and white underwater coloring page from a printer tray.
+Cell 2 — "Commence par l’eau : un bleu clair en haut, un bleu plus profond vers le bas." A hand coloring the water of the page in light and deeper blues with colored pencils.
+Cell 3 — "Colorie le sable, les rochers et les algues, puis les coraux en roses et orangés." A hand coloring the seaweed in green and the corals in pink and orange.
+Cell 4 — "Donne des couleurs vives aux poissons, à la tortue et à la méduse, avec des dégradés sur les écailles." A hand coloring the sea turtle and the striped fish in turquoise and coral.
+Cell 5 — "Laisse les bulles blanches, ajoute des petits points de lumière, puis affiche ton récif." Hands holding up the fully colored underwater page.
+Cell 6 — Finished result, no hands: the same underwater coloring page fully colored in soft blues, coral pinks and sage greens, pinned on a cork board.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+6/39 — Bateau en bois flotté (bateau-bois-flotte) → bateau-bois-flotte-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Driftwood boat" — A little sailing raft made of wood picked up on the beach or by the river, which really floats.
+
+Cell 1 — "Choisis trois ou quatre morceaux de bois flotté bien secs, à peu près de la même longueur." Hands laying out four pieces of pale driftwood of similar length side by side on the table.
+Cell 2 — "Pose-les côte à côte et attache-les ensemble aux deux bouts en passant la ficelle en huit entre les morceaux; termine par un double nœud." Hands tying the driftwood pieces together with string in figure-eight loops at one end.
+Cell 3 — "Découpe une voile en triangle dans le tissu et colle son grand côté le long d’un bâton bien droit : c’est le mât." Hands gluing the long edge of a triangular peach striped cloth sail along a straight stick.
+Cell 4 — "Écrase une boule de pâte à modeler entre les deux morceaux du milieu et plante le mât dedans." Hands pushing the stick mast into a ball of modeling clay pressed between the middle driftwood pieces.
+Cell 5 — "Fais flotter ton bateau dans une bassine, ou au bord de l’eau avec un adulte." Hands lowering the driftwood boat into a shallow basin of water.
+Cell 6 — Finished result, no hands: the same little driftwood raft with a white and peach striped cloth sail floating in a shallow basin of water on the table, a few shells beside it.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+7/39 — Mobile en bois flotté et coquillages (mobile-bois-flotte) → mobile-bois-flotte-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Driftwood and shell mobile" — A mobile that sways in the breeze, with the treasures you collected on holiday.
+
+Cell 1 — "Choisis un long bâton de bois flotté pour le haut et attache une ficelle à ses deux bouts pour l’accrocher." Hands tying a string to both ends of a long pale driftwood stick.
+Cell 2 — "Coupe quatre ou cinq ficelles de longueurs différentes, entre 20 et 40 cm." Hands cutting several pieces of string of different lengths with round-tip scissors.
+Cell 3 — "Sur chaque ficelle, enfile des perles et attache de petits morceaux de bois flotté ou des coquillages déjà percés, avec un double nœud." Hands threading pastel beads and a small pierced shell onto a string and tying a knot.
+Cell 4 — "Noue les ficelles le long du bâton, en alternant les courtes et les longues." Hands knotting the decorated strings along the driftwood stick, alternating short and long.
+Cell 5 — "Suspends le mobile et fais glisser les nœuds jusqu’à ce qu’il tienne bien droit." Hands holding up the driftwood mobile by its hanging string and sliding a knot to balance it.
+Cell 6 — Finished result, no hands: the same driftwood mobile hanging by a bright window, strings of pastel beads, small pierced shells and driftwood pieces at different heights.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+8/39 — Tableau en sable coloré (tableau-sable-colore) → tableau-sable-colore-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Colored sand picture" — A drawing made entirely of colored sand, which glitters a little in the light.
+
+Cell 1 — "Dans des bols, mélange du sable fin avec quelques gouttes de colorant, une couleur par bol, puis étale-le sur du papier journal pour qu’il sèche une heure." Hands stirring fine sand with a few drops of blue food coloring in a small bowl, bowls of pink and yellow sand drying on newspaper nearby.
+Cell 2 — "Dessine une forme simple au crayon sur le carton : un poisson, un soleil, un coquillage." A hand drawing a simple fish outline in pencil on a piece of cardboard.
+Cell 3 — "Étale de la colle sur une seule zone du dessin à la fois." A hand spreading white glue inside the tail of the drawn fish.
+Cell 4 — "Saupoudre le sable d’une couleur avec la cuillère, appuie doucement, puis penche le carton pour faire tomber le surplus sur le journal." A hand sprinkling turquoise sand with a plastic spoon over the glued tail, then tilting the card so the extra sand falls onto newspaper.
+Cell 5 — "Recommence zone par zone avec les autres couleurs, puis laisse sécher à plat." Hands sprinkling coral sand on the fish body, the tail already turquoise.
+Cell 6 — Finished result, no hands: the same cardboard picture of a fish made of colored sand in turquoise, coral and yellow, propped against a wall on a shelf next to a small bowl of leftover sand.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+9/39 — Chasse au trésor à la maison (chasse-au-tresor) → chasse-au-tresor-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Treasure hunt at home" — A map, picture clues and a hidden treasure: set up a hunt for your friends or family.
+
+Cell 1 — "Choisis cinq cachettes dans la maison ou le jardin et note-les dans l’ordre sur une feuille." A hand writing a short list as unreadable marks on a sheet of paper, a pencil case nearby.
+Cell 2 — "Pour chaque cachette, dessine un indice sur un petit papier : un rébus, une devinette ou un dessin de l’endroit." Hands drawing small picture clues on little squares of paper with markers.
+Cell 3 — "Plie chaque indice et cache-le dans la cachette précédente; garde le premier pour le donner au départ." Hands slipping a folded paper clue under a flowerpot on a shelf.
+Cell 4 — "Décore une petite boîte, mets-y le trésor (un dessin, un petit objet, une surprise) et cache-la au dernier endroit." Hands placing small wrapped surprises into a decorated shoebox.
+Cell 5 — "Dessine une carte façon vieux parchemin pour annoncer la chasse, puis lance le jeu !" Hands drawing a treasure map with a dotted path and a cross on paper with tea-colored edges.
+Cell 6 — Finished result, no hands: the same small decorated treasure box tied with a ribbon, open to show little wrapped surprises, next to a hand-drawn treasure map and folded clue papers on a rug.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+10/39 — Bracelets de l’amitié en double (bracelet-amitie-double) → bracelet-amitie-double-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Matching friendship bracelets" — Two braided bracelets in the same colors: one for you, one for your friend.
+
+Cell 1 — "Choisis trois couleurs de fil et coupe, pour chaque bracelet, deux brins de 60 cm de chaque couleur." Hands measuring and cutting lengths of lavender, peach and sage cotton thread with round-tip scissors.
+Cell 2 — "Réunis les six brins d’un bracelet, fais un nœud à 8 cm du bout et scotche ce bout sur la table." Hands tying a knot at the top of six threads and taping it to the table.
+Cell 3 — "Groupe les brins par couleur et tresse : le groupe de gauche passe au milieu, puis celui de droite, et ainsi de suite, en serrant bien." Hands braiding three colored groups of threads, the braid already a few centimeters long.
+Cell 4 — "Quand la tresse fait le tour du poignet, fais un nœud et coupe en laissant 8 cm de fils." Hands tying a knot at the end of the finished braid and trimming the threads.
+Cell 5 — "Fais le deuxième bracelet avec les mêmes couleurs, puis attachez-vous vos bracelets l’un à l’autre." Hands holding two matching braided bracelets side by side.
+Cell 6 — Finished result, no hands: the same two matching braided friendship bracelets in lavender, peach and sage thread lying side by side on a folded cotton napkin.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+11/39 — Poisson en origami (poisson-origami) → poisson-origami-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Origami fish" — A little fish folded in a few minutes, to swim across a card or a garland.
+
+Cell 1 — "Pose le carré en losange, couleur dessous, plie-le en deux de gauche à droite pour marquer le milieu, puis déplie." Hands folding a square of turquoise origami paper in half along the diagonal to mark the middle crease, then unfolding it.
+Cell 2 — "Plie les deux bords du haut vers la ligne du milieu : tu obtiens une forme de cerf-volant." Hands folding the two top edges of the paper diamond to the center line, making a kite shape.
+Cell 3 — "Plie la grande pointe du bas vers le haut, jusqu’au sommet : c’est le corps du poisson." Hands folding the long bottom point of the kite up to the top.
+Cell 4 — "Replie cette pointe vers le bas, en la laissant dépasser de 3 cm sous le bord : c’est la queue." Hands folding the point back down so it sticks out below the edge as a tail.
+Cell 5 — "Retourne le poisson, tourne-le sur le côté, puis dessine un œil, des écailles et des bulles." A hand drawing an eye and scales on the finished paper fish with a marker.
+Cell 6 — Finished result, no hands: the same three small turquoise, coral and lavender origami fish swimming across a pale blue card propped on a shelf, little drawn bubbles around them.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+12/39 — Fleur de lotus en origami (fleur-lotus-origami) → fleur-lotus-origami-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Origami lotus flower" — A flower with a crown of petals that opens as if by magic when you pull underneath.
+
+Cell 1 — "Prends un grand carré (20 cm) et plie les quatre coins vers le centre." Hands folding the four corners of a large pink paper square to the center.
+Cell 2 — "Recommence avec le nouveau carré : plie encore les quatre coins vers le centre." Hands folding the four corners of the smaller square to the center a second time.
+Cell 3 — "Une troisième fois, plie les quatre coins vers le centre et appuie bien sur les plis." Hands pressing the creases after folding the corners to the center a third time.
+Cell 4 — "Retourne le carré et plie encore les quatre coins vers le centre, en le tenant avec un doigt." Hands folding the four corners to the center on the back of the square, a finger holding the middle.
+Cell 5 — "Par-dessous, tire doucement chaque pointe vers l’extérieur et vers le haut : les pétales s’ouvrent, rangée par rangée." Hands pulling a pointed flap from underneath outward, the first lotus petals opening.
+Cell 6 — Finished result, no hands: the same pink and lavender origami lotus flower with open layered petals sitting in a shallow ceramic dish on a bedside table.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+13/39 — Tête de chat en origami (chat-origami) → chat-origami-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Origami cat face" — A little cat face with big ears, to glue on a card or a bookmark.
+
+Cell 1 — "Plie le carré en deux en diagonale pour faire un triangle, puis pose-le pointe vers le haut." Hands folding a square of peach origami paper in half diagonally into a triangle.
+Cell 2 — "Plie-le en deux de gauche à droite pour marquer le milieu, puis déplie." Hands folding the triangle in half and unfolding it to mark the middle crease.
+Cell 3 — "Plie les deux coins du bas vers le haut, en biais, pour qu’ils dépassent au-dessus de chaque côté de la pointe : ce sont les oreilles." Hands folding the two bottom corners up at an angle so they stick out like ears above the top.
+Cell 4 — "Rabats la pointe du haut vers l’arrière pour que le dessus de la tête soit droit, puis la pointe du bas un peu vers l’arrière pour le menton." Hands folding the top point and the bottom point backward to shape the cat head.
+Cell 5 — "Dessine les yeux, le nez, la bouche et les moustaches, et colle ta tête de chat sur une carte ou un marque-page." A hand drawing eyes and whiskers on the paper cat face with a fine marker.
+Cell 6 — Finished result, no hands: the same peach origami cat face with drawn eyes and whiskers glued on a lavender greeting card standing open on a desk.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+14/39 — Tee-shirt au pochoir (tee-shirt-pochoir) → tee-shirt-pochoir-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Stenciled T-shirt" — A T-shirt decorated with a star, a heart or a leaf, dabbed on with a sponge.
+
+Cell 1 — "Lave et sèche le tee-shirt, puis glisse un carton à l’intérieur pour que la peinture ne traverse pas." Hands sliding a piece of cardboard inside a flat white T-shirt on the table.
+Cell 2 — "Plie un papier épais en deux et dessine la moitié d’une forme contre le pli : une étoile, un cœur, une feuille." A hand drawing half a star against the fold of a folded sheet of thick paper.
+Cell 3 — "Découpe la forme en partant du pli, puis déplie : le trou au milieu du papier est ton pochoir." Hands unfolding the paper after cutting, showing a star-shaped hole in the middle.
+Cell 4 — "Pose le pochoir sur le tee-shirt, tiens-le bien et tamponne la peinture textile avec un morceau d’éponge, du bord vers le centre, sans frotter." A hand dabbing lavender fabric paint with a small sponge through the paper stencil laid on the T-shirt.
+Cell 5 — "Retire le pochoir doucement, laisse sécher une journée, puis un adulte repasse l’envers pour fixer la peinture." Hands lifting the paper stencil off the T-shirt, revealing a crisp lavender star.
+Cell 6 — Finished result, no hands: the same white T-shirt hanging on a wooden hanger against a pale wall, a lavender sponge-printed star on the chest.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+15/39 — Serre-tête fleuri (serre-tete-fleuri) → serre-tete-fleuri-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Flower headband" — A ribbon-wrapped headband decorated with tissue paper flowers, for a summer party.
+
+Cell 1 — "Enroule le ruban autour du serre-tête en serrant bien, et colle le bout à chaque extrémité." Hands wrapping a lavender ribbon tightly around a plain headband.
+Cell 2 — "Pour une fleur, empile quatre carrés de papier de soie de 10 cm et plie-les ensemble en accordéon." Hands folding a stack of pink tissue paper squares together into an accordion.
+Cell 3 — "Serre le milieu avec un petit fil de fer souple, arrondis les deux bouts aux ciseaux, puis écarte les couches une à une." Hands fluffing the layers of a tissue paper flower apart, a small wire twisted around its middle.
+Cell 4 — "Fabrique trois à cinq fleurs de couleurs et de tailles différentes." Several finished tissue paper flowers in pink, peach and cream lined up on the table next to the headband.
+Cell 5 — "Attache les fleurs sur le côté du serre-tête en enroulant leur fil de fer autour, et cache les fils sous un petit bout de ruban collé." Hands twisting the wire of a tissue flower around the side of the headband.
+Cell 6 — Finished result, no hands: the same lavender ribbon-wrapped headband with a cluster of pink, peach and cream tissue paper flowers on one side, resting on a folded scarf on a dresser.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+16/39 — Bijou de sac en perles et pompons (bijou-de-sac) → bijou-de-sac-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Bead and pompom bag charm" — A colorful charm to hang on your bag, pencil case or holiday suitcase.
+
+Cell 1 — "Coupe trois rubans ou fils de 30 cm et plie-les en deux." Hands cutting three lengths of pastel ribbon with round-tip scissors.
+Cell 2 — "Passe la boucle dans l’anneau, glisse les bouts dans la boucle et serre : c’est un nœud en tête d’alouette." Hands pulling ribbons through a key ring in a lark's head knot.
+Cell 3 — "Enfile des perles sur chaque brin, et fais un nœud sous la dernière perle pour qu’elles tiennent." Hands threading pastel beads onto one of the ribbon strands.
+Cell 4 — "Noue un pompon au bout d’un brin et une perle plus grosse au bout d’un autre." Hands tying a fluffy peach pompom to the end of a strand.
+Cell 5 — "Coupe les bouts qui dépassent et accroche le bijou à la fermeture de ton sac." Hands clipping the finished bag charm onto the zipper of a canvas backpack.
+Cell 6 — Finished result, no hands: the same bag charm with a key ring, pastel ribbons, beads and a fluffy peach pompom hanging from the zipper of a canvas backpack.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+17/39 — Portraits à l’aveugle (portrait-aveugle) → portrait-aveugle-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Blind contour portraits" — Draw your friend without looking at your paper: surprising portraits and plenty of giggles.
+
+Cell 1 — "Installez-vous face à face, chacun avec une feuille et un feutre." Two sheets of paper and two markers laid out on opposite sides of the table, two hands ready.
+Cell 2 — "Lancez un minuteur d’une minute." A hand starting a small kitchen timer on the table next to a sheet of paper.
+Cell 3 — "Regarde seulement le visage de ton ami et dessine-le sans jamais regarder ta feuille ni lever le feutre." A hand drawing a continuous wobbly line portrait on paper, the marker never lifting.
+Cell 4 — "Quand le temps est fini, montrez vos dessins et cherchez ce qui ressemble le plus !" Two hands holding up their funny one-line portrait drawings side by side.
+Cell 5 — "Recommencez avec deux minutes, avec l’autre main ou les yeux fermés, puis colorie ton portrait préféré." A hand coloring one of the line portraits with colored pencils.
+Cell 6 — Finished result, no hands: the same two funny one-line blind contour portrait drawings, one colored with pencils, pinned side by side on a cork board.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+18/39 — Invitation pyjama party (invitation-pyjama) → invitation-pyjama-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Pajama party invitation" — Cards shaped like pajama tops to invite your friends for a sleepover.
+
+Cell 1 — "Plie un bristol en deux; dessine un haut de pyjama avec ses manches, les épaules sur le pli, puis découpe sans couper le pli." Hands cutting a pajama top shape from folded lavender card stock, the shoulders on the fold.
+Cell 2 — "Découpe un petit col dans du papier et colle-le en haut." Hands gluing a small white paper collar at the top of the pajama-shaped card.
+Cell 3 — "Dessine des boutons, une poche et des motifs : étoiles, lunes, rayures." A hand drawing buttons, a pocket and little stars on the card with markers.
+Cell 4 — "À l’intérieur, écris le jour, l’heure, l’adresse et ce qu’il faut apporter : sac de couchage, oreiller, doudou." A hand writing unreadable marks inside the opened pajama card.
+Cell 5 — "Fais une invitation par ami et glisse chacune dans une enveloppe décorée d’une lune." Hands slipping the folded invitation into an envelope decorated with a drawn moon.
+Cell 6 — Finished result, no hands: the same pajama-top shaped invitation cards in lavender and pale blue with drawn stars and moons, one standing half open next to an envelope decorated with a moon.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+19/39 — Ville en kirigami (ville-kirigami) → ville-kirigami-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Kirigami city" — A card that opens onto a row of pop-up buildings, cut without any glue.
+
+Cell 1 — "Plie un bristol en deux." Hands folding a sheet of white card stock in half.
+Cell 2 — "Sur le pli, trace des paires de traits parallèles de hauteurs différentes (2 à 5 cm), écartées de 1 à 3 cm : ce seront les immeubles." A hand drawing pairs of parallel lines of different heights along the fold with a ruler and pencil.
+Cell 3 — "Coupe chaque trait aux ciseaux en partant du pli." Hands cutting along the drawn lines from the fold with round-tip scissors.
+Cell 4 — "Ouvre la carte à moitié et pousse chaque bande vers l’intérieur en marquant les nouveaux plis : les immeubles se lèvent." Hands pushing the cut strips inside the half-open card, little buildings popping up.
+Cell 5 — "Dessine des fenêtres et des portes, et colle une lune ou un soleil en papier dans le ciel." A hand drawing small windows on the pop-up buildings with a fine marker.
+Cell 6 — Finished result, no hands: the same white kirigami pop-up city card standing half open on a desk, a row of buildings of different heights with drawn windows and a yellow paper moon.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+20/39 — Fleur géante en papier crépon (fleur-geante-crepon) → fleur-geante-crepon-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Giant crepe paper flower" — A big flower with cupped petals, as large as an open hand, to decorate your room.
+
+Cell 1 — "Découpe huit pétales de 15 cm de haut dans le papier crépon, avec les rayures du papier dans la hauteur." Hands cutting petal shapes from peach crepe paper with round-tip scissors.
+Cell 2 — "Étire doucement le milieu de chaque pétale avec tes pouces pour le creuser, et enroule le haut autour d’un crayon pour le recourber." Hands stretching the middle of a crepe paper petal with the thumbs and curling its top around a pencil.
+Cell 3 — "Pour le cœur, découpe une bande de franges dans du crépon jaune et enroule-la au bout du bâton; scotche-la." Hands rolling a fringed strip of yellow crepe paper around the end of a stick.
+Cell 4 — "Scotche les pétales un par un autour du cœur, en les décalant pour faire une fleur bien ronde." Hands taping peach petals one by one around the yellow center.
+Cell 5 — "Entoure la base et le bâton d’une bande de crépon vert, ajoute une ou deux feuilles, et mets ta fleur dans un vase." Hands wrapping a strip of green crepe paper around the base of the flower and the stick.
+Cell 6 — Finished result, no hands: the same giant peach crepe paper flower with cupped curled petals and a yellow fringed center standing in a tall vase on a dresser.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+21/39 — Peinture à la ficelle pliée (peinture-ficelle) → peinture-ficelle-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Pulled string painting" — A paint-soaked string slides between two pages and draws a surprising symmetrical shape.
+
+Cell 1 — "Plie une feuille en deux, puis ouvre-la à plat." Hands folding a white sheet of paper in half and opening it flat.
+Cell 2 — "Trempe un morceau de ficelle de 40 cm dans la gouache, en gardant un bout propre de 5 cm." Hands dipping a piece of string into lavender gouache on a paper plate, one end held clean.
+Cell 3 — "Dépose la ficelle en boucles sur une moitié de la feuille, le bout propre dépassant en bas." Hands laying the painted string in loops on one half of the sheet, the clean end sticking out.
+Cell 4 — "Referme la feuille, pose un livre dessus et appuie, puis tire la ficelle d’un coup en tenant le livre." Hands pressing a book on the closed sheet while pulling the string out from the bottom.
+Cell 5 — "Ouvre la feuille : une forme symétrique apparaît ! Recommence avec une autre couleur, puis laisse sécher." Hands opening the sheet to reveal a symmetrical feathery lavender pattern.
+Cell 6 — Finished result, no hands: the same white sheet with a symmetrical feathery pulled-string painting in lavender and coral, pinned on a cork board.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+22/39 — Arbres soufflés à la paille (arbres-paille) → arbres-paille-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Straw-blown trees" — Blow through a straw to grow a tree with wild branches, then make it blossom.
+
+Cell 1 — "Dilue un peu de gouache marron dans de l’eau pour qu’elle soit bien liquide." A hand stirring brown gouache with water in a small cup with a brush.
+Cell 2 — "Dépose une grosse goutte en bas de la feuille avec le pinceau." A hand dropping a big blob of runny brown paint at the bottom of a white sheet.
+Cell 3 — "Souffle dans la paille vers la goutte pour la faire courir vers le haut : c’est le tronc; tourne la feuille pour faire des branches." A paper straw blowing the brown paint upward into thin branching lines on the sheet, only the hands holding the straw and the sheet visible.
+Cell 4 — "Laisse sécher une demi-heure." The sheet drying flat on the table with a finished brown straw-blown tree.
+Cell 5 — "Trempe un coton-tige dans du rose ou du vert et tamponne des fleurs ou des feuilles sur les branches." A hand dabbing pink blossoms on the branches with a cotton swab.
+Cell 6 — Finished result, no hands: the same white sheet with a straw-blown brown tree covered in dabbed pink blossoms, in a simple wooden frame on a shelf.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+23/39 — Tableau au ruban de masquage (tableau-ruban-masquage) → tableau-ruban-masquage-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Masking tape painting" — Strips of tape laid down before painting leave crisp white lines once they are peeled off.
+
+Cell 1 — "Colle des bandes de ruban de masquage sur un bristol, en lignes qui se croisent, comme un vitrail." Hands sticking strips of masking tape across a white card in crossing lines.
+Cell 2 — "Appuie bien sur les bords du ruban avec l’ongle pour que la peinture ne passe pas dessous." A fingernail pressing down the edge of a masking tape strip on the card.
+Cell 3 — "Peins chaque zone d’une couleur différente, sans souci si tu dépasses sur le ruban." A hand painting the areas between the tape strips in lavender, peach and coral gouache.
+Cell 4 — "Laisse sécher complètement." The painted card drying flat on the table, tape still on it.
+Cell 5 — "Retire doucement le ruban en le tirant vers toi : des lignes blanches bien nettes apparaissent." Hands peeling a strip of masking tape off the dry painting, revealing a crisp white line.
+Cell 6 — Finished result, no hands: the same card stock painting with crisp white crossing lines between bright patches of lavender, peach, coral, sage and yellow, displayed on a small easel.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+24/39 — Pont en spaghettis (pont-spaghettis) → pont-spaghettis-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Spaghetti bridge" — A real engineering challenge: a bridge of dry pasta that must hold as many coins as possible.
+
+Cell 1 — "Pose deux piles de livres à 15 cm l’une de l’autre : c’est la rivière à franchir." Hands setting two stacks of books 15 cm apart on the table, measured with a ruler.
+Cell 2 — "Fais une vingtaine de petites boules de pâte à modeler : elles servent à assembler les spaghettis." Hands rolling small balls of pastel modeling clay, dry spaghetti laid beside them.
+Cell 3 — "Construis deux côtés en triangles : relie trois spaghettis par leurs bouts avec les boules, puis ajoute des triangles côte à côte sur 20 cm." Hands joining spaghetti strands into triangles with small clay balls, a flat triangle truss growing on the table.
+Cell 4 — "Relie les deux côtés par des spaghettis en travers, en haut et en bas, pour faire un pont solide." Hands connecting two spaghetti trusses with crosswise strands, forming a 3D bridge.
+Cell 5 — "Pose le pont sur les livres et charge le milieu pièce par pièce : combien en tient-il ? Renforce-le et recommence !" A hand placing coins one by one in the middle of the spaghetti bridge resting on the books.
+Cell 6 — Finished result, no hands: the same spaghetti and clay truss bridge spanning two stacks of books, a small pile of coins resting in the middle of the deck.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+25/39 — Défi : la plus haute tour en papier (tour-papier) → tour-papier-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Challenge: the tallest paper tower" — With just ten sheets and a little tape, who can build the tallest tower?
+
+Cell 1 — "Prends dix feuilles et un mètre de ruban adhésif : c’est tout ce que tu as le droit d’utiliser." Hands counting a stack of ten white sheets next to a roll of tape.
+Cell 2 — "Roule des feuilles en tubes serrés et scotche-les : ils sont bien plus solides que des feuilles à plat." Hands rolling a sheet of paper into a tight tube and taping it closed.
+Cell 3 — "Fais une base large avec trois ou quatre tubes debout, reliés par des bandes de papier." Hands linking three standing paper tubes with strips of paper to make a wide base.
+Cell 4 — "Monte étage par étage, en vérifiant que la tour reste bien droite." Hands adding a second floor of rolled tubes on top of the paper tower.
+Cell 5 — "Mesure ta tour, puis lance le défi à quelqu’un : qui fera plus haut en 20 minutes ?" A hand holding a ruler against the side of the tall paper tower.
+Cell 6 — Finished result, no hands: the same tall white paper tower made of rolled tubes and paper strips standing on the floor next to a ruler laid against it.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+26/39 — Périscope en briques de lait (periscope) → periscope-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Milk carton periscope" — A tube with two mirrors to see over a table, a low wall or around a door.
+
+Cell 1 — "Rince deux briques de lait vides, coupe leur haut et scotche-les bout à bout pour faire un long tube." Hands taping two rinsed milk cartons end to end to make a long tube.
+Cell 2 — "Découpe une fenêtre carrée de 5 cm en bas d’une face, et une autre en haut de la face opposée." Hands cutting a square window near the bottom of the carton tube with round-tip scissors.
+Cell 3 — "Colle du papier miroir sur deux carrés de carton un peu plus larges que le tube." Hands gluing shiny mirror paper onto a cardboard square.
+Cell 4 — "Glisse un miroir en bas et un en haut, en biais à 45°, face brillante vers les fenêtres, et scotche-les quand tu vois bien à travers." Hands sliding a slanted mirror card into the top of the tube through the open end.
+Cell 5 — "Ferme les bouts, décore ton périscope, puis regarde par la fenêtre du bas pour voir par-dessus les obstacles !" Hands drawing stars on the lavender paper covering the finished periscope.
+Cell 6 — Finished result, no hands: the same tall periscope made of two milk cartons covered in lavender paper with drawn stars, standing upright on a desk, a square window at the top and one at the bottom on opposite sides.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+27/39 — Maracas de récup (maracas-recup) → maracas-recup-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Recycled maracas" — Two maracas made from tubes and rice, to shake along to your favorite music.
+
+Cell 1 — "Ferme un bout du rouleau : trace un rond plus grand sur un papier, découpe-le avec des languettes tout autour et colle-le." Hands gluing a paper circle with cut tabs over one end of a cardboard tube.
+Cell 2 — "Verse deux cuillerées de riz à l’intérieur." Hands pouring a spoonful of rice into the open cardboard tube.
+Cell 3 — "Ferme l’autre bout de la même façon et scotche bien tout le tour." Hands taping a paper circle tightly over the other end of the tube.
+Cell 4 — "Recouvre le rouleau de papier de couleur et décore-le de motifs." Hands wrapping peach patterned paper around the closed tube.
+Cell 5 — "Noue des rubans aux deux bouts, fabrique une deuxième maraca et joue en rythme !" Hands tying a lavender ribbon to the end of the finished maraca.
+Cell 6 — Finished result, no hands: the same pair of maracas made from cardboard tubes covered in peach and lavender patterned paper with ribbons at the ends, lying crossed on a wooden table next to a small speaker.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+28/39 — Circuit à billes en rouleaux (circuit-billes-mural) → circuit-billes-mural-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Cardboard tube marble run" — Tube gutters taped to a big piece of cardboard: the marble zigzags from top to bottom.
+
+Cell 1 — "Coupe des rouleaux en deux dans la longueur pour faire des gouttières, et garde-en deux entiers pour les tunnels." Hands cutting a cardboard tube in half lengthwise with round-tip scissors.
+Cell 2 — "Pose un grand carton debout contre un mur ou le dossier d’une chaise." Hands standing a large cardboard panel against a wall.
+Cell 3 — "Scotche une gouttière en pente en haut du carton, puis une autre en dessous, en pente dans l’autre sens, pour que la bille tombe de l’une à l’autre." Hands taping a sloping half-tube gutter near the top of the cardboard panel.
+Cell 4 — "Continue jusqu’en bas en ajoutant un tunnel, et scotche un gobelet tout en bas pour l’arrivée." Hands taping a whole tube as a tunnel and a paper cup at the bottom of the zigzag run.
+Cell 5 — "Lâche une bille en haut, regarde où elle sort, et ajuste les pentes jusqu’à ce qu’elle arrive dans le gobelet." A hand dropping a glass marble into the top gutter of the finished run.
+Cell 6 — Finished result, no hands: the same marble run of zigzagging cardboard tube gutters taped to a large cardboard panel leaning against a wall, a paper cup at the bottom with a glass marble in it.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+29/39 — Dominos illustrés (dominos-illustres) → dominos-illustres-atelier-6.png
+JOINDRE À CE MESSAGE : images-a-importer/modeles/dominos-illustres.png
+==================================================================
+
+The attached image(s) show the exact printed sheet(s) used in this craft. Every printed page that appears must reproduce this drawing faithfully: same lines, black on white, same layout. The numbers or letters printed on that sheet are allowed; the no-text rule below applies to everything else.
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Picture dominoes" — A real set of 28 dominoes where your drawings replace the dots.
+
+Cell 1 — "Touche « Télécharger le modèle à imprimer » et imprime la page des 28 dominos." A hand picking up the printed black and white domino template page from a printer tray.
+Cell 2 — "En haut, la légende montre les points de 0 à 6 : à côté de chacun, dessine une image simple (un soleil, un poisson, une fleur…)." A hand drawing a small sun next to the dots in the key at the top of the printed page.
+Cell 3 — "Sur chaque moitié de domino, dessine l’image qui correspond à ses points gris, puis colorie." A hand drawing small fish and flowers on the domino halves following the light gray dots.
+Cell 4 — "Colle la feuille sur un bristol, laisse sécher, puis découpe les dominos le long des traits." Hands cutting out a strip of dominoes from the sheet glued on card stock.
+Cell 5 — "Distribuez sept dominos chacun et posez-les à tour de rôle, en accolant les mêmes images !" Two hands laying picture dominoes end to end, matching the same pictures.
+Cell 6 — Finished result, no hands: the same set of handmade picture dominoes with small colorful drawings of suns, fish and flowers laid out in a winding line on a table, a few spare tiles stacked beside.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+30/39 — Roue des défis (roue-des-defis) → roue-des-defis-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Challenge wheel" — A wheel to spin: it stops on a funny challenge to do right away.
+
+Cell 1 — "Trace six parts sur l’assiette en carton avec la règle, comme une pizza." A hand drawing lines across a paper plate with a ruler to divide it into six slices.
+Cell 2 — "Dans chaque part, dessine un défi : sauter à cloche-pied, chanter, imiter un animal, faire une grimace, dire un compliment, danser." A hand drawing small pictograms of a hopping foot, a music note and an animal in the slices.
+Cell 3 — "Colorie chaque part d’une couleur différente." A hand coloring the slices of the plate in different pastel colors.
+Cell 4 — "Découpe une flèche dans le carton et fixe-la au centre avec l’attache parisienne; un adulte perce le trou." Hands fixing a cardboard arrow in the center of the plate with a split pin.
+Cell 5 — "Chacun son tour, fais tourner la flèche et relève le défi !" A finger spinning the arrow on the finished challenge wheel.
+Cell 6 — Finished result, no hands: the same paper plate challenge wheel with six colorful slices of little pictograms and a cardboard arrow fixed in the center, lying on a play mat.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+31/39 — Dés à raconter des histoires (des-a-raconter) → des-a-raconter-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Story dice" — Three paper dice, a character, a place and an object: roll them and make up a story.
+
+Cell 1 — "Sur le bristol, trace une croix de six carrés de 4 cm (quatre en colonne, un de chaque côté du deuxième) et ajoute de petites languettes sur les bords." A hand drawing a cross-shaped cube net of six squares with tabs on card stock with a ruler.
+Cell 2 — "Fais trois dés : sur le premier, dessine six personnages; sur le deuxième, six lieux; sur le troisième, six objets." A hand drawing a small castle, a dragon and a key in the squares of the nets.
+Cell 3 — "Découpe les patrons, plie toutes les lignes et colle les languettes pour fermer chaque cube." Hands folding the cut-out net along its lines and gluing a tab to close the cube.
+Cell 4 — "Lance les trois dés et invente une histoire avec le personnage, le lieu et l’objet tirés." A hand rolling three paper dice onto the table.
+Cell 5 — "À plusieurs, racontez chacun un bout de l’histoire à votre tour en relançant un dé." Three paper dice lying on the table showing a character, a place and an object, a hand pointing at them.
+Cell 6 — Finished result, no hands: the same three handmade paper story dice covered in small colorful drawings of characters, places and objects, rolled on a table.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+32/39 — Recette illustrée (recette-illustree) → recette-illustree-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Illustrated recipe" — Your favorite recipe drawn like a cookbook page, to keep or to give.
+
+Cell 1 — "Choisis une recette simple que tu aimes (salade de fruits, crêpes, gâteau au yaourt) et demande-la à quelqu’un de ta famille." A hand holding a pencil above a blank sheet of paper next to a bowl of fresh fruit.
+Cell 2 — "En haut de la feuille, écris le nom de la recette et dessine le plat terminé en grand." A hand drawing a big colorful fruit salad bowl at the top of the sheet.
+Cell 3 — "Sur le côté, fais la liste des ingrédients avec un petit dessin pour chacun." A hand drawing small strawberries, bananas and kiwis in a column down the side of the page.
+Cell 4 — "En dessous, dessine les étapes dans des cases numérotées, avec une phrase courte pour chacune." A hand drawing little step boxes with a ruler at the bottom of the page, unreadable marks beside them.
+Cell 5 — "Colorie, puis range ta recette dans un classeur ou offre-la; tu pourras la préparer avec un adulte." A hand coloring the recipe drawings with colored pencils.
+Cell 6 — Finished result, no hands: the same illustrated recipe page with a big drawing of a colorful fruit salad at the top, little ingredient drawings down the side and boxed step drawings, with unreadable handwriting, pinned on a kitchen cork board.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+33/39 — Mini album en enveloppes (mini-album-enveloppes) → mini-album-enveloppes-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Envelope mini album" — Envelopes tied with a ribbon become pockets to keep photos, tickets and little notes.
+
+Cell 1 — "Prends quatre enveloppes, colle-les fermées et coupe un des petits côtés de chacune : ce sont des pochettes." Hands cutting off the short side of a sealed pastel envelope with round-tip scissors.
+Cell 2 — "Empile-les et fais deux trous sur le côté avec la perforatrice." Hands punching two holes along the side of a stack of envelopes with a hole punch.
+Cell 3 — "Passe un ruban dans les trous et noue-le pour relier l’album." Hands threading a lavender ribbon through the holes and tying a bow.
+Cell 4 — "Découpe des cartes un peu plus petites que les enveloppes, colle dessus photos, tickets ou petits mots, et glisse-les dans les pochettes." Hands slipping a card with a small landscape photo without people into an envelope pocket.
+Cell 5 — "Décore l’extérieur des enveloppes avec des dessins et des étiquettes." A hand drawing little stars and a label on the outside of an envelope.
+Cell 6 — Finished result, no hands: the same mini album of four pastel envelopes tied with a lavender ribbon, open to show cards with landscape photos without people and tickets peeking out of the pockets, on a bookshelf.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+34/39 — Cordon au tricotin en rouleau (cordon-tricotin) → cordon-tricotin-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Cardboard tube spool knitting" — A homemade knitting spool from a cardboard tube: the yarn comes out underneath as a round cord.
+
+Cell 1 — "Scotche quatre bâtonnets en bois autour d’un rouleau, à égale distance, qui dépassent de 2 cm en haut." Hands taping four wooden craft sticks evenly around a cardboard tube, sticking up at the top.
+Cell 2 — "Glisse le bout de la laine dans le rouleau par le haut, en laissant pendre 10 cm en bas." Hands pushing the end of lavender yarn down into the tube, a tail hanging out the bottom.
+Cell 3 — "Enroule la laine une fois autour de chaque bâtonnet, en tournant toujours dans le même sens." Hands wrapping the yarn once around each of the four sticks.
+Cell 4 — "Fais un deuxième tour au-dessus; avec le cure-dent, soulève la boucle du bas de chaque bâtonnet et passe-la par-dessus la laine et le bâtonnet. Continue en tournant : le cordon sort en bas." Hands lifting a lower loop over a stick with a toothpick, a short knitted cord coming out under the tube.
+Cell 5 — "Quand il est assez long, coupe la laine, passe-la dans les quatre boucles et serre. Fais-en un bracelet ou une décoration." Hands pulling a long finished knitted cord out of the bottom of the tube.
+Cell 6 — Finished result, no hands: the same long round knitted cord in lavender and peach yarn coiled into a spiral next to the homemade cardboard tube knitting spool on a shelf.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+35/39 — Petit tapis tissé sur carton (petit-tapis-tisse) → petit-tapis-tisse-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Cardboard loom mini rug" — A striped mini rug woven on cardboard: a coaster, a doll’s rug or a little decoration.
+
+Cell 1 — "Sur deux bords opposés d’un carton de 15 × 20 cm, fais de petites entailles tous les centimètres." Hands cutting small notches every centimeter along the edge of a piece of cardboard.
+Cell 2 — "Enroule la laine d’une entaille à l’autre, en allers-retours sur tout le carton : ce sont les fils de chaîne." Hands winding cream yarn back and forth between the notches across the cardboard.
+Cell 3 — "Enfile une autre laine dans l’aiguille à bout rond et passe-la dessus, dessous, dessus, dessous… d’un bord à l’autre." Hands weaving lavender yarn over and under the warp threads with a large round-tip needle.
+Cell 4 — "Au retour, fais l’inverse, puis tasse chaque rangée vers le bas avec les doigts; change de couleur pour faire des rayures." Hands pushing woven rows down with the fingers, peach stripes forming above the lavender.
+Cell 5 — "Quand le carton est rempli, coupe les fils de chaîne au dos, noue-les deux par deux et égalise les franges." Hands tying the cut warp threads in pairs at the edge of the finished woven rug.
+Cell 6 — Finished result, no hands: the same small woven rug with lavender, peach, cream and sage stripes and tidy fringes, lying under a little potted plant on a shelf.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+36/39 — Panneau de porte à deux faces (panneau-ne-pas-deranger) → panneau-ne-pas-deranger-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Two-sided door hanger" — “Come in!” on one side, “Creating, do not disturb” on the other: to hang on your bedroom door handle.
+
+Cell 1 — "Découpe un rectangle de bristol de 9 × 22 cm et arrondis les coins." Hands cutting a long rectangle of peach card stock and rounding the corners with round-tip scissors.
+Cell 2 — "Près du haut, trace un rond en suivant le bord d’un gobelet, puis une fente jusqu’au bord; découpe la fente et le rond pour passer la poignée." A hand tracing a circle around the rim of a paper cup near the top of the card.
+Cell 3 — "Sur une face, écris « Entrez ! » en grandes lettres et décore avec des couleurs gaies." A hand writing big abstract unreadable letters on one side of the card with a marker.
+Cell 4 — "Sur l’autre face, écris « Je crée, ne pas déranger » et dessine tes outils préférés." A hand drawing a paintbrush, scissors and stars on the other side of the card.
+Cell 5 — "Accroche le panneau à la poignée et retourne-le selon ton humeur." Hands slipping the finished door hanger over a door handle.
+Cell 6 — Finished result, no hands: the same peach card door hanger with abstract unreadable lettering and drawn paintbrushes and stars, hanging on a white bedroom door handle.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+37/39 — Étui à lunettes en feutrine (etui-lunettes) → etui-lunettes-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Felt glasses case" — A soft case to protect your sunglasses, decorated with a fruit, a flower or a sun.
+
+Cell 1 — "Pose tes lunettes sur la feutrine et trace un rectangle 2 cm plus large et plus long qu’elles, puis découpe deux rectangles identiques." A hand drawing a rectangle around a pair of sunglasses laid on sage felt.
+Cell 2 — "Découpe une petite forme dans une autre couleur (fruit, fleur, soleil) et couds-la sur un des rectangles à petits points." A hand sewing a small coral felt watermelon slice onto a felt rectangle with a round-tip needle.
+Cell 3 — "Superpose les deux rectangles, le décor à l’extérieur." Hands lining up two identical sage felt rectangles, the decoration on top.
+Cell 4 — "Couds trois côtés au point de surjet (le fil passe par-dessus le bord à chaque point), en laissant le haut ouvert." Hands whipstitching the side edges of the two felt rectangles together with white thread.
+Cell 5 — "Fais un nœud solide à la fin, coupe le fil et glisse tes lunettes dedans." Hands sliding a pair of sunglasses into the finished felt case.
+Cell 6 — Finished result, no hands: the same sage felt glasses case with a sewn coral watermelon slice decoration and visible whipstitches, sunglasses peeking out of the top, lying on a beach towel.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+38/39 — Mini scène d’été en pâte à modeler (mini-scene-pate) → mini-scene-pate-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Summer modeling clay scene" — A little scene made entirely of clay: a beach, a picnic or a pool, full of details.
+
+Cell 1 — "Choisis ton thème et découpe un carré de carton de 15 cm pour le sol." Hands cutting a square of cardboard with round-tip scissors, balls of pastel modeling clay nearby.
+Cell 2 — "Étale une fine couche de pâte à modeler sur le carton : sable, herbe ou eau." Hands pressing a thin layer of sand-colored and blue modeling clay over the cardboard square.
+Cell 3 — "Modèle les gros éléments : un parasol, une serviette, un arbre ou une table de pique-nique." Hands modeling a small striped parasol from coral and white clay.
+Cell 4 — "Ajoute les petits détails, et fais les textures avec le cure-dent : coquillages, fruits, rayures de la serviette." A hand drawing stripes on a tiny clay towel with a toothpick, little clay shells beside it.
+Cell 5 — "Imagine une petite histoire, prends ta scène en photo, puis garde-la dans une boîte." Hands placing the parasol and the towel on the clay beach scene.
+Cell 6 — Finished result, no hands: the same small modeling clay beach scene on a cardboard square with a striped parasol, a towel, tiny shells and a blue clay sea strip, on a shelf.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.
+
+
+==================================================================
+39/39 — Pâte à modeler maison (pate-a-modeler-maison) → pate-a-modeler-maison-atelier-6.png
+==================================================================
+
+Create ONE photorealistic landscape contact sheet, 2048 × 1024 pixels (2:1), made of a precise regular grid of 3 columns × 2 rows: six equal landscape 4:3 cells separated by thin white gutters. Read left to right, top row then bottom row: cells 1 to 5 are the five steps, cell 6 is the finished result.
+
+Craft: "Homemade play dough" — A soft, colorful no-cook dough made with what is in the kitchen.
+
+Cell 1 — "Dans un saladier, mélange 2 verres de farine et un demi-verre de sel." Hands mixing flour and salt in a mixing bowl with a plastic spoon.
+Cell 2 — "Dans trois quarts de verre d’eau tiède, ajoute une cuillère d’huile et quelques gouttes de colorant." Hands adding drops of lavender food coloring to a glass of water with a little oil.
+Cell 3 — "Verse l’eau peu à peu dans la farine en mélangeant à la cuillère, puis pétris avec les mains." Hands kneading a soft ball of lavender dough on the table.
+Cell 4 — "Si la pâte colle, ajoute un peu de farine; si elle s’effrite, un peu d’eau. Pétris jusqu’à ce qu’elle soit douce." A hand sprinkling a little flour on the dough while kneading.
+Cell 5 — "Fais plusieurs couleurs, joue avec, puis range chaque boule dans un bocal fermé : elle se garde une à deux semaines." Hands placing balls of colored dough into glass jars.
+Cell 6 — Finished result, no hands: the same four balls of homemade play dough in lavender, peach, sage and yellow, two of them in closed glass jars, on a kitchen counter.
+
+Rules for every cell: the same light-wood table, pastel decor (lavender, peach, sage green, cream), soft window light, fixed camera angle, and the same child's hands and sleeves in the step cells. Only hands, never a face. What is made in one step stays exactly the same in the next ones, and cell 6 shows exactly the object of cell 5. Each cell shows only its own step: do not invent steps, tools or materials. Safe gestures for a 10-year-old with an adult nearby: rounded-tip school scissors only, no craft knife; an adult's hands do the ironing, the kitchen-knife cutting, the oven or the strong gluing when the step says so. No text, letters, numbers, logos or captions anywhere: any writing or letters in the craft must look like abstract unreadable marks. Generic unbranded materials only (plain building bricks with no logo). Photorealistic children's craft tutorial photograph, sharp focus, shallow depth of field.

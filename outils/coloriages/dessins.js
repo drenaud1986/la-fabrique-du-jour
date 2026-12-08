@@ -217,7 +217,79 @@ function coupons(){
   return page(s,pied(105));
 }
 
+// ---------- Coloriage des fonds marins ----------
+function fondsMarins(){
+  let s='';
+  const etoile=(x,y,r)=>{let p='';for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,rr=i%2?r*.45:r;p+=(i?' L':'M')+r2(x+rr*Math.cos(a))+','+r2(y+rr*Math.sin(a))}return `<path d="${p} Z" fill="#fff" stroke-width=".7"/>`};
+  // Poisson : d = 1 vers la droite, -1 vers la gauche; la queue d'abord, le corps blanc la recouvre.
+  const poisson=(x,y,k,d,rayures=true)=>{const X=v=>r2(x+d*v*k),Y=v=>r2(y+v*k);
+    let p=`<path d="M${X(-10)},${Y(0)} L${X(-19)},${Y(-7)} L${X(-16.5)},${Y(0)} L${X(-19)},${Y(7)} Z" fill="#fff" stroke-width=".7"/>`;
+    p+=`<path d="M${X(-4)},${Y(-7.5)} C${X(-1)},${Y(-12)} ${X(5)},${Y(-12)} ${X(7)},${Y(-8)}" fill="#fff" stroke-width=".6"/>`;
+    p+=`<path d="M${X(-12)},${Y(0)} C${X(-6)},${Y(-10)} ${X(10)},${Y(-9)} ${X(15)},${Y(0)} C${X(10)},${Y(9)} ${X(-6)},${Y(10)} ${X(-12)},${Y(0)} Z" fill="#fff" stroke-width=".8"/>`;
+    if(rayures)p+=[-3,4].map(v=>`<path d="M${X(v)},${Y(-8.4)} C${X(v+2.5)},${Y(-3)} ${X(v+2.5)},${Y(3)} ${X(v)},${Y(8.6)}" stroke-width=".55"/>`).join('');
+    p+=`<circle cx="${X(9.5)}" cy="${Y(-2)}" r="${r2(1.7*k)}" fill="#fff" stroke-width=".55"/><circle cx="${X(9.8)}" cy="${Y(-2)}" r="${r2(.5*k)}" stroke-width=".5"/>`;
+    p+=`<path d="M${X(2)},${Y(2)} C${X(4)},${Y(5)} ${X(6)},${Y(5)} ${X(6)},${Y(3)}" stroke-width=".5"/>`;
+    return p};
+  const bulle=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" stroke-width=".55"/><path d="M${r2(x-r*.45)},${r2(y-r*.15)} A${r2(r*.5)},${r2(r*.5)} 0 0 1 ${r2(x-r*.1)},${r2(y-r*.5)}" stroke-width=".4"/>`;
+  // Surface de l'eau
+  let surf='M10,24';for(let x=10;x<200;x+=10)surf+=` q2.5,-2.5 5,0 q2.5,2.5 5,0`;s+=`<path d="${surf}" stroke-width=".7"/>`;
+  // Algues (derrière le sable et les coraux)
+  const algue=(x0,h,phase)=>{const base=278,n=12;let g='',dr='';for(let i=0;i<=n;i++){const t=i/n,y=r2(base-h*t),o=5*Math.sin(phase+t*Math.PI*2.4),w=3.2*(1-t*.75);g+=(i?' L':'M')+r2(x0+o-w)+','+y;dr=` L${r2(x0+o+w)},${y}`+dr}return `<path d="${g}${dr} Z" fill="#fff" stroke-width=".7"/>`};
+  s+=algue(20,96,0)+algue(31,74,1.6)+algue(188,84,.8);
+  // Sable du fond
+  s+=`<path d="M10,246 C40,238 64,252 100,246 C134,240 162,252 200,244 L200,280 L10,280 Z" fill="#fff" stroke-width=".8"/>`;
+  for(const [x,y] of [[40,262],[72,270],[118,258],[150,272],[192,262],[22,272]])s+=`<circle cx="${x}" cy="${y}" r=".7" stroke-width=".4"/>`;
+  // Corail éventail
+  const cx=104,cy=246;s+=`<path d="M${cx-32},${cy} A32,32 0 0 1 ${cx+32},${cy} Z" fill="#fff" stroke-width=".8"/>`;
+  for(let i=1;i<8;i++){const a=Math.PI*i/8;s+=`<path d="M${cx},${cy} L${r2(cx-31*Math.cos(a))},${r2(cy-31*Math.sin(a))}" stroke-width=".45"/>`}
+  for(const r of [12,22])s+=`<path d="M${cx-r},${cy} A${r},${r} 0 0 1 ${cx+r},${cy}" stroke-width=".45"/>`;
+  s+=`<path d="M${cx-4},${cy} L${cx-4},${cy+10} L${cx+4},${cy+10} L${cx+4},${cy} Z" fill="#fff" stroke-width=".7"/>`;
+  // Éponges en tubes
+  for(const [x,h,w] of [[142,44,10],[154,58,11],[167,36,9]])s+=`<path d="M${x},258 L${x},${258-h} C${x},${258-h-3} ${x+w},${258-h-3} ${x+w},${258-h} L${x+w},258 Z" fill="#fff" stroke-width=".8"/><ellipse cx="${x+w/2}" cy="${258-h}" rx="${w/2-1.6}" ry="1.6" stroke-width=".5"/>`;
+  // Corail cerveau
+  s+=`<path d="M44,262 C44,240 80,240 80,262 Z" fill="#fff" stroke-width=".8"/><path d="M49,258 C52,250 56,256 60,250 C64,256 68,250 72,256 M52,254 C56,246 64,246 68,250 M48,261 C54,256 60,262 66,258 C70,256 74,260 76,259" stroke-width=".45"/>`;
+  // Étoile de mer, coquillage, rocher
+  s+=etoile(132,266,8)+`<circle cx="129" cy="264" r=".8" stroke-width=".4"/><circle cx="135" cy="264" r=".8" stroke-width=".4"/><circle cx="132" cy="269" r=".8" stroke-width=".4"/>`;
+  s+=`<path d="M86,276 C80,276 78,264 90,262 C102,264 100,276 94,276 Z" fill="#fff" stroke-width=".7"/><path d="M90,262 L88,276 M90,262 L92,276 M90,262 L84,275 M90,262 L96,275" stroke-width=".45"/>`;
+  s+=`<path d="M160,274 C158,264 168,260 176,264 C184,262 188,270 184,276 Z" fill="#fff" stroke-width=".8"/>`;
+  // Méduse
+  for(const [x,ph] of [[33,0],[41,1],[49,2],[57,.5]]){let t=`M${x},76`;for(let y=76;y<106;y+=6)t+=` q${ph%2?3:-3},3 0,6`;s+=`<path d="${t}" stroke-width=".6"/>`}
+  s+=`<path d="M28,76 C28,50 62,50 62,76 Q57.75,79.5 53.5,76 Q49.25,79.5 45,76 Q40.75,79.5 36.5,76 Q32.25,79.5 28,76 Z" fill="#fff" stroke-width=".8"/><path d="M34,68 C36,60 44,57 50,58" stroke-width=".45"/><circle cx="40" cy="66" r="1.4" stroke-width=".45"/><circle cx="52" cy="64" r="1" stroke-width=".45"/>`;
+  // Tortue : nageoires et tête, puis carapace par-dessus
+  const nag=(x,y,rx,ry,a)=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${a} ${x} ${y})" fill="#fff" stroke-width=".7"/>`;
+  s+=nag(108,82,13,5,-35)+nag(146,82,13,5,35)+nag(106,122,9,4,30)+nag(144,122,9,4,-30)+`<path d="M122,124 L125,133 L128,124 Z" fill="#fff" stroke-width=".6"/>`;
+  s+=`<ellipse cx="125" cy="70" rx="7" ry="8" fill="#fff" stroke-width=".8"/><circle cx="122" cy="68" r="1.1" stroke-width=".5"/><circle cx="128" cy="68" r="1.1" stroke-width=".5"/><path d="M122.5,73 Q125,75 127.5,73" stroke-width=".45"/>`;
+  s+=`<ellipse cx="125" cy="102" rx="20" ry="25" fill="#fff" stroke-width=".9"/><ellipse cx="125" cy="102" rx="15.5" ry="20.5" stroke-width=".5"/>`;
+  const hx=[[125,90],[118,102],[132,102],[125,114]];s+=hx.map(([x,y])=>`<path d="M${x-5},${y} L${x-2.5},${y-5} L${x+2.5},${y-5} L${x+5},${y} L${x+2.5},${y+5} L${x-2.5},${y+5} Z" stroke-width=".5"/>`).join('');
+  // Poissons
+  s+=poisson(58,158,1.35,1)+poisson(162,168,1.2,-1)+poisson(176,48,.55,-1,false)+poisson(188,58,.5,-1,false)+poisson(172,64,.5,-1,false)+poisson(112,198,.7,1,false);
+  // Bulles
+  for(const [x,y,r] of [[82,40,2.2],[86,32,1.5],[80,52,1.2],[100,140,2.4],[106,130,1.6],[96,152,1.3],[70,118,1.8],[150,40,1.6],[30,190,1.6],[60,206,2.2],[144,198,1.8]])s+=bulle(x,y,r);
+  return page(cadre()+s);
+}
+
+// ---------- Dominos illustrés : légende des points et 28 dominos ----------
+function dominos(){
+  const GRIS='#b9b2bd';
+  const pos={0:[],1:[[0,0]],2:[[-1,-1],[1,1]],3:[[-1,-1],[0,0],[1,1]],4:[[-1,-1],[1,-1],[-1,1],[1,1]],5:[[-1,-1],[1,-1],[0,0],[-1,1],[1,1]],6:[[-1,-1],[1,-1],[-1,0],[1,0],[-1,1],[1,1]]};
+  const points=(n,x,y,e,r,coul)=>pos[n].map(([a,b])=>`<circle cx="${r2(x+a*e)}" cy="${r2(y+b*e)}" r="${r}" fill="${coul}" stroke="none"/>`).join('');
+  let s='';
+  // Légende : pour chaque nombre de points, une case vide où dessiner son image.
+  for(let n=0;n<7;n++){const x=14+n*26.5,y=14;
+    s+=`<rect x="${x}" y="${y}" width="10" height="10" rx="1.5" stroke-width=".6"/>`+points(n,x+5,y+5,2.7,.85,TRAIT);
+    s+=`<path d="M${x+10.6},${y+5} L${x+11.8},${y+5}" stroke-width=".5"/><rect x="${x+12.2}" y="${y-.5}" width="11" height="11" rx="1.5" stroke-width=".5" stroke-dasharray="1 1"/>`}
+  s+=`<path d="M14,33 L196,33" stroke-width=".35" stroke-dasharray="1.5 1.5"/>`;
+  // 28 dominos : chaque paire de 0 à 6 une seule fois, points gris clair à recouvrir par les dessins.
+  const paires=[];for(let a=0;a<7;a++)for(let b=a;b<7;b++)paires.push([a,b]);
+  paires.forEach(([a,b],i)=>{const c=i%4,r=Math.floor(i/4),x=14+c*46,y=40+r*34;
+    s+=`<rect x="${x}" y="${y}" width="44" height="22" rx="2.5" stroke-width=".7"/><path d="M${x+22},${y+3} L${x+22},${y+19}" stroke-width=".5"/>`;
+    s+=points(a,x+11,y+11,5.2,1.3,GRIS)+points(b,x+33,y+11,5.2,1.3,GRIS)});
+  return page(s,pied(105));
+}
+
 module.exports={
+  'coloriage-fonds-marins':{titre:'Coloriage des fonds marins',fichier:'coloriage.pdf',pages:()=>[fondsMarins()]},
+  'dominos-illustres':{titre:'Dominos illustrés, 28 dominos et légende',fichier:'modele.pdf',pages:()=>[dominos()]},
   'coloriage-mandala':{titre:'Coloriage mandala',fichier:'coloriage.pdf',pages:()=>[mandala()]},
   'coloriage-numeros':{titre:'Coloriage par numéros, montgolfières',fichier:'coloriage.pdf',pages:()=>[numeros()]},
   'coloriage-printemps':{titre:'Coloriage du jardin de printemps',fichier:'coloriage.pdf',pages:()=>[printemps()]},

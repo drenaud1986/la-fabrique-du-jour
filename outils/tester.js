@@ -75,6 +75,12 @@ const noter=(nom,ok,detail='')=>{resultats.push({nom,ok,detail});console.log(`${
       return (etapes===5&&!!$('[data-save-creation]'))||('étapes : '+etapes)`));
     await controle('Fin d’atelier : grande zone « Ajouter ma photo »',avec(`return !!$('label.photo-drop')||'zone photo absente'`));
     await controle('Carnet : la création est gardée, statistiques visibles',avec(`await clic('[data-save-creation]');await attendre(400);const cartes=$$('.notebook-card').length;const stats=$$('main .stat-card').length;return cartes===1&&stats===4||('cartes '+cartes+', statistiques '+stats)`));
+    await controle('Carnet : la photo s’agrandit, le titre ouvre l’activité et le retour ramène au carnet',avec(`await clic('.notebook-card [data-zoom]');const grand=$('#zoomDialog').open;$('#zoomDialog').close();
+      const titre=$('.notebook-card .title-link')?.textContent;if(!titre)return 'titre non cliquable';await clic('.notebook-card .title-link');const fiche=$('main h2').textContent,retour=$('[data-back]').textContent;
+      await clic('[data-back]');return grand&&fiche===titre&&/carnet/.test(retour)&&!!$('.notebook-card')||('agrandie '+grand+', fiche «'+fiche+'», retour «'+retour+'»')`));
+    await controle('Accueil : bravo et trois idées des jours passés quand l’idée du jour est faite',avec(`await clic('.bottom-nav [data-page="home"]');const jour=$('.today-hero [data-open]').dataset.open;
+      const idees=$$('[aria-labelledby="pastTitle"] .activity [data-open]').map(b=>b.dataset.open).filter((v,i,a)=>a.indexOf(v)===i);
+      return !!$('.today-bravo')&&idees.length===3&&!idees.includes(jour)||('bravo '+!!$('.today-bravo')+', idées '+idees.join(','))`));
     await controle('Réglages : plus de statistiques',avec(`await clic('#headerSettings');return !$$('main .stat-card').length||'les statistiques sont encore dans les Réglages'`));
 
     await controle('Profil : enregistré tout seul et prénom repris à l’accueil',avec(`const i=$('#profileName');i.value='Zoé';i.dispatchEvent(new Event('input',{bubbles:true}));await attendre(900);
@@ -106,6 +112,10 @@ const noter=(nom,ok,detail='')=>{resultats.push({nom,ok,detail});console.log(`${
     await controle('Carnet de bons : bouton « Télécharger le modèle à imprimer » et vrai PDF',avec(`await clic('.bottom-nav [data-page="explore"]');const q=$('#q');q.value='bons pour';q.dispatchEvent(new Event('input',{bubbles:true}));await attendre(400);
       await clic('[data-open="carnet-bons-pour"]');const a=$('a[data-printable]');if(!a)return 'bouton absent';if(!/Télécharger le modèle à imprimer/.test(a.textContent))return 'libellé : '+a.textContent;
       const r=await fetch(a.getAttribute('href'),{cache:'no-store'});const debut=new TextDecoder().decode((await r.arrayBuffer()).slice(0,5));return (r.ok&&debut==='%PDF-')||'réponse '+r.status+' '+debut`));
+    await controle('Collection « Vacances d’été » avec ses idées',avec(`await clic('.bottom-nav [data-page="explore"]');await clic('.collections-banner');await clic('[data-open-collection="ete"]');const n=$$('main .activity').length;return n>=15||'idées : '+n`));
+    await controle('Dominos illustrés : bouton « Télécharger le modèle à imprimer » et vrai PDF',avec(`await clic('.bottom-nav [data-page="explore"]');const q=$('#q');q.value='dominos';q.dispatchEvent(new Event('input',{bubbles:true}));await attendre(400);
+      await clic('[data-open="dominos-illustres"]');const a=$('a[data-printable]');if(!a)return 'bouton absent';
+      const r=await fetch(a.getAttribute('href'),{cache:'no-store'});const debut=new TextDecoder().decode((await r.arrayBuffer()).slice(0,5));return (r.ok&&debut==='%PDF-'&&/modèle/.test(a.textContent))||'réponse '+r.status+' '+debut+' «'+a.textContent+'»'`));
     await controle('Anglais : le matériel d’une fiche est traduit sans mots abîmés',avec(`await clic('#headerSettings');const s=$('#appLanguage');s.value='en';s.dispatchEvent(new Event('change',{bubbles:true}));await attendre(400);
       await clic('.bottom-nav [data-page="explore"]');const q=$('#q');q.value='escape';q.dispatchEvent(new Event('input',{bubbles:true}));await attendre(400);await clic('[data-open="journee-escape-game"]');
       const texte=$('main .section p').textContent;await clic('#headerSettings');const s2=$('#appLanguage');s2.value='fr';s2.dispatchEvent(new Event('change',{bubbles:true}));await attendre(300);

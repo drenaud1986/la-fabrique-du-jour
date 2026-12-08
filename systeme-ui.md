@@ -77,7 +77,7 @@ Les fonctions `slot`, `meta` et `activityRow` fournissent les motifs communs aux
 | Matériel | Fournitures disponibles et recommandations compatibles | Ajouter, retirer, voir les idées correspondant à une matière |
 | Carnet | Galerie privée en deux colonnes (`.notebook-grid`), dates, titres, photos personnelles ou image modèle; « Mes petites fiertés » (`.pride-grid`) | Enregistrer et supprimer après confirmation; état vide si aucune réalisation |
 | Favoris | Liste compacte des idées gardées | Ouvrir une fiche ou retirer le favori |
-| Collections / défis | Neuf collections (dont « À imprimer » et « Fête des mères et des pères ») tirées des ateliers (saisons et familles), cartes pastel en alternance, nombre d’idées et de réalisations; défi libre et petite fierté | Ouvrir une collection pour voir ses idées (`← Collections` pour revenir); explorer sans échéance |
+| Collections / défis | Dix collections (dont « À imprimer », « Fête des mères et des pères » et « Vacances d’été ») tirées des ateliers (saisons et familles), cartes pastel en alternance, nombre d’idées et de réalisations; défi libre et petite fierté | Ouvrir une collection pour voir ses idées (`← Collections` pour revenir); explorer sans échéance |
 | Archive | Les sept idées quotidiennes précédentes | Ouvrir une activité antérieure; aucun indicateur de retard ou de série |
 | Réglages | Profil enfant, transfert, langue, installation, retours et crédits | Enregistrer le profil, importer/exporter une sauvegarde, changer de langue, partager un retour |
 
@@ -89,7 +89,8 @@ La navigation basse conserve les quatre destinations demandées. Les collections
 - **Démarrage :** la progression est enregistrée localement à la première étape.
 - **Étapes :** précédent/suivant actualisent le texte et la progression; quitter conserve la dernière étape. Glisser du doigt à gauche ou à droite fait la même chose que les boutons, qui restent visibles. Toucher l’image de l’étape l’ouvre en grand dans une fenêtre (fond prune assombri, bouton ✕, un toucher ou Échap ferme).
 - **Séchage :** pour un atelier avec temps d’attente, quitter en cours de route dit quand revenir (« Laisse sécher : reviens dans 1 jour »); l’accueil rappelle le temps restant sans jamais parler de retard.
-- **Terminé :** signe de réussite animé une seule fois; option d’ajouter une photo et une note; sauvegarde dans le carnet local.
+- **Terminé :** signe de réussite animé une seule fois; option d’ajouter une photo et une note; sauvegarde dans le carnet local. Dans le carnet, la photo s’agrandit au toucher et le titre (lien prune souligné) rouvre l’activité.
+- **Idée du jour déjà faite :** bandeau vert tendre « Bravo… » dans la carte du jour, bouton secondaire « Revoir l’activité », puis trois idées des jours passés non faites, sans ton de rattrapage.
 - **Petites fiertés :** huit badges dans le carnet (première création, première photo, premier cadeau, trois créations, trois en papier, trois en modelage, cinq sortes de créations, dix créations). Calculés à partir du carnet, sans date, série ni classement; ceux qui restent sont « à découvrir », en pointillés, avec une piste courte, jamais un retard. Une nouvelle fierté : rebond de l’icône, message « Nouvelle fierté : … » et petite fanfare.
 - **Profil :** enregistré automatiquement à chaque changement (prénom après une courte pause de frappe), avec « ✓ Profil enregistré » discret; plus de bouton Enregistrer. Le prénom personnalise l’accueil (« Qu’est-ce qu’on fabrique, [prénom] ? »), la fin d’atelier et le message du carnet.
 - **Carnet :** les statistiques sont sous la galerie, avant « Mes petites fiertés »; les cases favoris, matériel et étape en cours sont des boutons (créations réalisées reste une simple case).

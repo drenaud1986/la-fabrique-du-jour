@@ -287,7 +287,89 @@ function dominos(){
   return page(s,pied(105));
 }
 
+// ---------- Coloriage des animaux de la forêt ----------
+function foret(){
+  let s='';
+  const W=(d,sw=.8)=>`<path d="${d}" fill="#fff" stroke-width="${sw}"/>`;
+  const L=(d,sw=.5)=>`<path d="${d}" stroke-width="${sw}"/>`;
+  const C=(x,y,r,sw=.6,fill='#fff')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}" stroke-width="${sw}"/>`;
+  // Feuille qui tombe : contour en amande, nervure et petites nervures, tournée de a degrés.
+  const feuille=(x,y,k,a)=>`<g transform="translate(${x} ${y}) rotate(${a}) scale(${k})"><path d="M0,-6 C3.5,-4 3.8,2 0,6 C-3.8,2 -3.5,-4 0,-6 Z" fill="#fff" stroke-width="${r2(.7/k)}"/><path d="M0,-5 L0,8 M0,-1 L2,-3 M0,-1 L-2,-3 M0,2 L2.2,0 M0,2 L-2.2,0" stroke-width="${r2(.45/k)}"/></g>`;
+  // Feuille d'érable : cinq pointes.
+  const erable=(x,y,k,a)=>{let p='';const pts=[[0,-7],[1.5,-3],[5,-4.5],[3.5,-1],[7,0],[3,1.5],[3.5,4.5],[0,3],[-3.5,4.5],[-3,1.5],[-7,0],[-3.5,-1],[-5,-4.5],[-1.5,-3]];pts.forEach(([a1,b],i)=>p+=(i?' L':'M')+a1+','+b);
+    return `<g transform="translate(${x} ${y}) rotate(${a}) scale(${k})"><path d="${p} Z" fill="#fff" stroke-width="${r2(.7/k)}"/><path d="M0,3 L0,8 M0,3 L0,-5 M0,1 L4.5,-.5 M0,1 L-4.5,-.5" stroke-width="${r2(.45/k)}"/></g>`};
+  // Soleil et nuages
+  s+=C(104,32,10,.7)+Array.from({length:10},(_,i)=>{const a=i*Math.PI/5;return L(`M${r2(104+13*Math.cos(a))},${r2(32+13*Math.sin(a))} L${r2(104+18*Math.cos(a))},${r2(32+18*Math.sin(a))}`,.7)}).join('');
+  const nuage=(x,y)=>[[0,0,6],[7,-4,7.5],[15,0,6],[7.5,2.5,5.5]].map(([dx,dy,r])=>C(x+dx,y+dy,r,1.3)).join('')+[[0,0,6],[7,-4,7.5],[15,0,6],[7.5,2.5,5.5]].map(([dx,dy,r])=>`<circle cx="${x+dx}" cy="${y+dy}" r="${r}" fill="#fff" stroke="none"/>`).join('');
+  s+=nuage(56,34)+nuage(136,26);
+  // Troncs à gauche et à droite, avec leur écorce
+  s+=W('M12,280 L14,150 C14,120 12,60 10,10 L36,10 C33,60 32,120 33,150 L36,280 Z',.9);
+  s+=L('M20,40 C22,55 21,70 23,85 M28,100 C26,115 27,130 25,145 M19,170 C21,185 20,200 22,215 M29,60 C30,68 29,74 30,80');
+  s+=W('M176,280 L178,150 C179,110 178,60 176,10 L198,10 C196,60 195,110 195,150 L198,280 Z',.9);
+  s+=L('M184,30 C186,45 185,60 187,75 M190,110 C189,125 190,140 188,155 M183,180 C185,195 184,205 186,220');
+  // Branches : celle de l'écureuil à gauche, celle de la chouette à droite
+  s+=W('M33,120 C50,116 64,113 82,108 C84,110 84,113 82,114 C64,119 50,123 33,127 Z',.8);
+  s+=W('M177,72 C160,74 140,76 116,80 C114,82 114,85 116,86 C140,83 160,81 177,79 Z',.8);
+  // Écureuil assis sur sa branche : la queue derrière, puis le corps, la tête et le gland
+  s+=W('M54,114 C40,112 34,92 44,82 C50,76 60,80 58,88 C52,86 48,92 52,100 C55,106 58,110 58,113 Z',.8);
+  s+=L('M46,86 C44,92 45,100 50,106',.45);
+  s+=W('M56,115 C52,108 54,98 60,96 C66,98 68,108 64,115 Z',.8);
+  s+=W('M63,84 L64,78 L67,84 Z',.6)+C(65,90,5.5,.8)+C(66.8,89,.8,.5)+C(70.3,91.5,.7,.5,'#2b2730');
+  s+=W('M67,101 C64,101 64,106 67.5,107 C71,106 71,101 68,101 Z',.6)+W('M65.5,101 C66,98 70,98 70,101 Z',.55);
+  // Chouette sur la branche de droite
+  s+=W('M139,52 L141,43 L145,50 Z',.6)+W('M157,52 L155,43 L151,50 Z',.6);
+  s+=W('M148,46 C160,46 162,60 160,68 C158,78 152,81 148,81 C144,81 138,78 136,68 C134,60 136,46 148,46 Z',.9);
+  s+=C(143,58,5,.7)+C(153,58,5,.7)+C(143,58,1.7,.5,'#2b2730')+C(153,58,1.7,.5,'#2b2730');
+  s+=W('M146.2,62 L148,66.5 L149.8,62 Z',.55);
+  s+=L('M137,66 C139,72 142,76 146,78 M159,66 C157,72 154,76 150,78',.55);
+  s+=L('M144,70 l2,2 l2,-2 l2,2 l2,-2 M144,74 l2,2 l2,-2 l2,2 l2,-2',.45);
+  s+=L('M145,81 L144,84 M147,81 L147,84 M151,81 L152,84 M149,81 L149,84',.55);
+  // Sol en pente douce
+  s+=W('M10,228 C46,220 84,232 122,226 C152,222 178,232 200,226 L200,280 L10,280 Z',.8);
+  // Renard assis : la queue derrière, puis le corps et la tête
+  s+=W('M92,257 C126,262 140,234 125,206 C121,201 113,203 113,210 C117,230 108,243 92,243 Z',.8)+L('M128,226 C127,234 124,240 119,244 M113,212 C116,214 120,212 122,209',.45);
+  s+=W('M66,258 C60,232 66,206 80,198 C94,206 100,232 94,258 Z',.85);
+  s+=L('M74,258 C72,240 76,222 80,214 C84,222 88,240 86,258',.5)+L('M76,258 L76,244 M84,258 L84,244',.55);
+  s+=W('M68,182 L65,164 L76,175 Z',.7)+W('M92,182 L95,164 L84,175 Z',.7)+L('M68,177 L67.5,170 L72,175 M92,177 L92.5,170 L88,175',.4);
+  s+=W('M64,182 C68,174 92,174 96,182 L80,203 Z',.85);
+  s+=L('M68,186 C73,190 77,194 80,200 M92,186 C87,190 83,194 80,200',.45);
+  s+=C(74,185,1.1,.5,'#2b2730')+C(86,185,1.1,.5,'#2b2730')+C(80,201.5,1.4,.5,'#2b2730');
+  // Hérisson : les piquants en étoile, puis le museau
+  let pq='';for(let i=0;i<=22;i++){const a=Math.PI*(1.04+i*0.86/22),r=i%2?13:19;pq+=(i?' L':'M')+r2(138+r*Math.cos(a))+','+r2(262+r*Math.sin(a))}
+  s+=W(pq+' L150,264 L124,264 Z',.8);
+  s+=W('M146,264 C150,252 164,254 170,261 C166,266 154,268 146,266 Z',.8)+C(160,259,.9,.5,'#2b2730')+C(170.5,261,1.4,.5,'#2b2730');
+  s+=L('M128,266 L128,270 M134,266 L134,270 M146,266 L146,270 M152,266 L152,270',.6);
+  // Champignons
+  const champi=(x,y,k)=>W(`M${x-3*k},${y} L${x-2.5*k},${y-7*k} L${x+2.5*k},${y-7*k} L${x+3*k},${y} Z`,.7)+W(`M${x-9*k},${y-7*k} C${x-9*k},${y-17*k} ${x+9*k},${y-17*k} ${x+9*k},${y-7*k} Z`,.8)+[[-4.5,-10],[1,-13],[4.5,-9.5]].map(([a,b])=>C(r2(x+a*k),r2(y+b*k),r2(1.4*k),.5)).join('');
+  s+=champi(108,270,1)+champi(120,272,.7)+champi(186,262,.9);
+  // Glands
+  const gland=(x,y)=>W(`M${x-3},${y} C${x-3},${y+6} ${x+3},${y+6} ${x+3},${y} Z`,.6)+W(`M${x-3.6},${y} C${x-3.6},${y-3.5} ${x+3.6},${y-3.5} ${x+3.6},${y} Z`,.6)+L(`M${x},${y-3} L${x+.8},${y-5}`,.5);
+  s+=gland(54,266)+gland(62,270)+gland(170,276);
+  // Touffes d'herbe
+  for(const x of [26,44])s+=L(`M${x-3},${x%3?246:252} l2,-5 M${x},${x%3?246:252} l0,-6 M${x+3},${x%3?246:252} l-2,-5`,.5);
+  // Feuilles qui tombent
+  s+=feuille(60,58,1.2,30)+erable(84,72,1.1,-20)+feuille(100,140,1.1,-40)+erable(126,112,1.2,15)+feuille(44,160,1.1,60)+erable(160,140,1.1,-10)+feuille(118,180,1,20)+erable(52,200,1,35)+feuille(150,196,1.1,-25)+erable(98,98,.9,50);
+  // Tout reste dans le cadre aux coins arrondis, tracé par-dessus.
+  return page(`<defs><clipPath id="cadreForet"><rect x="10" y="10" width="190" height="270" rx="7"/></clipPath></defs><g clip-path="url(#cadreForet)">${s}</g>`+cadre());
+}
+
+// ---------- Mots mêlés : grille vide et lignes pour la liste ----------
+function motsMeles(){
+  let s='';const n=12,t=12,x0=105-n*t/2,y0=24;
+  s+=`<rect x="${x0}" y="${y0}" width="${n*t}" height="${n*t}" rx="3" stroke-width=".9"/>`;
+  for(let i=1;i<n;i++)s+=`<path d="M${x0+i*t},${y0} L${x0+i*t},${y0+n*t} M${x0},${y0+i*t} L${x0+n*t},${y0+i*t}" stroke-width=".35"/>`;
+  // Liste des mots : deux colonnes de cinq lignes, chacune précédée d'un rond à cocher.
+  for(let c=0;c<2;c++)for(let l=0;l<5;l++){const x=30+c*80,y=190+l*16;
+    s+=`<circle cx="${x}" cy="${y-1.6}" r="2.6" stroke-width=".55"/><path d="M${x+6},${y} L${x+66},${y}" stroke-width=".4"/>`}
+  // Petites étoiles et feuilles dans les coins
+  const etoile=(x,y,r)=>{let p='';for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,rr=i%2?r*.45:r;p+=(i?' L':'M')+r2(x+rr*Math.cos(a))+','+r2(y+rr*Math.sin(a))}return `<path d="${p} Z" stroke-width=".6"/>`};
+  s+=etoile(20,20,5)+etoile(190,20,5)+etoile(20,276,4)+etoile(190,276,4);
+  return page(s,pied(105));
+}
+
 module.exports={
+  'coloriage-foret':{titre:'Coloriage des animaux de la forêt',fichier:'coloriage.pdf',pages:()=>[foret()]},
+  'mots-meles-ami':{titre:'Mots mêlés, grille vide et liste',fichier:'modele.pdf',pages:()=>[motsMeles()]},
   'coloriage-fonds-marins':{titre:'Coloriage des fonds marins',fichier:'coloriage.pdf',pages:()=>[fondsMarins()]},
   'dominos-illustres':{titre:'Dominos illustrés, 28 dominos et légende',fichier:'modele.pdf',pages:()=>[dominos()]},
   'coloriage-mandala':{titre:'Coloriage mandala',fichier:'coloriage.pdf',pages:()=>[mandala()]},

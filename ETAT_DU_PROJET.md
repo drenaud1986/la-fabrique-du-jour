@@ -135,6 +135,16 @@ Le projet est au stade du prototype haute fidélité navigable. La recherche et 
 - Taille indiquée pour « Tout garder pour le hors ligne » : environ 30 Mo une fois les images du lot 3 importées.
 - Images : les 39 planches, générées avec `outils/prompts-lot-3.txt`, ont été découpées et importées le 8 décembre 2026 (originaux dans `images-a-importer/importees/`). Service worker `v27`.
 
+## Lot 5 : rentrée, automne et Halloween (9 décembre 2026)
+
+- 39 fiches pour septembre-octobre 2027 : 18 autour de l’automne et d’Halloween (renard et hibou en origami, feuilles, pommes de pin, chauves-souris, fantômes et momie en bocal avec bougie LED, araignée pompon, masque de chat, sac à bonbons) et 21 pour la rentrée et toute l’année (organiseur de bureau, porte-revues, couverture de carnet, calendrier perpétuel, trousse en brique de lait, roue à messages codés, labyrinthe en boîte, tirelire en papier mâché…). Elles occupent 39 des 61 jours; 26 sont placées à des dates choisies (la rentrée le 1er septembre, Halloween sur les dix derniers jours d’octobre). Quatre anciens ateliers d’automne gardent une date, dont la lanterne citrouille le 31 octobre.
+- Deux nouveaux PDF sans texte dans `outils/coloriages/dessins.js` : le **coloriage des animaux de la forêt** (renard, hérisson, chouette, écureuil, feuilles qui tombent) et la **grille de mots mêlés** (12 × 12 cases vides et dix lignes pour la liste des mots).
+- Nouvelle collection « La rentrée » (onze collections); la collection « Halloween et automne » passe de 5 à 23 idées; neuf mots de matériel traduits de plus.
+- Deux contrôles de plus dans le testeur (collections de la rentrée et d’Halloween, PDF des mots mêlés) : 32 contrôles.
+- Correctif : la ligne « Coût estimé » des fiches restait en français dans la version anglaise; elle est maintenant traduite.
+- Taille indiquée pour « Tout garder pour le hors ligne » : environ 45 Mo une fois les images du lot 5 importées. Service worker `v29`.
+- Images : les 39 planches du lot 5 ont été générées dans `images-a-importer/`; les modèles imprimables ont été joints pour coloriage-foret et mots-meles-ami. Contrôle : 39 noms attendus présents, toutes lisibles en 1774 × 887 px (grille 3 × 2, cases 4:3). Elles ont été découpées et importées le 9 décembre 2026 (grilles régulières vérifiées; originaux dans `images-a-importer/importees/`).
+
 ## Lot 4 : vacances d’été (8 décembre 2026)
 
 - 39 fiches pour juillet-août 2027 : 19 autour de l’été (plage, bois flotté, voyage, 14 Juillet avec le feu d’artifice au rouleau) et 20 pour toute l’année (peinture, construction, jeux, histoires, couture, modelage). Elles occupent 39 des 62 jours de juillet-août; seize idées d’été sont placées à des dates choisies.

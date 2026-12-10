@@ -75,6 +75,9 @@ const noter=(nom,ok,detail='')=>{resultats.push({nom,ok,detail});console.log(`${
       return (etapes===5&&!!$('[data-save-creation]'))||('étapes : '+etapes)`));
     await controle('Fin d’atelier : grande zone « Ajouter ma photo »',avec(`return !!$('label.photo-drop')||'zone photo absente'`));
     await controle('Carnet : la création est gardée, statistiques visibles',avec(`await clic('[data-save-creation]');await attendre(400);const cartes=$$('.notebook-card').length;const stats=$$('main .stat-card').length;return cartes===1&&stats===4||('cartes '+cartes+', statistiques '+stats)`));
+    await controle('Partage : bandeau après l’ajout, image Polaroid 1080 × 1350 prête',avec(`for(let n=0;n<15&&!$('.share-banner');n++)await attendre(200);const bandeau=$('.share-banner [data-share-creation]');if(!bandeau)return 'bandeau absent';if(!$$('.notebook-card [data-share-creation]').length)return 'bouton Partager absent sur la carte';
+      await clic(bandeau);for(let n=0;n<30&&!$('#shareImage').naturalWidth;n++)await attendre(200);const im=$('#shareImage'),ok=$('#shareDialog').open&&im.naturalWidth===1080&&im.naturalHeight===1350&&!$('[data-share-save]').disabled;
+      await clic('[data-share-close]');return (ok&&!$('#shareDialog').open)||('image '+im.naturalWidth+'×'+im.naturalHeight)`));
     await controle('Carnet : la photo s’agrandit, le titre ouvre l’activité et le retour ramène au carnet',avec(`await clic('.notebook-card [data-zoom]');const grand=$('#zoomDialog').open;$('#zoomDialog').close();
       const titre=$('.notebook-card .title-link')?.textContent;if(!titre)return 'titre non cliquable';await clic('.notebook-card .title-link');const fiche=$('main h2').textContent,retour=$('[data-back]').textContent;
       await clic('[data-back]');return grand&&fiche===titre&&/carnet/.test(retour)&&!!$('.notebook-card')||('agrandie '+grand+', fiche «'+fiche+'», retour «'+retour+'»')`));
@@ -127,6 +130,16 @@ const noter=(nom,ok,detail='')=>{resultats.push({nom,ok,detail});console.log(`${
       return /^printed template, scissors, split pin/.test(texte)||texte`));
     await controle('Mise à jour : plus de bandeau à cliquer',avec(`return !$('#updateBanner')||'bandeau encore présent'`));
 
+    await controle('Réglages : lien vers la page de présentation',avec(`await clic('#headerSettings');const a=$('a.presentation-link');return (a&&a.getAttribute('href')==='presentation.html')||'lien absent'`));
+    await ouvrir('/presentation.html');
+    await controle('Présentation : six captures chargées, puis en anglais',avec(`await attendre(300);const imgs=$$('#shots img');imgs.forEach(im=>im.loading='eager');
+      await Promise.all(imgs.map(im=>im.complete?0:new Promise(r=>{im.onload=im.onerror=r;setTimeout(r,4000)})));
+      if(imgs.length!==6||imgs.some(im=>!im.naturalWidth))return 'captures FR : '+imgs.filter(im=>im.naturalWidth).length+'/'+imgs.length;
+      await clic('[data-lang="en"]');const en=$$('#shots img');en.forEach(im=>im.loading='eager');
+      await Promise.all(en.map(im=>im.complete?0:new Promise(r=>{im.onload=im.onerror=r;setTimeout(r,4000)})));
+      const ok=document.documentElement.lang==='en'&&$('[data-t="aboutTitle"]').textContent==='About'&&en.every(im=>/\\/en-/.test(im.src)&&im.naturalWidth);
+      await clic('[data-lang="fr"]');return ok||'anglais incomplet'`));
+    await ouvrir('/');
     noter('Aucune erreur JavaScript pendant le parcours',!erreurs.length,erreurs.slice(0,3).join(' | '));
     ws.close();
     const echecs=resultats.filter(r=>!r.ok).length;

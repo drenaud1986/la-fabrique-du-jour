@@ -72,25 +72,46 @@
   ],
   "screenshots": [
     {
-      "src": "assets/screenshots/accueil.webp",
-      "sizes": "824x1830",
+      "src": "assets/presentation/fr-1-accueil.webp",
+      "sizes": "585x1266",
       "type": "image/webp",
       "form_factor": "narrow",
-      "label": "L’idée du jour, à fabriquer aujourd’hui"
+      "label": "L’idée du jour, à l’accueil"
     },
     {
-      "src": "assets/screenshots/idee-du-jour.webp",
-      "sizes": "824x1830",
+      "src": "assets/presentation/fr-2-fiche.webp",
+      "sizes": "585x1266",
       "type": "image/webp",
       "form_factor": "narrow",
-      "label": "Une fiche avec le matériel et les étapes"
+      "label": "Une fiche claire : temps, difficulté, matériel"
     },
     {
-      "src": "assets/screenshots/collections.webp",
-      "sizes": "824x1830",
+      "src": "assets/presentation/fr-3-tutoriel.webp",
+      "sizes": "585x1266",
       "type": "image/webp",
       "form_factor": "narrow",
-      "label": "Des collections pour Noël, Pâques, la nature…"
+      "label": "Le pas à pas, une étape à la fois"
+    },
+    {
+      "src": "assets/presentation/fr-4-explorer.webp",
+      "sizes": "585x1266",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Explorer par envie ou par matière"
+    },
+    {
+      "src": "assets/presentation/fr-5-collections.webp",
+      "sizes": "585x1266",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Des collections pour chaque saison"
+    },
+    {
+      "src": "assets/presentation/fr-6-carnet.webp",
+      "sizes": "585x1266",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Ton carnet de créations"
     }
   ]
 }

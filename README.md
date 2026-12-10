@@ -69,6 +69,8 @@ Une fiche retirée ne casse rien : les favoris, la progression et les imports qu
 Pendant le développement, le service worker sert la version en cache : après une modification, changer `CACHE` dans `sw.js`, ou désinscrire le service worker dans les outils du navigateur.
 - `serve.js` sert les fichiers statiques en local sur `127.0.0.1`.
 - `outils/creer-coloriages.js` crée les PDF à imprimer (coloriages, modèles) depuis les dessins de `outils/coloriages/dessins.js`, avec Edge ou Chrome sans fenêtre : `node outils/creer-coloriages.js`.
+- `presentation.html` est la page de présentation façon store (captures, résumé, fonctions, vie privée, installation), en français et en anglais; elle est reliée depuis Réglages → Installer l’application. Ses captures sont dans `assets/presentation/` (aussi déclarées dans `manifest.webmanifest` pour la fenêtre d’installation).
+- `outils/creer-captures.js` refait ces captures avec un profil de démonstration (prénom d’exemple, quatre créations dans le carnet) : `node outils/creer-captures.js`. À relancer quand l’apparence des écrans change.
 - `outils/tester.js` vérifie l’application automatiquement : `node outils/tester.js` lance le serveur et Edge ou Chrome sans fenêtre, parcourt les écrans principaux (accueil, Explorer, un atelier jusqu’au carnet, Réglages, rappel de sauvegarde, anglais, hors ligne, images des ateliers) et affiche ✓ / ✗. Si le navigateur n’est pas trouvé, indiquer son chemin dans la variable `NAVIGATEUR`.
 
 Le prototype n’a pas de backend, de compte utilisateur ni de synchronisation automatique entre appareils. Les données restent dans le navigateur jusqu’à leur export manuel.

@@ -160,6 +160,20 @@ Le projet est au stade du prototype haute fidélité navigable. La recherche et 
 - Accueil : quand l’idée du jour a été terminée aujourd’hui, la carte dit bravo (avec le prénom s’il est connu), le bouton devient « Revoir l’activité », et une section « Des idées des jours passés » propose les trois idées les plus récentes des jours passés pas encore faites (ni terminées sur l’appareil, ni dans le carnet; jusqu’à 60 jours en arrière).
 - Nouvelle clé locale `fdj-finished` (jour de la dernière fin de chaque atelier), hors fichier de sauvegarde. Deux contrôles de plus dans le testeur : 28 contrôles. Service worker `v28`.
 
+## Page de présentation (10 décembre 2026)
+
+- `presentation.html` : une page façon store, autonome (même palette Soft Creative), en français et en anglais (bouton FR/EN, langue de l’application reprise) : icône, chiffres clés (254 ateliers, 12 sortes, gratuite, FR · EN), bouton « Ouvrir l’application » et installation directe quand le navigateur le permet, six captures défilantes, À propos, « Ce que tu y trouves », « Pour les parents » (vie privée, pensée pour les 9-14 ans), « Comment l’installer ? » (Android, iPhone et iPad) et informations.
+- Captures : `node outils/creer-captures.js` (Edge ou Chrome sans fenêtre, profil de démonstration sans donnée réelle) crée `assets/presentation/<fr|en>-<n>-<écran>.webp` (585 × 1266 px) : accueil, fiche, tutoriel, Explorer, collections, carnet. Les captures françaises sont aussi dans le manifeste (`screenshots`).
+- Lien « Voir la présentation de l’application » dans Réglages → Installer l’application.
+- Service worker `v30` : `presentation.html` est mise en cache, et une navigation vers elle ne renvoie plus l’accueil. Deux contrôles de plus dans le testeur : 34 contrôles.
+
+## Partager une création (10 décembre 2026)
+
+- Image « Polaroid » choisie parmi deux maquettes : 1080 × 1350 px (4:5), dessinée sur l'appareil dans un canvas (`drawShareImage` dans `index.html`). En haut « Atelier terminé », « Bravo <prénom>, tu l'as fabriqué ! » (sans prénom s'il n'est pas renseigné) et le nom de l'atelier; au centre la photo de l'enfant dans un polaroid penché (sinon l'image du résultat de l'atelier), avec washi tape, rosette « Bravo ! », date et petit mot du carnet; les fiertés gagnées avec cette création; en bas le logo et « La Fabrique du Jour ». Photo en paysage : cadre 4:3; carrée ou en hauteur : cadre carré.
+- Où : un bandeau « Partager ma création » en haut du carnet juste après « Garder dans mon carnet », et un bouton « Partager » sur chaque carte de « Mes créations ». La fenêtre montre l'aperçu, « Partager » (menu de partage du téléphone : SMS, WhatsApp, e-mail…, seulement si le navigateur sait partager une image) et « Enregistrer l'image » (fichier PNG).
+- Rien n'est envoyé automatiquement : l'image n'existe que sur l'appareil jusqu'à ce que l'enfant choisisse une application. En anglais, les textes de l'image sont traduits; la date reste celle écrite dans le carnet.
+- Service worker `v31`. Un contrôle de plus dans le testeur : 35 contrôles.
+
 ## Limites du prototype
 
 - Toutes les données restent dans le navigateur. Effacer ses données de site peut supprimer le carnet et les réglages.

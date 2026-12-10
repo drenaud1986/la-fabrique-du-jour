@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FFF8F1">
+  <meta name="description" content="La Fabrique du Jour : chaque jour, une idée de création manuelle à fabriquer, pour les 9-14 ans. Gratuite, sans publicité, sans compte, même hors connexion.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <title>La Fabrique du Jour — Présentation</title>
+  <!-- Page de présentation façon store. Captures : node outils/creer-captures.js (assets/presentation/). -->
+  <style>
+    :root { color-scheme:light; --ink:#352F38; --muted:#5C5660; --line:#E7DEE8; --paper:#FFF8F1; --plum:#49384F; --lilac:#E8DDF7; --peach:#FFD8C8; --sage:#DDEBDD; --surface:#FFFFFF; --shadow:0 8px 24px rgba(73,56,79,.07); --shadow-raised:0 14px 34px rgba(73,56,79,.12); }
+    * { box-sizing:border-box }
+    html { scroll-behavior:smooth }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.55 "Trebuchet MS", system-ui, sans-serif }
+    a { color:var(--plum) }
+    :focus-visible { outline:3px solid var(--plum); outline-offset:3px; border-radius:8px }
+    .wrap { max-width:980px; margin:0 auto; padding:0 1.15rem }
+    .bar { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:.9rem 0; border-bottom:1px solid var(--line) }
+    .bar a.back { display:inline-flex; align-items:center; gap:.4rem; min-height:44px; font-weight:700; text-decoration:none }
+    .lang { display:flex; gap:.25rem; background:var(--surface); border:1px solid var(--line); border-radius:99px; padding:.2rem }
+    .lang button { min-height:40px; min-width:52px; border:0; border-radius:99px; background:transparent; color:var(--muted); font:inherit; font-weight:700; cursor:pointer }
+    .lang button[aria-pressed="true"] { background:var(--lilac); color:var(--plum) }
+
+    .head { display:grid; grid-template-columns:auto 1fr; gap:1.1rem 1.3rem; align-items:center; padding:2rem 0 1.2rem }
+    .head img { width:112px; height:112px; border-radius:26px; box-shadow:var(--shadow-raised) }
+    h1 { margin:0; color:var(--plum); font-size:clamp(1.7rem,6vw,2.5rem); line-height:1.08; letter-spacing:-.035em }
+    .tagline { margin:.3rem 0 0; font-size:1.12rem; color:var(--ink) }
+    .by { margin:.35rem 0 0; color:var(--muted); font-size:.92rem }
+    .actions { grid-column:1 / -1; display:flex; flex-wrap:wrap; gap:.7rem; align-items:center }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:.45rem; min-height:50px; padding:.7rem 1.35rem; border-radius:16px; border:1px solid var(--plum); background:var(--plum); color:#fff; font:inherit; font-weight:700; text-decoration:none; cursor:pointer }
+    .btn.ghost { background:var(--surface); color:var(--plum); border-color:var(--line) }
+    .btn:hover { filter:brightness(1.08) }
+    .installed { margin:0; color:var(--muted) }
+
+    .facts { display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid var(--line); border-bottom:1px solid var(--line); margin:.6rem 0 0 }
+    .facts div { padding:.9rem .4rem; text-align:center; display:flex; flex-direction:column; gap:.1rem }
+    .facts div + div { border-left:1px solid var(--line) }
+    .facts b { color:var(--plum); font-size:1.25rem; line-height:1.2 }
+    .facts span { color:var(--muted); font-size:.85rem }
+
+    .shots-zone { position:relative; margin:1.6rem 0 .4rem }
+    .shots { display:flex; gap:1rem; overflow-x:auto; scroll-snap-type:x mandatory; padding:.4rem .2rem 1rem; scrollbar-width:thin }
+    .shots figure { flex:0 0 auto; width:min(62vw,236px); margin:0; scroll-snap-align:start }
+    .shots img { display:block; width:100%; height:auto; aspect-ratio:585/1266; object-fit:cover; border-radius:22px; border:1px solid var(--line); background:var(--surface); box-shadow:var(--shadow) }
+    .shots figcaption { margin-top:.55rem; font-size:.92rem; color:var(--ink); line-height:1.35 }
+    .scroll-btn { position:absolute; top:42%; width:46px; height:46px; border-radius:99px; border:1px solid var(--line); background:var(--surface); color:var(--plum); font-size:1.3rem; box-shadow:var(--shadow-raised); cursor:pointer; display:none }
+    .scroll-btn.prev { left:-.6rem } .scroll-btn.next { right:-.6rem }
+    @media (min-width:760px) and (hover:hover) { .scroll-btn { display:block } }
+
+    section.block { padding:1.4rem 0; border-top:1px solid var(--line) }
+    section.block:first-of-type { border-top:0 }
+    h2 { margin:0 0 .7rem; color:var(--plum); font-size:1.35rem; letter-spacing:-.02em }
+    .about p { max-width:68ch; margin:.4rem 0 }
+    .features { list-style:none; padding:0; margin:.4rem 0 0; display:grid; grid-template-columns:repeat(auto-fill,minmax(270px,1fr)); gap:.8rem }
+    .features li { display:grid; grid-template-columns:44px 1fr; gap:.8rem; align-items:start; background:var(--surface); border:1px solid var(--line); border-radius:22px; padding:1rem }
+    .features .ico { width:44px; height:44px; border-radius:14px; display:grid; place-items:center; font-size:1.35rem }
+    .features li:nth-child(4n+1) .ico { background:var(--lilac) } .features li:nth-child(4n+2) .ico { background:var(--peach) }
+    .features li:nth-child(4n+3) .ico { background:var(--sage) } .features li:nth-child(4n) .ico { background:#F8F1F8 }
+    .features strong { display:block; color:var(--plum); margin-bottom:.15rem }
+    .features span { color:var(--muted); font-size:.95rem }
+    .duo { display:grid; grid-template-columns:1fr 1fr; gap:1rem }
+    .card { background:var(--surface); border:1px solid var(--line); border-radius:22px; padding:1.1rem 1.2rem }
+    .card.soft { background:var(--lilac); border-color:transparent }
+    .card h3 { margin:0 0 .4rem; color:var(--plum); font-size:1.05rem }
+    .card ul, .card ol { margin:.3rem 0 0; padding-left:1.2rem }
+    .card li { margin:.3rem 0 }
+    .info { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:0; margin:0 }
+    .info div { padding:.75rem 0; border-bottom:1px solid var(--line) }
+    .info dt { color:var(--muted); font-size:.88rem }
+    .info dd { margin:.1rem 0 0; font-weight:700 }
+    footer { padding:1.6rem 0 2.4rem; color:var(--muted); font-size:.9rem; text-align:center }
+    [hidden] { display:none !important }
+    @media (max-width:640px) {
+      .head { grid-template-columns:1fr; text-align:center; justify-items:center; padding-top:1.5rem }
+      .head img { width:96px; height:96px; border-radius:22px }
+      .actions { justify-content:center }
+      .actions .btn { flex:1 1 100% }
+      .facts { grid-template-columns:repeat(2,1fr) }
+      .facts div:nth-child(3) { border-left:0 }
+      .facts div:nth-child(n+3) { border-top:1px solid var(--line) }
+      .duo { grid-template-columns:1fr }
+    }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="bar" aria-label="Navigation">
+      <a class="back" href="./" data-t="back">← Ouvrir l’application</a>
+      <div class="lang" role="group" aria-label="Langue / Language">
+        <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </nav>
+
+    <main>
+      <header class="head">
+        <img src="assets/icons/icon-512.png" alt="" width="112" height="112">
+        <div>
+          <h1>La Fabrique du Jour</h1>
+          <p class="tagline" data-t="tagline">Une idée, puis on fabrique.</p>
+          <p class="by" data-t="by">Créations manuelles pour les 9-14 ans · par David RENAUD</p>
+        </div>
+        <div class="actions">
+          <button class="btn" type="button" id="installBtn" hidden data-t="install">📲 Installer l’application</button>
+          <a class="btn" href="./" id="openBtn" data-t="open">Ouvrir l’application</a>
+          <a class="btn ghost" href="#installer" id="howBtn" data-t="how">Comment l’installer ?</a>
+          <p class="installed" id="installedNote" hidden data-t="installed">✅ L’application est déjà installée sur cet appareil.</p>
+        </div>
+      </header>
+
+      <div class="facts">
+        <div><b>254</b><span data-t="f1">ateliers</span></div>
+        <div><b>12</b><span data-t="f2">sortes de créations</span></div>
+        <div><b data-t="f3b">Gratuite</b><span data-t="f3">sans publicité</span></div>
+        <div><b>FR · EN</b><span data-t="f4">langues</span></div>
+      </div>
+
+      <div class="shots-zone">
+        <div class="shots" id="shots" role="list" aria-label="Captures d’écran" tabindex="0"></div>
+        <button class="scroll-btn prev" type="button" data-scroll="-1" aria-label="Captures précédentes">‹</button>
+        <button class="scroll-btn next" type="button" data-scroll="1" aria-label="Captures suivantes">›</button>
+      </div>
+
+      <section class="block about" aria-labelledby="aboutTitle">
+        <h2 id="aboutTitle" data-t="aboutTitle">À propos</h2>
+        <p data-t="about1">Chaque jour, La Fabrique du Jour propose une nouvelle idée à fabriquer de ses mains : un bracelet, une carte pop-up, un petit animal en argile, une lanterne en papier… Les étapes sont courtes, illustrées, et se font avec du matériel simple qu’on a souvent déjà à la maison.</p>
+        <p data-t="about2">Tu as raté un jour ? Aucun souci : les idées des jours précédents restent là, et plus de 250 ateliers t’attendent dans le catalogue. Ici, pas de série à tenir ni de compétition : on crée à son rythme, pour le plaisir.</p>
+      </section>
+
+      <section class="block" aria-labelledby="featTitle">
+        <h2 id="featTitle" data-t="featTitle">Ce que tu y trouves</h2>
+        <ul class="features">
+          <li><span class="ico" aria-hidden="true">☀️</span><div><strong data-t="ft1">L’idée du jour</strong><span data-t="fd1">Une nouvelle création chaque jour, et celles de la semaine passée.</span></div></li>
+          <li><span class="ico" aria-hidden="true">🪜</span><div><strong data-t="ft2">Pas à pas illustré</strong><span data-t="fd2">Cinq étapes en images, une à la fois, avec l’objet fini en photo.</span></div></li>
+          <li><span class="ico" aria-hidden="true">🧭</span><div><strong data-t="ft3">Explorer et collections</strong><span data-t="fd3">Papier, bijoux, origami, couture… et des collections : Noël, Halloween, la rentrée.</span></div></li>
+          <li><span class="ico" aria-hidden="true">✂️</span><div><strong data-t="ft4">Avec ce que tu as</strong><span data-t="fd4">Note ton matériel et trouve en un geste les idées qui l’utilisent.</span></div></li>
+          <li><span class="ico" aria-hidden="true">📔</span><div><strong data-t="ft5">Ton carnet privé</strong><span data-t="fd5">Garde tes créations avec ta photo et découvre tes petites fiertés.</span></div></li>
+          <li><span class="ico" aria-hidden="true">🖨️</span><div><strong data-t="ft6">À imprimer</strong><span data-t="fd6">Des coloriages, mots mêlés et modèles en PDF pour certains ateliers.</span></div></li>
+          <li><span class="ico" aria-hidden="true">📴</span><div><strong data-t="ft7">Même sans connexion</strong><span data-t="fd7">Les ateliers de la semaine restent disponibles hors ligne.</span></div></li>
+          <li><span class="ico" aria-hidden="true">🌍</span><div><strong data-t="ft8">Français et anglais</strong><span data-t="fd8">Toute l’application, fiches comprises, dans les deux langues.</span></div></li>
+        </ul>
+      </section>
+
+      <section class="block" aria-labelledby="parentsTitle">
+        <h2 id="parentsTitle" data-t="parentsTitle">Pour les parents</h2>
+        <div class="duo">
+          <div class="card soft">
+            <h3 data-t="p1t">🔒 Rien ne quitte l’appareil</h3>
+            <ul>
+              <li data-t="p1a">Aucun compte, aucune inscription, aucune publicité.</li>
+              <li data-t="p1b">Le prénom, les photos et la progression restent sur le téléphone ou la tablette.</li>
+              <li data-t="p1c">Une sauvegarde manuelle permet de tout transférer vers un autre appareil.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3 data-t="p2t">🧡 Pensée pour les 9-14 ans</h3>
+            <ul>
+              <li data-t="p2a">Un ton rassurant, sans classement ni sentiment de retard.</li>
+              <li data-t="p2b">Des gestes adaptés à l’âge : ciseaux à bouts ronds, étapes courtes.</li>
+              <li data-t="p2c">Testée avec une utilisatrice de 11 ans, qui a aussi choisi le style et l’icône.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="block" id="installer" aria-labelledby="installTitle">
+        <h2 id="installTitle" data-t="installTitle">Comment l’installer ?</h2>
+        <p class="about" data-t="installIntro">Pas besoin de store : l’application s’installe depuis le navigateur, en quelques secondes, et se met à jour toute seule.</p>
+        <div class="duo">
+          <div class="card">
+            <h3 data-t="andT">Android (Chrome, Edge…)</h3>
+            <ol>
+              <li data-t="and1">Ouvre l’application dans le navigateur.</li>
+              <li data-t="and2">Touche le menu ⋮, puis « Installer l’application » ou « Ajouter à l’écran d’accueil ».</li>
+              <li data-t="and3">Confirme : l’icône apparaît avec tes autres applications.</li>
+            </ol>
+          </div>
+          <div class="card">
+            <h3 data-t="iosT">iPhone et iPad (Safari)</h3>
+            <ol>
+              <li data-t="ios1">Ouvre l’application dans Safari.</li>
+              <li data-t="ios2">Touche le bouton Partager (le carré avec une flèche vers le haut).</li>
+              <li data-t="ios3">Choisis « Sur l’écran d’accueil », puis « Ajouter ».</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="block" aria-labelledby="infoTitle">
+        <h2 id="infoTitle" data-t="infoTitle">Informations</h2>
+        <dl class="info">
+          <div><dt data-t="i1">Créateur</dt><dd>David RENAUD</dd></div>
+          <div><dt data-t="i2">Âge</dt><dd data-t="i2v">9 à 14 ans</dd></div>
+          <div><dt data-t="i3">Prix</dt><dd data-t="i3v">Gratuite, sans achat intégré</dd></div>
+          <div><dt data-t="i4">Langues</dt><dd data-t="i4v">Français, anglais</dd></div>
+          <div><dt data-t="i5">Appareils</dt><dd data-t="i5v">Téléphone, tablette, ordinateur</dd></div>
+          <div><dt data-t="i6">Hors ligne</dt><dd data-t="i6v">Environ 45 Mo pour tout garder</dd></div>
+        </dl>
+      </section>
+    </main>
+
+    <footer data-t="footer">La Fabrique du Jour · créée par David RENAUD · les images des ateliers sont générées par IA.</footer>
+  </div>
+
+  <script>
+    // Captures : assets/presentation/<langue>-<n>-<écran>.webp
+    const SHOTS=[['1-accueil','L’idée du jour, à l’accueil','The idea of the day, on the home screen'],['2-fiche','Une fiche claire : temps, difficulté, matériel','A clear card: time, difficulty, supplies'],['3-tutoriel','Le pas à pas, une étape à la fois','Step by step, one step at a time'],['4-explorer','Explorer par envie ou par matière','Explore by mood or material'],['5-collections','Des collections pour chaque saison','Collections for every season'],['6-carnet','Ton carnet de créations','Your creations notebook']];
+    const EN={back:'← Open the app',tagline:'One idea, then let’s make it.',by:'Hands-on crafts for ages 9-14 · by David RENAUD',install:'📲 Install the app',open:'Open the app',how:'How to install it?',installed:'✅ The app is already installed on this device.',
+      f1:'crafts',f2:'kinds of crafts',f3b:'Free',f3:'no ads',f4:'languages',aboutTitle:'About',
+      about1:'Every day, La Fabrique du Jour suggests a new idea to make with your hands: a bracelet, a pop-up card, a little clay animal, a paper lantern… The steps are short, illustrated, and use simple supplies you often already have at home.',
+      about2:'Missed a day? No problem: the ideas from the previous days are still there, and more than 250 crafts are waiting in the catalog. No streaks to keep and no competition: you create at your own pace, just for fun.',
+      featTitle:'What you’ll find',ft1:'The idea of the day',fd1:'A new craft every day, plus those from the past week.',ft2:'Illustrated step by step',fd2:'Five steps in pictures, one at a time, with a photo of the finished object.',ft3:'Explore and collections',fd3:'Paper, jewelry, origami, sewing… and collections: Christmas, Halloween, back to school.',ft4:'With what you have',fd4:'List your supplies and find the ideas that use them in one tap.',ft5:'Your private notebook',fd5:'Keep your creations with your photo and discover your little prides.',ft6:'Ready to print',fd6:'Coloring pages, word searches and templates in PDF for some crafts.',ft7:'Even offline',fd7:'This week’s crafts stay available without a connection.',ft8:'French and English',fd8:'The whole app, craft cards included, in both languages.',
+      parentsTitle:'For parents',p1t:'🔒 Nothing leaves the device',p1a:'No account, no sign-up, no ads.',p1b:'The name, photos and progress stay on the phone or tablet.',p1c:'A manual backup lets you move everything to another device.',p2t:'🧡 Designed for ages 9-14',p2a:'A reassuring tone, with no rankings and no feeling of falling behind.',p2b:'Age-appropriate gestures: round-tip scissors, short steps.',p2c:'Tested with an 11-year-old user, who also chose the style and the icon.',
+      installTitle:'How to install it?',installIntro:'No store needed: the app installs from the browser in a few seconds and updates itself.',andT:'Android (Chrome, Edge…)',and1:'Open the app in the browser.',and2:'Tap the ⋮ menu, then “Install app” or “Add to Home screen”.',and3:'Confirm: the icon appears with your other apps.',iosT:'iPhone and iPad (Safari)',ios1:'Open the app in Safari.',ios2:'Tap the Share button (the square with an arrow pointing up).',ios3:'Choose “Add to Home Screen”, then “Add”.',
+      infoTitle:'Information',i1:'Creator',i2:'Age',i2v:'9 to 14',i3:'Price',i3v:'Free, no in-app purchases',i4:'Languages',i4v:'French, English',i5:'Devices',i5v:'Phone, tablet, computer',i6:'Offline',i6v:'About 45 MB to keep everything',footer:'La Fabrique du Jour · created by David RENAUD · craft images are AI-generated.'};
+    const LABELS={fr:{title:'La Fabrique du Jour — Présentation',shots:'Captures d’écran',prev:'Captures précédentes',next:'Captures suivantes',lang:'Langue'},en:{title:'La Fabrique du Jour — Overview',shots:'Screenshots',prev:'Previous screenshots',next:'Next screenshots',lang:'Language'}};
+    const FR={};document.querySelectorAll('[data-t]').forEach(el=>{FR[el.dataset.t]=el.textContent});
+    const shots=document.querySelector('#shots');
+    let lang='fr';try{const saved=JSON.parse(localStorage.getItem('fdj-language'));lang=saved==='en'||saved==='fr'?saved:(navigator.language||'').startsWith('fr')?'fr':'en'}catch{lang=(navigator.language||'').startsWith('fr')?'fr':'en'}
+    function apply(l){lang=l;document.documentElement.lang=l;document.title=LABELS[l].title;
+      document.querySelectorAll('[data-t]').forEach(el=>{el.textContent=(l==='en'?EN:FR)[el.dataset.t]??FR[el.dataset.t]});
+      document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===l)));
+      shots.setAttribute('aria-label',LABELS[l].shots);document.querySelector('.scroll-btn.prev').setAttribute('aria-label',LABELS[l].prev);document.querySelector('.scroll-btn.next').setAttribute('aria-label',LABELS[l].next);
+      document.querySelector('.lang').setAttribute('aria-label',LABELS[l].lang);
+      shots.innerHTML=SHOTS.map(([f,fr,en])=>`<figure role="listitem"><img src="assets/presentation/${l}-${f}.webp" width="585" height="1266" alt="${l==='en'?en:fr}" loading="lazy"><figcaption>${l==='en'?en:fr}</figcaption></figure>`).join('')}
+    document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{apply(b.dataset.lang);try{localStorage.setItem('fdj-language',JSON.stringify(b.dataset.lang))}catch{}}));
+    document.querySelectorAll('[data-scroll]').forEach(b=>b.addEventListener('click',()=>shots.scrollBy({left:Number(b.dataset.scroll)*shots.clientWidth*.8,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})));
+    apply(lang);
+    // Installation : bouton direct quand le navigateur le permet, sinon les explications plus bas.
+    const installed=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+    if(installed){document.querySelector('#installedNote').hidden=false;document.querySelector('#howBtn').hidden=true}
+    let deferred=null;
+    addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;document.querySelector('#installBtn').hidden=false;document.querySelector('#openBtn').classList.add('ghost')});
+    document.querySelector('#installBtn').addEventListener('click',async()=>{if(!deferred)return;deferred.prompt();await deferred.userChoice.catch(()=>{});deferred=null;document.querySelector('#installBtn').hidden=true;document.querySelector('#openBtn').classList.remove('ghost')});
+    addEventListener('appinstalled',()=>{document.querySelector('#installBtn').hidden=true;document.querySelector('#installedNote').hidden=false;document.querySelector('#howBtn').hidden=true});
+    if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+  </script>
+</body>
+</html>

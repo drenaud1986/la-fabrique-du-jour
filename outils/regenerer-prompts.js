@@ -11,6 +11,7 @@ const data = JSON.parse(source.slice(at + marker.length).trim().replace(/;\s*$/,
 const start = html.indexOf('  const STYLE=');
 const end = html.indexOf('// PROMPTS-END', start);
 if (start < 0 || end < 0) throw new Error('Générateur de prompts introuvable');
-const build = new Function('data', 'date', `${html.slice(start, end)}\nreturn buildPrompts(data, date);`);
-const prompts = build(data, new Date().toLocaleDateString('fr-FR'));
+const texts = JSON.parse(fs.readFileSync(path.join(__dirname, 'prompts-creations.json'), 'utf8'));
+const build = new Function('data', 'texts', 'date', `${html.slice(start, end)}\nreturn buildPrompts(withPrompts(data, texts), date);`);
+const prompts = build(data, texts, new Date().toLocaleDateString('fr-FR'));
 fs.writeFileSync(path.join(__dirname, 'prompts-images.txt'), prompts, 'utf8');

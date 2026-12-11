@@ -70,6 +70,8 @@
   const STYLE='Photorealistic children\'s craft tutorial photograph. Natural soft window light, warm light-wood table, calm pastel props (lavender, peach, sage green, cream). Sharp focus, shallow depth of field.';
   const SHEET_COLUMNS=3,SHEET_ROWS=2;
   const isDemo=src=>/^assets\/creation-[^/]+\.webp$/.test(src||'');
+  // Ajoute à chaque atelier ses textes de génération (outils/prompts-creations.json), sans toucher aux données d'origine.
+  function withPrompts(data,prompts){return {...data,creations:data.creations.map(c=>prompts&&prompts[c.id]?{...c,...prompts[c.id]}:c)}}
   function buildPrompts(data,date){
     const list=data.creations;
     let text=`La Fabrique du Jour — images à générer (${date})
@@ -134,7 +136,7 @@ CONSIGNES GÉNÉRALES (valables pour tous les ateliers)
   }
 // PROMPTS-END
   const MARKER='window.FABRIQUE_CONTENU = ';
-  let root=null, header='', data=null;
+  let root=null, header='', data=null, prompts={};
   const $=s=>document.querySelector(s);
   const log=(text,kind='ok')=>{const li=document.createElement('li');li.className=kind;li.textContent=text;$('#log').append(li)};
 
@@ -144,6 +146,7 @@ CONSIGNES GÉNÉRALES (valables pour tous les ateliers)
     const file=await (await root.getFileHandle('creations.js')).getFile();const text=await file.text();
     const at=text.indexOf(MARKER);if(at<0)throw new Error('creations.js ne contient pas window.FABRIQUE_CONTENU');
     header=text.slice(0,at);data=JSON.parse(text.slice(at+MARKER.length).trim().replace(/;\s*$/,''));
+    try{prompts=JSON.parse(await (await (await (await root.getDirectoryHandle('outils')).getFileHandle('prompts-creations.json')).getFile()).text())}catch{prompts={};log('outils/prompts-creations.json introuvable : les prompts d’étapes seront vides.','skip')}
   }
   async function writeContent(){
     const handle=await root.getFileHandle('creations.js');const writable=await handle.createWritable();
@@ -162,7 +165,7 @@ CONSIGNES GÉNÉRALES (valables pour tous les ateliers)
   });
 
   $('#prompts').addEventListener('click',()=>{
-    const text=buildPrompts(data,new Date().toLocaleDateString('fr-FR'));
+    const text=buildPrompts(withPrompts(data,prompts),new Date().toLocaleDateString('fr-FR'));
     const url=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='prompts-images.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
   });
 

@@ -31,6 +31,11 @@ const server = http.createServer((req, res) => {
     return;
   }
   if (pathname === '/') pathname = '/index.html';
+  // Fichiers et dossiers cachés (.git, .claude, .gitignore…) : jamais servis.
+  if (pathname.split(/[\\/]/).some(part => part.startsWith('.') || /~\d/.test(part))) {
+    res.writeHead(404).end('Not found');
+    return;
+  }
 
   const file = path.resolve(root, `.${pathname}`);
   if (file !== root && !file.startsWith(root + path.sep)) {

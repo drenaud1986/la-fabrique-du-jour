@@ -174,6 +174,32 @@ Le projet est au stade du prototype haute fidélité navigable. La recherche et 
 - Rien n'est envoyé automatiquement : l'image n'existe que sur l'appareil jusqu'à ce que l'enfant choisisse une application. En anglais, les textes de l'image sont traduits; la date reste celle écrite dans le carnet.
 - Service worker `v31`. Un contrôle de plus dans le testeur : 35 contrôles.
 
+## Corrections après la revue de code (11 décembre 2026)
+
+- Sauvegarde : l'import accepte jusqu'à 10 000 créations et 500 Mo (avant : 500 créations et 100 Mo, qu'un carnet avec beaucoup de photos pouvait dépasser). L'export est fabriqué par `buildBackup()`, qui compte les photos illisibles : le message le dit (« … photo n'a pas pu être copiée ») au lieu de prétendre que la sauvegarde est complète. Le lien de téléchargement reste valable une minute.
+- Photos : la connexion IndexedDB est oubliée quand elle se ferme ou échoue (Safari en arrière-plan) et chaque opération est retentée une fois.
+- Anglais : le texte écrit par l'enfant (notes du carnet, marquées `translate="no"`) n'est plus traduit, et la traduction de secours ne remplace plus que des mots entiers (« beautiful » ne devient plus « bwatertiful »). Traduits : « ← Accueil », « ← Explorer », « ← Précédente », « ← Quitter et reprendre plus tard », « Retirer », la liste de matériel vide, « Avant de commencer, prépare : … » et trois textes alternatifs d'images.
+- Six contrôles de plus dans le testeur (41 à ce moment-là) : grosse sauvegarde importable, photo illisible signalée, aller-retour export puis import avec photo, fichier abîmé refusé sans rien toucher, note non traduite, libellés anglais. Service worker `v32`.
+
+## Points mineurs de la revue et creations.js allégé (11 décembre 2026)
+
+- Carnet : un double appui sur « Garder dans mon carnet » n'ajoute qu'une création. Chaque création garde aussi son jour (`day`, AAAA-MM-JJ, conservé par la sauvegarde JSON, champ facultatif) : la date s'affiche dans la langue choisie; les anciennes gardent leur texte d'origine.
+- Retour d'expérience : le message n'est plus effacé à l'envoi (la messagerie peut ne pas s'ouvrir).
+- Idée du jour hors calendrier : le compte des jours se fait en UTC, le changement d'heure ne fait plus revenir la même idée deux jours de suite.
+- Accessibilité : la barre de progression du tutoriel a un nom; la zone des messages reste en place entre deux messages (masquée par l'opacité) pour les lecteurs d'écran. Deux textes issus des fiches sont échappés comme les autres.
+- `creations.js` passe de 703 Ko à 558 Ko : les textes de génération d'images sont dans `outils/prompts-creations.json`, lu par `importer-images.html` et `regenerer-prompts.js` (`withPrompts`); `prompts-images.txt` régénéré est identique.
+- Testeur : 50 contrôles (dont un qui interdit le lookbehind des expressions régulières, inconnu de Safari avant iOS 16.4 : la frontière de mots du repli anglais capture le caractère précédent). Il ferme son navigateur par CDP (Edge relançait un processus qui restait ouvert et faussait le passage suivant) et refuse de démarrer si un ancien navigateur de test écoute encore; même fermeture dans `creer-captures.js`.
+
+## Partage depuis la fin, récap mensuel et matériel (11 décembre 2026)
+
+Conception : `docs/superpowers/specs/2026-12-11-recap-partage-materiel-design.md` ; plan : `docs/superpowers/plans/2026-12-11-recap-partage-materiel.md`.
+
+- Écran de fin : bouton « Partager » qui garde la création dans le carnet puis ouvre l'image Polaroid (rien ne s'ouvre si l'enregistrement échoue).
+- Récap mensuel : carte « Mon mois » dans Mes créations ; calendrier (lundi en premier, jours actifs en pastille pêche, aucun compteur de jours d'affilée), nombre d'ateliers et de sortes, mosaïque, mot doux, ateliers terminés, image du mois à partager ; flèches du premier mois actif jusqu'au mois en cours. Limite : `fdj-finished` ne garde que la dernière fin de chaque atelier.
+- « Avec mon matériel » : ateliers faisables, puis ceux où il manque une seule chose, avec rapprochement des noms de fournitures (52 idées au lieu de 17 avec cinq fournitures de base). Le raccourci ne filtre plus sur l'argile.
+- Petits restes de la revue : `serve.js` ne sert plus les fichiers cachés ; la page de présentation demande les six captures de sa langue pour qu'elles restent hors ligne.
+- Captures de présentation refaites. Relecture finale : une date impossible (2027-02-30) ne casse plus le carnet, le retour depuis une fiche ouverte dans le récap y ramène, un atelier disparu ne laisse pas de bouton vide, « eau » ne manque jamais, le serveur local refuse aussi les chemins en barre oblique inverse. Testeur : 72 contrôles.
+
 ## Limites du prototype
 
 - Toutes les données restent dans le navigateur. Effacer ses données de site peut supprimer le carnet et les réglages.

@@ -12,7 +12,8 @@
 //
 // Images : « image » est la photo du résultat, « imagesEtapes » une image par étape (dans le même ordre).
 // Elles sont remplies automatiquement par outils/importer-images.html à partir des images générées.
-// « promptImage » et « promptsEtapes » décrivent chaque image à générer (en anglais); l'application ne les affiche pas.
+// Les textes pour générer les images (en anglais) sont dans outils/prompts-creations.json (« promptImage », « promptsEtapes » par id);
+// l'application ne les télécharge pas.
 //
 // Calendrier : "AAAA-MM-JJ": "id de la création du jour". Un jour absent du calendrier reçoit une création par rotation.
 window.FABRIQUE_CONTENU = {
@@ -58,14 +59,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Ask for help with sharp scissors. Sewing is optional; glue works too."
       },
-      "promptImage": "a small handmade felt pouch in dusty pink with a cut-out felt initial, a folded note peeking out",
-      "promptsEtapes": [
-        "hands cutting two identical shapes from pink felt",
-        "hands gluing the sides of two felt pieces together",
-        "hands decorating a felt pouch with a cut-out felt letter",
-        "hands slipping a folded note into a finished felt pouch",
-        "hands holding the finished felt pouch with the note peeking out, gently pressing the edges"
-      ],
       "imagesEtapes": [
         "assets/creations/pocket/etape-1.webp",
         "assets/creations/pocket/etape-2.webp",
@@ -114,14 +107,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Do not eat the clay. Protect the table and wash your hands afterward. Ask an adult before baking anything."
       },
-      "promptImage": "a small white clay cat-shaped cone ring holder sitting in a little clay dish, rings on its ears and in the dish, on a bedside table",
-      "promptsEtapes": [
-        "hands rolling a small ball of white air-dry clay",
-        "hands flattening the base of a clay ball so it stands",
-        "hands pinching the top of the clay into a soft point and smoothing it",
-        "the cone now has two pinched ears and a cat face drawn with a toothpick, sitting in a small clay dish, drying next to its clay packet",
-        "hands touching the finished dry clay cat ring holder in its dish"
-      ],
       "imagesEtapes": [
         "assets/creations/clay/etape-1.webp",
         "assets/creations/clay/etape-2.webp",
@@ -171,14 +156,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use child-safe scissors and ask for help with thick paper."
       },
-      "promptImage": "a hand-painted bookmark with coral flowers and a yellow ribbon tassel next to a blue linen book",
-      "promptsEtapes": [
-        "hands cutting a long strip of thick cream paper with rounded-tip school scissors, a closed book beside it for size",
-        "hands drawing small pastel flowers and leaves with felt-tip markers on the bookmark strip",
-        "hands punching a neat round hole at the top of the decorated bookmark with a hole punch",
-        "hands threading a yellow ribbon through the hole and tying it",
-        "hands holding the finished bookmark with its yellow ribbon, ready to slip into a book"
-      ],
       "imagesEtapes": [
         "assets/creations/bookmark/etape-1.webp",
         "assets/creations/bookmark/etape-2.webp",
@@ -227,14 +204,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Small beads are not suitable for children who may put them in their mouths. Ask for help with the knot and scissors."
       },
-      "promptImage": "a colorful bead bracelet on a wrist with small dishes of sorted beads nearby",
-      "promptsEtapes": [
-        "hands cutting a piece of elastic cord",
-        "hands taping one end of the cord to the table",
-        "hands threading colorful beads onto the elastic cord",
-        "hands tying a double knot on a finished bead bracelet",
-        "hands holding up the finished bead bracelet"
-      ],
       "imagesEtapes": [
         "assets/creations/bracelet/etape-1.webp",
         "assets/creations/bracelet/etape-2.webp",
@@ -282,14 +251,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Ask for help if the paper is thick and hard to cut."
       },
-      "promptImage": "three paper flowers made from recycled paper in a small glass vase",
-      "promptsEtapes": [
-        "hands drawing one clear spiral with a pencil on plain scrap paper with no printed writing",
-        "hands cutting a spiral into a paper circle",
-        "hands rolling a paper spiral into a rose shape",
-        "hands securing the underside of the rolled paper flower with a small piece of tape and gently opening the petals",
-        "hands taping a rolled green paper stem under the paper flower"
-      ],
       "imagesEtapes": [
         "assets/creations/flower/etape-1.webp",
         "assets/creations/flower/etape-2.webp",
@@ -338,14 +299,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Make the cuts with child-safe scissors and an adult’s help."
       },
-      "promptImage": "an open pop-up card with a colorful drawing standing out in the middle",
-      "promptsEtapes": [
-        "hands folding a sheet of paper in half to make a card",
-        "hands cutting two small parallel slits on the fold",
-        "hands pushing the tab inward and gluing a drawing onto it",
-        "hands writing a message inside the decorated pop-up card",
-        "hands opening the finished pop-up card to show the drawing standing up"
-      ],
       "imagesEtapes": [
         "assets/creations/card/etape-1.webp",
         "assets/creations/card/etape-2.webp",
@@ -391,14 +344,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "No tools are needed. Choose paper thick enough to hold its shape."
       },
-      "promptImage": "a little folded origami box made of patterned paper with a star inside",
-      "promptsEtapes": [
-        "a square sheet of patterned paper placed color side down",
-        "hands folding the paper in half both ways and opening it",
-        "hands folding all four corners exactly to the center crease, then reopening the sheet",
-        "hands folding each of the four edges to the center and reopening them to leave clear crease lines",
-        "hands raising the folded sides of the origami box and tucking the corners in"
-      ],
       "imagesEtapes": [
         "assets/creations/box/etape-1.webp",
         "assets/creations/box/etape-2.webp",
@@ -446,14 +391,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Ask for help cutting the yarn and check that the ring is fully closed."
       },
-      "promptImage": "a soft pastel yarn pom-pom keychain hanging from a pencil case zipper",
-      "promptsEtapes": [
-        "hands wrapping yarn around two fingers many times",
-        "hands sliding a thread under the yarn loops and tying it tight",
-        "hands cutting the yarn loops on each side",
-        "hands attaching the pom-pom to a key ring and trimming it",
-        "hands fluffing and trimming the finished pompom keyring"
-      ],
       "imagesEtapes": [
         "assets/creations/pompon/etape-1.webp",
         "assets/creations/pompon/etape-2.webp",
@@ -501,14 +438,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use child-safe scissors and ask for help if the paper is thick."
       },
-      "promptImage": "a finished 3D folded paper Christmas star in soft cream and blush pink paper, hanging by a thin ribbon in front of a window",
-      "promptsEtapes": [
-        "two square sheets of pastel paper and child-safe scissors on the table, hands cutting the second square",
-        "hands folding a paper square diagonally, fold lines visible in a star pattern",
-        "hands cutting short slits along the folds of a paper square from the edges",
-        "one complete folded square with all four raised points formed; hands gluing and pressing the fourth overlapping flap, other three raised points already visible",
-        "hands gluing two paper stars back to back with a ribbon loop between them"
-      ],
       "image": "assets/creations/etoile-papier/resultat.webp",
       "imagesEtapes": [
         "assets/creations/etoile-papier/etape-1.webp",
@@ -555,14 +484,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Keep your fingers away from the blade and cut on a steady surface."
       },
-      "promptImage": "several delicate white paper snowflakes taped on a sunny window pane, soft winter light",
-      "promptsEtapes": [
-        "hands cutting a circle out of white paper",
-        "hands folding the paper circle into a small triangle",
-        "hands using a pencil to mark simple small shapes on the folded triangle, then cutting those notches with rounded-tip scissors",
-        "hands carefully opening the first layer of folds so the emerging snowflake pattern becomes visible",
-        "hands flattening the unfolded paper snowflake on the table"
-      ],
       "image": "assets/creations/flocons-papier/resultat.webp",
       "imagesEtapes": [
         "assets/creations/flocons-papier/etape-1.webp",
@@ -610,14 +531,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Ask an adult to help cut the shutters if the scissors are pointed."
       },
-      "promptImage": "a handmade greeting card with two little paper shutters opened, revealing a small drawn heart inside, colored marker decorations, no text",
-      "promptsEtapes": [
-        "hands folding a thick sheet of cream paper in half",
-        "hands cutting an H-shaped opening on the front of a card to make two shutters",
-        "hands decorating little card shutters with colorful markers",
-        "hands drawing a small heart on the inner card panel behind the closed shutters, no words",
-        "hands opening the two flaps of the card to reveal the heart"
-      ],
       "image": "assets/creations/carte-voeux/resultat.webp",
       "imagesEtapes": [
         "assets/creations/carte-voeux/etape-1.webp",
@@ -663,14 +576,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "No tools are needed."
       },
-      "promptImage": "three small origami hearts in pink, coral and lavender paper resting on an open book",
-      "promptsEtapes": [
-        "hands folding a pink paper square in half, crease lines visible",
-        "hands folding the bottom edge of the paper to the center line",
-        "hands folding both sides of the paper upward along the middle",
-        "hands shaping the top corners of a nearly finished origami heart",
-        "hands holding the finished origami heart"
-      ],
       "image": "assets/creations/coeur-origami/resultat.webp",
       "imagesEtapes": [
         "assets/creations/coeur-origami/etape-1.webp",
@@ -720,14 +625,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Ask an adult to help you hang the garland up high."
       },
-      "promptImage": "a pastel paper bunting garland hanging across a bright bedroom wall",
-      "promptsEtapes": [
-        "hands drawing a triangle template on thin card with a pencil",
-        "a stack of cut pastel paper triangles, hands cutting one more",
-        "hands folding the top of a paper flag over a string and gluing it",
-        "a long row of paper flags drying on the table along a string",
-        "hands adjusting the spacing of the paper flags on the garland string"
-      ],
       "image": "assets/creations/guirlande-fanions/resultat.webp",
       "imagesEtapes": [
         "assets/creations/guirlande-fanions/etape-1.webp",
@@ -776,14 +673,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Only use an LED candle inside, never a real flame."
       },
-      "promptImage": "a small slatted paper lantern in coral paper glowing softly from an LED tea light, cozy evening table",
-      "promptsEtapes": [
-        "hands folding a sheet of coral paper in half lengthwise",
-        "hands drawing evenly spaced pencil lines from the fold with a ruler",
-        "hands cutting along the pencil lines of the folded paper",
-        "hands rolling the cut paper into a lantern shape and gluing the edge",
-        "hands gluing a paper handle across the top of the paper lantern"
-      ],
       "image": "assets/creations/lanterne-papier/resultat.webp",
       "imagesEtapes": [
         "assets/creations/lanterne-papier/etape-1.webp",
@@ -829,14 +718,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Choose kind challenges that everyone wants to try."
       },
-      "promptImage": "a colorful paper fortune teller with pastel color spots, held open by a child's fingers",
-      "promptsEtapes": [
-        "hands folding a paper square diagonally with crease lines visible",
-        "hands folding the four corners of the paper to the center",
-        "fingers slipped under the flaps to shape a paper fortune teller",
-        "hands coloring the outer flaps of a fortune teller with pastel markers, no writing",
-        "hands playing with the finished paper fortune teller while a friend points at it"
-      ],
       "image": "assets/creations/cocotte-papier/resultat.webp",
       "imagesEtapes": [
         "assets/creations/cocotte-papier/etape-1.webp",
@@ -884,14 +765,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Ask for help with the small cuts."
       },
-      "promptImage": "a funny mint green paper monster corner bookmark with white paper teeth biting the corner of a book page",
-      "promptsEtapes": [
-        "hands folding a mint green paper square into a triangle",
-        "hands folding the bottom corners of the triangle up to the top point",
-        "hands folding one layer of the top point down to form a pocket",
-        "hands tucking the side corners into the paper pocket",
-        "hands gluing paper eyes and teeth onto the green corner bookmark"
-      ],
       "image": "assets/creations/marque-page-monstre/resultat.webp",
       "imagesEtapes": [
         "assets/creations/marque-page-monstre/etape-1.webp",
@@ -939,14 +812,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "An adult pierces the holes with an awl; use a blunt needle."
       },
-      "promptImage": "a small handmade notebook with a pastel card cover and visible coral thread binding on the spine",
-      "promptsEtapes": [
-        "hands nesting folded sheets of paper inside a folded card cover",
-        "hands marking three pencil dots along the folded spine",
-        "hands pulling coral thread through the spine with a blunt needle",
-        "hands tying a small knot inside the notebook and decorating the cover",
-        "hands holding the finished stitched notebook with its decorated cover"
-      ],
       "image": "assets/creations/carnet-cousu/resultat.webp",
       "imagesEtapes": [
         "assets/creations/carnet-cousu/etape-1.webp",
@@ -994,14 +859,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use rounded-tip scissors for the slit; an adult should check that it lines up with the button."
       },
-      "promptImage": "a handmade pastel paper envelope with its top flap fastened over a small flat button using a matching slit, a blank note inside",
-      "promptsEtapes": [
-        "a square sheet of patterned paper placed as a diamond on the table",
-        "hands folding the side points of the paper to the center",
-        "hands gluing only the two side edges of the raised bottom flap onto the folded side flaps, leaving the top opening clear",
-        "hands gluing one flat button to the center front of the envelope pocket",
-        "hands cutting a small slit in the envelope flap near the button with round-tip scissors"
-      ],
       "image": "assets/creations/enveloppes-pliees/resultat.webp",
       "imagesEtapes": [
         "assets/creations/enveloppes-pliees/etape-1.webp",
@@ -1048,14 +905,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Tidy up the small pieces so they don’t end up on the floor."
       },
-      "promptImage": "a torn paper mosaic of a fox made of small orange, cream and sage green paper pieces",
-      "promptsEtapes": [
-        "hands drawing a simple fox outline in pencil on thick paper",
-        "small piles of torn colored paper sorted by color, hands tearing more",
-        "hands gluing small orange paper pieces inside the pencil outline",
-        "hands filling the background of the mosaic with sage green pieces",
-        "hands pressing the finished paper mosaic flat on the table"
-      ],
       "image": "assets/creations/mosaique-papier/resultat.webp",
       "imagesEtapes": [
         "assets/creations/mosaique-papier/etape-1.webp",
@@ -1101,14 +950,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Throw your glider away from faces and pets."
       },
-      "promptImage": "a decorated paper glider with little drawn stars on the wings, gliding above a garden lawn",
-      "promptsEtapes": [
-        "hands folding a sheet of paper in half lengthwise",
-        "hands folding the top corners of the paper to the center line",
-        "hands folding the edges again to make a pointed nose",
-        "hands lowering the wings of a paper glider and drawing stars on them",
-        "hands holding the finished decorated paper plane ready to launch"
-      ],
       "image": "assets/creations/planeur-papier/resultat.webp",
       "imagesEtapes": [
         "assets/creations/planeur-papier/etape-1.webp",
@@ -1156,14 +997,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Bend the ends of the pipe cleaners so they don’t poke."
       },
-      "promptImage": "three accordion-folded paper butterflies in lavender, peach and mint perched on a small houseplant",
-      "promptsEtapes": [
-        "hands cutting two pastel paper rectangles of different sizes",
-        "hands folding a decorated paper rectangle like an accordion",
-        "hands pinching two folded papers together with a pipe cleaner",
-        "hands twisting pipe cleaner antennae on a paper butterfly",
-        "hands spreading the wings of the finished accordion butterfly"
-      ],
       "image": "assets/creations/papillons-accordeon/resultat.webp",
       "imagesEtapes": [
         "assets/creations/papillons-accordeon/etape-1.webp",
@@ -1211,14 +1044,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "No sharp tools are needed."
       },
-      "promptImage": "an open hand-decorated paper fan with wavy pastel patterns and a wooden stick handle",
-      "promptsEtapes": [
-        "hands drawing wavy patterns across a whole sheet of paper",
-        "hands folding the decorated paper into narrow accordion pleats",
-        "hands wrapping tape around the pinched bottom of the folded paper",
-        "hands taping one wooden craft stick on each side as a handle",
-        "hands holding the finished fan open by its two sticks"
-      ],
       "image": "assets/creations/eventail-decore/resultat.webp",
       "imagesEtapes": [
         "assets/creations/eventail-decore/etape-1.webp",
@@ -1268,14 +1093,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Ask for help if the cardstock is too thick to cut."
       },
-      "promptImage": "seven colorful cardboard tangram pieces arranged into a sitting cat shape on a wooden table",
-      "promptsEtapes": [
-        "hands drawing a square on thin cream cardboard with a ruler and pencil",
-        "the uncut square showing the classic tangram pencil lines drawn with a ruler, one diagonal and all seven piece outlines",
-        "the same uncut square, hands coloring the seven areas inside the pencil lines in different pastel colors with colored pencils",
-        "the same colored square being cut along the pencil lines with rounded-tip school scissors; a few pieces separated and the remaining parts still joined",
-        "the same seven colored tangram pieces arranged by hands into a simple sailing boat silhouette"
-      ],
       "image": "assets/creations/tangram-carton/resultat.webp",
       "imagesEtapes": [
         "assets/creations/tangram-carton/etape-1.webp",
@@ -1324,14 +1141,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "An adult helps cut the window with a craft knife if needed; protect the table when painting."
       },
-      "promptImage": "a handmade painted cardboard photo frame in sage green with little dots, holding a child's drawing, standing on a shelf",
-      "promptsEtapes": [
-        "hands cutting two cardboard rectangles of the same size",
-        "a cardboard rectangle with a window cut out in the middle",
-        "hands painting a cardboard frame sage green with a brush",
-        "hands gluing the painted frame onto its back on three sides, a drawing ready to slide in",
-        "hands holding the finished cardboard frame with the drawing inside"
-      ],
       "image": "assets/creations/cadre-carton/resultat.webp",
       "imagesEtapes": [
         "assets/creations/cadre-carton/etape-1.webp",
@@ -1381,14 +1190,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use a clean, dry tube."
       },
-      "promptImage": "a small pillow box made from a cardboard tube covered in pastel patterned paper, with a tiny note peeking out",
-      "promptsEtapes": [
-        "hands gently flattening a cardboard tube",
-        "hands folding one end of the tube inward in a curved shape",
-        "hands wrapping the tube in patterned paper",
-        "hands opening the curved lid of a finished pillow box",
-        "hands closing the lid of the finished decorated roll box with a felt initial"
-      ],
       "image": "assets/creations/boite-secrets/resultat.webp",
       "imagesEtapes": [
         "assets/creations/boite-secrets/etape-1.webp",
@@ -1437,14 +1238,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Small buttons are not suitable for children who put objects in their mouths."
       },
-      "promptImage": "a round felt Christmas ornament in cream and dusty pink with a small felt star and buttons, hanging from a pine branch",
-      "promptsEtapes": [
-        "hands cutting a circle out of cream felt",
-        "small felt stars and hearts cut out on the table",
-        "hands gluing a felt star and tiny buttons on a felt circle",
-        "hands pressing two felt circles together with a ribbon loop",
-        "hands holding the finished felt ornament with its ribbon loop"
-      ],
       "image": "assets/creations/boule-noel-feutrine/resultat.webp",
       "imagesEtapes": [
         "assets/creations/boule-noel-feutrine/etape-1.webp",
@@ -1495,14 +1288,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Ask for help cutting the sock; rice and buttons don’t go in the mouth."
       },
-      "promptImage": "a cute sock snowman with button eyes, a felt carrot nose and a little striped scarf, standing on a wooden table",
-      "promptsEtapes": [
-        "hands cutting the toe off a white sock",
-        "hands filling a white sock with rice using a cup",
-        "hands tying a rubber band around the middle of a rice-filled sock",
-        "hands gluing button eyes and tying a felt scarf on a sock snowman",
-        "hands adjusting the scarf of the finished sock snowman"
-      ],
       "image": "assets/creations/bonhomme-chaussette/resultat.webp",
       "imagesEtapes": [
         "assets/creations/bonhomme-chaussette/etape-1.webp",
@@ -1550,14 +1335,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "No light needed: if you want it to glow, place it next to an LED candle, never a real flame."
       },
-      "promptImage": "a round orange paper strip pumpkin with a green paper stem and leaf, autumn leaves around",
-      "promptsEtapes": [
-        "hands cutting long strips of orange paper",
-        "orange paper strips crossed in a star shape and glued in the center",
-        "hands gathering the paper strips upward into a ball shape",
-        "hands adding a green paper stem and leaf to a paper pumpkin",
-        "hands gently rounding the finished paper pumpkin"
-      ],
       "image": "assets/creations/lanterne-citrouille/resultat.webp",
       "imagesEtapes": [
         "assets/creations/lanterne-citrouille/etape-1.webp",
@@ -1607,14 +1384,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Ask for help cutting thick cardstock."
       },
-      "promptImage": "pastel decorated cardboard Easter eggs with stripes and dots hanging from a blossoming branch in a vase",
-      "promptsEtapes": [
-        "hands cutting egg shapes from thin cardboard",
-        "hands decorating a cardboard egg with stripes and dots",
-        "hands punching a hole at the top of a cardboard egg",
-        "hands tying cardboard eggs onto a branch with string",
-        "hands straightening a decorated cardboard egg hanging on the branch"
-      ],
       "image": "assets/creations/oeufs-carton/resultat.webp",
       "imagesEtapes": [
         "assets/creations/oeufs-carton/etape-1.webp",
@@ -1662,14 +1431,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Nothing risky here; just put the glue away afterward."
       },
-      "promptImage": "a bouquet of origami paper tulips in pink, coral and lavender with green paper leaves, tied with a paper band",
-      "promptsEtapes": [
-        "hands folding a pink paper square into a triangle",
-        "hands folding the corners of a paper triangle up at an angle to form tulip petals",
-        "hands rounding the edges of an origami tulip",
-        "hands gluing a paper tulip to a wooden stick next to cut green paper leaves",
-        "hands wrapping a paper band around the sticks of the tulip bouquet"
-      ],
       "image": "assets/creations/tulipes-papier/resultat.webp",
       "imagesEtapes": [
         "assets/creations/tulipes-papier/etape-1.webp",
@@ -1717,14 +1478,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Don’t pick protected or unknown plants, and wash your hands afterward."
       },
-      "promptImage": "a delicate pressed flower picture with small dried wildflowers and fern leaves glued on cream paper, no labels",
-      "promptsEtapes": [
-        "hands holding a few small wildflowers and leaves picked in a garden",
-        "hands placing flowers between sheets of paper inside a big book",
-        "hands arranging dried flowers on thick cream paper",
-        "hands gluing a dried flower with a tiny dab of glue",
-        "hands pressing the finished dried-flower picture flat"
-      ],
       "image": "assets/creations/herbier-cadre/resultat.webp",
       "imagesEtapes": [
         "assets/creations/herbier-cadre/etape-1.webp",
@@ -1773,14 +1526,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "An adult can help cut out the center of the plate."
       },
-      "promptImage": "a wreath made of red, orange and yellow autumn leaves glued on a paper plate ring, hanging on a white door",
-      "promptsEtapes": [
-        "a small pile of colorful dry autumn leaves on the table, hands sorting them",
-        "hands cutting the center out of a paper plate",
-        "hands gluing overlapping leaves around the paper ring",
-        "hands tying a string loop at the top of a leaf wreath",
-        "hands pressing the leaves of the finished autumn wreath"
-      ],
       "image": "assets/creations/couronne-feuilles/resultat.webp",
       "imagesEtapes": [
         "assets/creations/couronne-feuilles/etape-1.webp",
@@ -1830,14 +1575,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Ask an adult to hang the mobile from the ceiling."
       },
-      "promptImage": "a white cardboard cloud mobile with pastel paper raindrops and hearts hanging on strings near a window",
-      "promptsEtapes": [
-        "hands cutting a cloud shape out of white thin cardboard",
-        "pastel paper raindrops and hearts cut out on the table",
-        "hands tying strings of different lengths under a cardboard cloud",
-        "hands gluing paper raindrops at the ends of the strings",
-        "hands checking the drops and hearts hanging from the cloud mobile"
-      ],
       "image": "assets/creations/mobile-nuages/resultat.webp",
       "imagesEtapes": [
         "assets/creations/mobile-nuages/etape-1.webp",
@@ -1886,14 +1623,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Work one small area at a time so you don’t glue your fingers."
       },
-      "promptImage": "a rainbow picture made of coiled pastel yarn glued on cardboard, displayed on a shelf",
-      "promptsEtapes": [
-        "hands drawing a rainbow outline on a piece of cardboard",
-        "hands spreading glue on one arc of the drawing",
-        "hands coiling lavender yarn tightly along the glued arc",
-        "hands trimming the yarn end on a nearly finished rainbow",
-        "hands pressing the yarn of the finished rainbow picture"
-      ],
       "image": "assets/creations/tableau-laine/resultat.webp",
       "imagesEtapes": [
         "assets/creations/tableau-laine/etape-1.webp",
@@ -1942,14 +1671,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Don’t eat the clay, protect the table and wash your hands afterward."
       },
-      "promptImage": "a small handmade white clay trinket dish painted with tiny pastel dots, holding two rings",
-      "promptsEtapes": [
-        "hands rolling a ball of white air-dry clay",
-        "hands flattening the clay ball into a thick disc on parchment paper",
-        "hands gently lifting the edges of the clay disc into a dish shape",
-        "hands painting tiny pastel dots on a dry clay dish",
-        "hands holding the finished painted clay dish"
-      ],
       "image": "assets/creations/coupelle-argile/resultat.webp",
       "imagesEtapes": [
         "assets/creations/coupelle-argile/etape-1.webp",
@@ -1999,14 +1720,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Magnets are dangerous if swallowed: an adult handles them and keeps them away from younger children."
       },
-      "promptImage": "small painted clay fridge magnets shaped like a strawberry, a cloud and a star holding a drawing on a pastel fridge",
-      "promptsEtapes": [
-        "hands shaping small flat clay forms: a strawberry, a cloud and a star",
-        "hands smoothing a small clay cloud with a damp finger",
-        "hands painting a clay strawberry red with a fine brush",
-        "adult hands gluing a small round magnet to the back of a clay shape",
-        "hands holding a finished painted clay magnet"
-      ],
       "image": "assets/creations/aimants-argile/resultat.webp",
       "imagesEtapes": [
         "assets/creations/aimants-argile/etape-1.webp",
@@ -2055,14 +1768,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "The toothpick is pointed: use it gently and put it away afterward."
       },
-      "promptImage": "a small handmade clay fox figurine painted in soft orange and cream, sitting on a desk next to pencils",
-      "promptsEtapes": [
-        "two clay balls of different sizes for a body and a head",
-        "hands joining a clay head to a body with a drop of water",
-        "hands adding small clay ears and a tail to a fox figurine",
-        "hands drawing fur details on a clay fox with a toothpick",
-        "hands holding the finished clay animal"
-      ],
       "image": "assets/creations/animal-argile/resultat.webp",
       "imagesEtapes": [
         "assets/creations/animal-argile/etape-1.webp",
@@ -2111,14 +1816,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Wash your hands after handling the clay and the leaves."
       },
-      "promptImage": "round white clay medallions with delicate leaf vein imprints hanging on twine",
-      "promptsEtapes": [
-        "hands rolling white air-dry clay flat with a small rolling pin",
-        "hands pressing a leaf into the clay with the rolling pin",
-        "hands cutting a circle around a leaf vein print in the clay with a toothpick",
-        "hands threading twine through a dry clay leaf medallion",
-        "hands holding the finished leaf-print medallion on its knotted string"
-      ],
       "image": "assets/creations/empreintes-feuilles/resultat.webp",
       "imagesEtapes": [
         "assets/creations/empreintes-feuilles/etape-1.webp",
@@ -2168,14 +1865,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Only use an LED candle: dried clay doesn’t protect from a real flame."
       },
-      "promptImage": "a white clay star-shaped candle holder with a glowing LED tea light, cozy evening atmosphere",
-      "promptsEtapes": [
-        "hands cutting a star shape from a thick slab of white clay with a toothpick",
-        "hands pressing an LED tea light into the center of the clay star",
-        "hands smoothing the edges of the clay star with a damp finger",
-        "hands placing an LED tea light into a painted clay star holder",
-        "hands holding the finished painted star candle holder with the LED candle"
-      ],
       "image": "assets/creations/bougeoir-etoile/resultat.webp",
       "imagesEtapes": [
         "assets/creations/bougeoir-etoile/etape-1.webp",
@@ -2225,14 +1914,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Small beads are not suitable for children who put objects in their mouths."
       },
-      "promptImage": "a bracelet of handmade painted clay beads in pastel colors on a wrist, more beads on the table",
-      "promptsEtapes": [
-        "hands rolling tiny clay balls the size of peas",
-        "hands piercing a clay bead with a toothpick",
-        "painted pastel clay beads drying on toothpicks stuck in a clay block",
-        "hands threading clay beads onto elastic cord",
-        "hands holding the finished clay bead bracelet"
-      ],
       "image": "assets/creations/perles-argile/resultat.webp",
       "imagesEtapes": [
         "assets/creations/perles-argile/etape-1.webp",
@@ -2285,14 +1966,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Baking is only done with an adult; raw dough is not for eating."
       },
-      "promptImage": "painted salt dough hearts and stars with ribbon loops on a wooden board",
-      "promptsEtapes": [
-        "hands mixing flour, salt and water in a large bowl",
-        "hands kneading smooth salt dough on a floured table",
-        "hands pressing a heart cookie cutter into rolled salt dough",
-        "hands painting a baked salt dough star in pastel colors",
-        "hands tying a string loop through the hole of the painted salt dough medallion"
-      ],
       "image": "assets/creations/medaillons-pate-sel/resultat.webp",
       "imagesEtapes": [
         "assets/creations/medaillons-pate-sel/etape-1.webp",
@@ -2340,14 +2013,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Ask for help tying the bracelet on the wrist without making it too tight."
       },
-      "promptImage": "two striped friendship bracelets in pastel embroidery thread on a wrist and on the table",
-      "promptsEtapes": [
-        "hands cutting four lengths of pastel embroidery thread",
-        "a knot of threads taped to the edge of a wooden table",
-        "hands tying a forward knot with embroidery threads",
-        "a half-finished striped friendship bracelet taped to the table",
-        "hands holding the finished friendship bracelet with knotted ends"
-      ],
       "image": "assets/creations/bracelet-bresilien/resultat.webp",
       "imagesEtapes": [
         "assets/creations/bracelet-bresilien/etape-1.webp",
@@ -2396,14 +2061,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Protect the table and don’t put painted pasta in your mouth."
       },
-      "promptImage": "a colorful necklace of painted penne pasta in pastel colors laid on a wooden table",
-      "promptsEtapes": [
-        "a small bowl of dried penne pasta on the table",
-        "hands painting penne pasta pieces in pastel colors",
-        "hands cutting a long piece of string",
-        "hands threading painted pasta onto the string",
-        "hands arranging the finished painted pasta necklace on the table"
-      ],
       "image": "assets/creations/collier-pates/resultat.webp",
       "imagesEtapes": [
         "assets/creations/collier-pates/etape-1.webp",
@@ -2451,14 +2108,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Don’t tie the bracelet too tightly around the wrist."
       },
-      "promptImage": "a braided yarn bracelet in lavender, peach and mint on a wrist",
-      "promptsEtapes": [
-        "hands cutting three strands of pastel yarn",
-        "three knotted yarn strands taped to the table",
-        "hands braiding three yarn strands",
-        "hands tying a knot at the end of a braided bracelet",
-        "hands holding the finished braided bracelet with knots at both ends"
-      ],
       "image": "assets/creations/bracelet-tresse/resultat.webp",
       "imagesEtapes": [
         "assets/creations/bracelet-tresse/etape-1.webp",
@@ -2506,14 +2155,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Small beads are not suitable for children who put objects in their mouths."
       },
-      "promptImage": "a pastel bead bracelet with a few white letter beads turned sideways so no letters are readable, resting on a wooden table",
-      "promptsEtapes": [
-        "white letter beads in a small dish, seen from the side so no letters are readable, hands picking one",
-        "hands cutting a piece of elastic cord",
-        "hands threading pastel beads onto elastic cord",
-        "hands tying a double knot on a finished bead bracelet",
-        "hands holding the finished letter bead bracelet"
-      ],
       "image": "assets/creations/bracelet-prenom/resultat.webp",
       "imagesEtapes": [
         "assets/creations/bracelet-prenom/etape-1.webp",
@@ -2562,14 +2203,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Ask for help cutting the triangles straight."
       },
-      "promptImage": "a necklace of rolled paper beads in plain pastel colors, displayed on a linen cloth",
-      "promptsEtapes": [
-        "hands cutting long thin triangles from plain pastel colored paper",
-        "hands rolling a plain paper triangle around a toothpick",
-        "hands gluing the tip of a rolled paper bead",
-        "hands threading rolled paper beads onto string",
-        "hands tying the string of the finished paper bead necklace"
-      ],
       "image": "assets/creations/perles-papier/resultat.webp",
       "imagesEtapes": [
         "assets/creations/perles-papier/etape-1.webp",
@@ -2617,14 +2250,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Check that the ring is fully closed before hanging it."
       },
-      "promptImage": "a square-woven plastic lacing keychain in mint and lavender attached to a backpack zipper",
-      "promptsEtapes": [
-        "hands crossing two folded plastic lacing cords through a key ring",
-        "hands folding four strands into interlocking loops",
-        "hands pulling the strands tight to form the first square",
-        "a half-finished square scoubidou weave in hands",
-        "hands tightening the last knot of the finished scoubidou keyring"
-      ],
       "image": "assets/creations/scoubidou/resultat.webp",
       "imagesEtapes": [
         "assets/creations/scoubidou/etape-1.webp",
@@ -2674,14 +2299,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Let the glue dry well before filling the case."
       },
-      "promptImage": "an open felt pencil roll in sage green with colored pencils tucked in pockets and a peach ribbon tie",
-      "promptsEtapes": [
-        "hands cutting a large rectangle of sage green felt",
-        "hands gluing a felt strip along the bottom of the rectangle",
-        "hands drawing pocket lines with a ruler on the felt strip",
-        "hands tying the ribbon around a rolled felt pencil case",
-        "hands tying the ribbon bow on the rolled felt pencil case"
-      ],
       "image": "assets/creations/trousse-roulee/resultat.webp",
       "imagesEtapes": [
         "assets/creations/trousse-roulee/etape-1.webp",
@@ -2730,14 +2347,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use a blunt needle and put it back in its box after use."
       },
-      "promptImage": "a small stuffed felt heart keychain in coral with visible white running stitches, hanging from a school bag",
-      "promptsEtapes": [
-        "hands cutting two coral felt hearts",
-        "hands sewing a running stitch around two felt hearts with a blunt needle",
-        "hands stuffing small felt scraps into the heart",
-        "hands attaching a metal key ring to a felt heart",
-        "hands holding the finished felt heart keyring"
-      ],
       "image": "assets/creations/porte-cle-coeur/resultat.webp",
       "imagesEtapes": [
         "assets/creations/porte-cle-coeur/etape-1.webp",
@@ -2786,14 +2395,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Strong glue is used with an adult; small buttons don’t go in the mouth."
       },
-      "promptImage": "a hair clip decorated with three small felt flowers in pastel colors with button centers",
-      "promptsEtapes": [
-        "hands cutting small flower shapes from pastel felt",
-        "hands gluing a tiny button in the center of a felt flower",
-        "three felt flowers arranged on a blank metal hair clip",
-        "adult and child hands gluing felt flowers onto the hair clip",
-        "hands holding the finished flower hair clip"
-      ],
       "image": "assets/creations/barrette-fleurie/resultat.webp",
       "imagesEtapes": [
         "assets/creations/barrette-fleurie/etape-1.webp",
@@ -2841,14 +2442,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "The iron is used only by an adult."
       },
-      "promptImage": "a natural cotton tote bag decorated with hand-drawn pastel flowers and a sun with rays, hanging on a chair",
-      "promptsEtapes": [
-        "hands sliding a piece of cardboard inside a plain cotton tote bag",
-        "hands sketching flowers lightly in pencil on the tote bag",
-        "hands coloring the design with fabric markers",
-        "adult hands ironing the decorated tote bag under a cloth",
-        "hands smoothing the finished decorated tote bag"
-      ],
       "image": "assets/creations/sac-decore/resultat.webp",
       "imagesEtapes": [
         "assets/creations/sac-decore/etape-1.webp",
@@ -2897,14 +2490,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Collect pebbles with an adult’s permission and protect the table."
       },
-      "promptImage": "smooth pebbles painted as a ladybug, a heart and a little cactus, arranged in a terracotta plant pot",
-      "promptsEtapes": [
-        "hands washing smooth grey pebbles in a bowl of water",
-        "hands painting a pebble with a coral background color",
-        "hands adding small dots with a fine brush on a painted pebble",
-        "hands placing painted pebbles into a terracotta plant pot",
-        "hands arranging the painted pebbles in a flower pot"
-      ],
       "image": "assets/creations/galets-peints/resultat.webp",
       "imagesEtapes": [
         "assets/creations/galets-peints/etape-1.webp",
@@ -2953,14 +2538,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Wear an old T-shirt: acrylic paint stains. Rinse the brushes with water right away and wash your hands after touching the soil."
       },
-      "promptImage": "a terracotta pot painted lavender with white dots and little flowers, with a seedling sprouting on a sunny windowsill",
-      "promptsEtapes": [
-        "hands wiping a terracotta pot with a cloth",
-        "hands painting a terracotta pot lavender with a wide brush",
-        "hands adding white dots on the painted pot with the end of a brush",
-        "hands sowing seeds into soil in the decorated pot",
-        "hands holding the finished painted pot filled with soil"
-      ],
       "image": "assets/creations/pot-peint/resultat.webp",
       "imagesEtapes": [
         "assets/creations/pot-peint/etape-1.webp",
@@ -3009,14 +2586,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Handle the glass jar gently and only use an LED candle."
       },
-      "promptImage": "a glass jar covered in overlapping pastel tissue paper glowing from an LED tea light inside, evening light",
-      "promptsEtapes": [
-        "hands tearing pastel tissue paper into small pieces",
-        "hands brushing diluted glue onto a glass jar",
-        "hands layering tissue paper pieces on the jar",
-        "an LED tea light being placed inside a tissue-paper jar",
-        "hands holding the glowing tissue paper jar"
-      ],
       "image": "assets/creations/bocal-lumineux/resultat.webp",
       "imagesEtapes": [
         "assets/creations/bocal-lumineux/etape-1.webp",
@@ -3066,14 +2635,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "An adult can help cut the center; hang it out of reach of younger children."
       },
-      "promptImage": "a paper plate dreamcatcher with a lavender yarn web, wooden beads and soft feathers hanging above a bed",
-      "promptsEtapes": [
-        "hands cutting the center out of a paper plate",
-        "hands punching holes around a paper plate ring",
-        "hands weaving lavender yarn across the ring and adding a bead",
-        "hands tying feathers to yarn strands under the dreamcatcher",
-        "hands adding a yarn hanging loop to the top of the finished dream catcher"
-      ],
       "image": "assets/creations/attrape-reves/resultat.webp",
       "imagesEtapes": [
         "assets/creations/attrape-reves/etape-1.webp",
@@ -3123,14 +2684,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Ask for help cutting the yarn between the rings."
       },
-      "promptImage": "a fluffy yellow yarn pom-pom chick with an orange felt beak and feet, sitting in a little nest of paper straw",
-      "promptsEtapes": [
-        "hands wrapping yellow yarn around two cardboard rings",
-        "hands cutting the yarn between the cardboard rings",
-        "hands trimming a yellow pom-pom with scissors",
-        "hands gluing a small orange felt beak onto a yellow pom-pom",
-        "hands holding the finished pompom chick"
-      ],
       "image": "assets/creations/poussin-pompon/resultat.webp",
       "imagesEtapes": [
         "assets/creations/poussin-pompon/etape-1.webp",
@@ -3179,14 +2732,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Keep the scissors closed when you’re not using them."
       },
-      "promptImage": "three funny fluffy yarn pom-pom monsters in mint, lavender and coral with felt eyes and horns on a desk",
-      "promptsEtapes": [
-        "hands making a mint yarn pom-pom with cardboard rings",
-        "hands trimming a pom-pom leaving a few longer strands",
-        "small felt eyes, mouths and horns cut out on the table",
-        "hands gluing felt eyes onto a fluffy pom-pom monster",
-        "hands holding the finished pompom monster"
-      ],
       "image": "assets/creations/monstres-pompons/resultat.webp",
       "imagesEtapes": [
         "assets/creations/monstres-pompons/etape-1.webp",
@@ -3234,14 +2779,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Wash your hands afterward; choose peanut-free seeds if someone is allergic."
       },
-      "promptImage": "a cardboard tube bird feeder covered in seeds hanging from a winter tree branch with a small robin nearby",
-      "promptsEtapes": [
-        "hands threading a string through a cardboard tube",
-        "hands spreading vegetable fat on a cardboard tube with a spoon",
-        "hands rolling the greased tube in a tray of birdseed",
-        "hands hanging a seed-covered feeder on a tree branch",
-        "hands holding the finished seed-covered bird feeder by its string"
-      ],
       "image": "assets/creations/mangeoire-oiseaux/resultat.webp",
       "imagesEtapes": [
         "assets/creations/mangeoire-oiseaux/etape-1.webp",
@@ -3292,14 +2829,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Ask an adult to fix the string to the wall."
       },
-      "promptImage": "wooden clothespins covered in pastel patterned paper holding small photos and drawings on a string across a wall",
-      "promptsEtapes": [
-        "hands cutting narrow strips of patterned paper",
-        "hands gluing a paper strip on top of a wooden clothespin",
-        "hands drawing tiny hearts on decorated clothespins",
-        "hands clipping a drawing onto a string with a decorated clothespin",
-        "hands adjusting a decorated peg holding a drawing on the string"
-      ],
       "image": "assets/creations/pinces-decorees/resultat.webp",
       "imagesEtapes": [
         "assets/creations/pinces-decorees/etape-1.webp",
@@ -3347,14 +2876,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Small buttons are not suitable for children who put objects in their mouths."
       },
-      "promptImage": "a colorful bracelet made of stacked pastel buttons on elastic cord, resting next to a small dish of buttons",
-      "promptsEtapes": [
-        "hands sorting colorful buttons by color in small dishes",
-        "hands cutting two pieces of elastic cord",
-        "hands threading elastic cords through the holes of a button",
-        "hands tying the elastic cords of a finished button bracelet",
-        "hands holding the finished button bracelet"
-      ],
       "image": "assets/creations/bracelet-boutons/resultat.webp",
       "imagesEtapes": [
         "assets/creations/bracelet-boutons/etape-1.webp",
@@ -3404,14 +2925,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Blow through the straw without sucking up the paint."
       },
-      "promptImage": "the same folded white greeting card with colorful straw-blown paint fireworks on its front, standing open on a table",
-      "promptsEtapes": [
-        "hands folding a sheet of thick white paper in half into a card",
-        "hands dropping small dots of watered-down paint on the card front with a brush",
-        "a child blowing through a paper straw to spread a paint drop into a firework burst, only the straw tip and hands visible, no face",
-        "the card front covered with several colorful firework bursts drying",
-        "hands writing inside the open finished firework card with a marker"
-      ],
       "imagesEtapes": [
         "assets/creations/carte-bonne-annee/etape-1.webp",
         "assets/creations/carte-bonne-annee/etape-2.webp",
@@ -3457,14 +2970,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Your letter is private: you never have to show it to anyone."
       },
-      "promptImage": "a decorated sealed envelope with stickers tucked into a keepsake box on a shelf",
-      "promptsEtapes": [
-        "hands writing at the top of a sheet of paper with a pen, lines of handwriting not readable",
-        "hands writing a letter, the page half full of unreadable handwriting and small doodles",
-        "hands drawing three little stars beside a short unreadable list at the bottom of the letter",
-        "hands sliding the folded letter into an envelope covered with colorful stickers",
-        "hands placing the decorated sealed envelope into a keepsake box"
-      ],
       "imagesEtapes": [
         "assets/creations/lettre-a-moi/etape-1.webp",
         "assets/creations/lettre-a-moi/etape-2.webp",
@@ -3514,14 +3019,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Ask an adult to staple if the stapler is stiff."
       },
-      "promptImage": "a finished golden-yellow cardboard crown with zigzag points decorated with stickers, set next to a French king cake on a table",
-      "promptsEtapes": [
-        "hands cutting a long strip of yellow cardboard with round-tip scissors",
-        "hands cutting zigzag points along the top edge of the cardboard strip",
-        "hands decorating the zigzag strip with colorful stickers and marker patterns",
-        "hands wrapping the decorated strip into a ring to check its size",
-        "hands stapling the two ends of the decorated crown together"
-      ],
       "imagesEtapes": [
         "assets/creations/couronne-galette/etape-1.webp",
         "assets/creations/couronne-galette/etape-2.webp",
@@ -3567,14 +3064,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "No particular risk."
       },
-      "promptImage": "a small black and white origami penguin with a tiny orange beak standing on a snowy-white windowsill",
-      "promptsEtapes": [
-        "hands holding a square of origami paper, white side up, turned like a diamond",
-        "hands folding the square into a triangle to make a center crease",
-        "hands folding both side edges toward the center crease, black edges showing white middle",
-        "hands folding the top point down into a small head with the beak tip folded back",
-        "hands drawing two eyes on the finished standing origami penguin"
-      ],
       "imagesEtapes": [
         "assets/creations/pingouin-origami/etape-1.webp",
         "assets/creations/pingouin-origami/etape-2.webp",
@@ -3620,14 +3109,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Do not wrap the yarn too tightly around your fingers. Use round-tip scissors."
       },
-      "promptImage": "a chunky lavender finger-knitted scarf folded on a chair beside a window with a winter view",
-      "promptsEtapes": [
-        "a child’s hand with chunky lavender yarn tied around the thumb",
-        "yarn woven in front of and behind four fingers of a child’s hand, two rows",
-        "fingers lifting the bottom loop over the top strand on one finger",
-        "a long chunky knitted strand hanging from the child’s hand down to the table",
-        "hands threading the yarn end through the last loops of the finished scarf"
-      ],
       "imagesEtapes": [
         "assets/creations/echarpe-doigts/etape-1.webp",
         "assets/creations/echarpe-doigts/etape-2.webp",
@@ -3677,14 +3158,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "An adult uses the strong glue. Wash your hands after handling the pine cones."
       },
-      "promptImage": "a finished pine cone wreath with white-tipped cones and a red ribbon bow hanging on a light wooden door",
-      "promptsEtapes": [
-        "hands placing dry pine cones into a basket on a table",
-        "an adult’s and a child’s hands with a large cardboard ring cut out of thick cardboard",
-        "hands painting the tips of pine cones white with a brush",
-        "adult hands gluing pine cones close together around the cardboard ring while a child holds it",
-        "hands tying a red ribbon bow at the top of the finished pine cone wreath"
-      ],
       "imagesEtapes": [
         "assets/creations/couronne-pommes-de-pin/etape-1.webp",
         "assets/creations/couronne-pommes-de-pin/etape-2.webp",
@@ -3733,14 +3206,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the red paper lantern hanging by a window in soft daylight",
-      "promptsEtapes": [
-        "hands folding a red sheet of paper in half lengthwise",
-        "hands drawing evenly spaced pencil lines from the fold with a ruler",
-        "hands cutting along the lines with round-tip scissors, then the sheet unfolded with slits",
-        "hands rolling the slit sheet into a tube and gluing the edges",
-        "hands gluing a paper handle at the top of the finished red lantern"
-      ],
       "imagesEtapes": [
         "assets/creations/lanterne-chinoise/etape-1.webp",
         "assets/creations/lanterne-chinoise/etape-2.webp",
@@ -3789,14 +3254,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "An adult does the ironing: the iron gets very hot."
       },
-      "promptImage": "the fuse bead heart in pink gradient hanging from a ribbon on a small branch",
-      "promptsEtapes": [
-        "hands setting a clear pegboard and small bowls of pink and red fuse beads on the table",
-        "hands placing dark red beads around the outline of a heart on the pegboard",
-        "the heart shape on the pegboard filled from dark red to light pink",
-        "adult hands ironing over parchment paper laid on the bead heart",
-        "hands lifting the cooled fused bead heart off the pegboard"
-      ],
       "imagesEtapes": [
         "assets/creations/coeurs-perles/etape-1.webp",
         "assets/creations/coeurs-perles/etape-2.webp",
@@ -3845,14 +3302,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Point the needle down, away from your fingers."
       },
-      "promptImage": "a vertical garland of pink and red paper hearts strung on white thread hanging in front of a window",
-      "promptsEtapes": [
-        "hands drawing half a heart against the fold of a folded pink paper",
-        "hands cutting out a paper heart with round-tip scissors, other hearts on the table",
-        "hands threading white string through a blunt plastic needle",
-        "hands pushing the blunt needle through the top of a paper heart, several hearts already strung",
-        "hands holding up the finished heart garland"
-      ],
       "imagesEtapes": [
         "assets/creations/guirlande-coeurs/etape-1.webp",
         "assets/creations/guirlande-coeurs/etape-2.webp",
@@ -3902,14 +3351,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "a small red heart-shaped cardboard box with its lid ajar showing a folded note inside, on a table",
-      "promptsEtapes": [
-        "hands cutting two cardboard hearts with round-tip scissors",
-        "hands cutting a long strip of cardboard along a ruler line",
-        "hands bending the strip around the heart base and taping it",
-        "hands taping a narrower strip around the slightly larger heart lid",
-        "hands placing the decorated lid on the heart box with a folded note inside"
-      ],
       "imagesEtapes": [
         "assets/creations/boite-coeur/etape-1.webp",
         "assets/creations/boite-coeur/etape-2.webp",
@@ -3957,14 +3398,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "an open greeting card with a chain of pink paper hearts stretching across the inside",
-      "promptsEtapes": [
-        "hands cutting a strip of pink paper",
-        "hands folding the pink strip into accordion pleats",
-        "hands cutting a heart shape through the folded stack with round-tip scissors",
-        "hands gluing the unfolded chain of hearts inside a folded white card",
-        "hands writing tiny marks on each heart of the finished card, no readable words"
-      ],
       "imagesEtapes": [
         "assets/creations/carte-coeur-accordeon/etape-1.webp",
         "assets/creations/carte-coeur-accordeon/etape-2.webp",
@@ -4012,14 +3445,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "An adult cuts the wire: the ends are sharp. Turn the ends inward."
       },
-      "promptImage": "a wire heart photo holder in a white clay base holding a small printed photo of a pet, on a shelf",
-      "promptsEtapes": [
-        "hands shaping a ball of white air-dry clay with a flat bottom",
-        "adult hands cutting a length of soft silver craft wire with pliers",
-        "hands bending the wire into a heart shape with a small spiral at the top",
-        "hands pushing the end of the wire heart into the clay base",
-        "hands slipping a small printed photo into the wire spiral"
-      ],
       "imagesEtapes": [
         "assets/creations/porte-photo-coeur/etape-1.webp",
         "assets/creations/porte-photo-coeur/etape-2.webp",
@@ -4068,14 +3493,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Handle the glass jar gently."
       },
-      "promptImage": "a glass jar filled with small rolled pastel paper notes tied with ribbon, a bow on the lid, on a bedside table",
-      "promptsEtapes": [
-        "hands cutting small strips of pastel paper with round-tip scissors",
-        "hands writing short unreadable words on a paper strip with a marker",
-        "hands rolling a strip and tying it with thin ribbon",
-        "hands dropping rolled notes into a glass jar",
-        "hands tying a ribbon bow around the lid of the full jar"
-      ],
       "imagesEtapes": [
         "assets/creations/bocal-mots-doux/etape-1.webp",
         "assets/creations/bocal-mots-doux/etape-2.webp",
@@ -4126,14 +3543,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. An adult starts the eye holes."
       },
-      "promptImage": "a purple and gold glittering cardboard eye mask with feathers on one side, lying on a table with confetti",
-      "promptsEtapes": [
-        "hands drawing an eye-mask outline on white cardboard with a pencil",
-        "adult and child hands cutting out the mask and eye holes",
-        "hands decorating the mask with purple marker and gold glitter glue",
-        "hands gluing three colorful feathers on one side of the mask",
-        "hands tying an elastic cord through a hole on the side of the finished mask"
-      ],
       "imagesEtapes": [
         "assets/creations/masque-venitien/etape-1.webp",
         "assets/creations/masque-venitien/etape-2.webp",
@@ -4183,14 +3592,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. The eye holes are cut with an adult."
       },
-      "promptImage": "an orange fox mask made from a paper plate with pointed ears, lying on a table",
-      "promptsEtapes": [
-        "hands painting the back of a paper plate orange with a brush",
-        "hands drawing a white muzzle and black nose on the dry orange plate",
-        "hands gluing two pointed paper ears at the top of the plate",
-        "adult hands cutting eye holes in the fox plate",
-        "hands tying an elastic cord to the side of the finished fox mask"
-      ],
       "imagesEtapes": [
         "assets/creations/masque-animal/etape-1.webp",
         "assets/creations/masque-animal/etape-2.webp",
@@ -4240,14 +3641,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "a cardboard headband crown with a fan of rainbow feathers, displayed on a table with streamers",
-      "promptsEtapes": [
-        "hands cutting a strip of turquoise cardboard",
-        "hands sticking colorful round stickers on the strip",
-        "hands gluing rainbow feathers behind the top edge of the strip",
-        "hands wrapping the feathered strip into a ring",
-        "hands stapling the ends of the finished feathered crown"
-      ],
       "imagesEtapes": [
         "assets/creations/couronne-plumes/etape-1.webp",
         "assets/creations/couronne-plumes/etape-2.webp",
@@ -4295,14 +3688,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "An adult does the ironing: the iron gets very hot."
       },
-      "promptImage": "the fuse bead strawberry coaster under a glass of lemonade on the table",
-      "promptsEtapes": [
-        "hands setting a round pegboard and bowls of fuse beads on the table",
-        "hands placing red beads around a strawberry outline on the pegboard",
-        "the strawberry filled in with red beads, small yellow seeds and green leaves",
-        "adult hands ironing over parchment paper on the bead strawberry",
-        "the cooled bead strawberry coaster pressed flat under a book, a hand lifting the book"
-      ],
       "imagesEtapes": [
         "assets/creations/dessous-verre-fruits/etape-1.webp",
         "assets/creations/dessous-verre-fruits/etape-2.webp",
@@ -4351,14 +3736,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "An adult does the ironing: the iron gets very hot."
       },
-      "promptImage": "a pixel style fuse bead letter key ring in turquoise with a white outline, clipped to a school backpack",
-      "promptsEtapes": [
-        "hands placing turquoise fuse beads in a big pixel letter shape on a square pegboard",
-        "hands adding a white outline of beads around the letter",
-        "a finger pointing to the empty top bead hole left for the ring",
-        "adult hands ironing over parchment paper on the bead letter",
-        "hands threading a metal key ring through the top hole of the fused letter"
-      ],
       "imagesEtapes": [
         "assets/creations/porte-cles-perles/etape-1.webp",
         "assets/creations/porte-cles-perles/etape-2.webp",
@@ -4403,14 +3780,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "No particular risk."
       },
-      "promptImage": "a pink origami crane with spread wings on a light wood shelf next to a small plant",
-      "promptsEtapes": [
-        "hands collapsing a creased pink square of origami paper into a small square base",
-        "hands lifting a flap into a long diamond shape",
-        "hands folding the edges of the diamond to the middle to slim the legs",
-        "hands folding the neck and tail points upward inside",
-        "hands gently spreading the wings of the finished pink crane"
-      ],
       "imagesEtapes": [
         "assets/creations/grue-origami/etape-1.webp",
         "assets/creations/grue-origami/etape-2.webp",
@@ -4456,14 +3825,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Make your frog jump away from faces."
       },
-      "promptImage": "two green origami jumping frogs mid-hop on a wooden table",
-      "promptsEtapes": [
-        "hands creasing the top of a green paper rectangle into a triangle",
-        "hands folding the triangle sides to form the front legs point",
-        "hands folding the bottom part up and the sides toward the middle",
-        "hands folding the bottom into a zigzag spring",
-        "a finger pressing the back of the finished green frog so it hops"
-      ],
       "imagesEtapes": [
         "assets/creations/grenouille-sauteuse/etape-1.webp",
         "assets/creations/grenouille-sauteuse/etape-2.webp",
@@ -4509,14 +3870,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "No particular risk."
       },
-      "promptImage": "a sheet of white paper with overlapping colorful spirograph rosettes, framed on a desk",
-      "promptsEtapes": [
-        "hands taping a white sheet of paper to the table at the corners",
-        "hands holding a large plastic spirograph ring flat in the center of the paper",
-        "hands placing a small gear wheel inside the ring with a marker tip in one of its holes",
-        "hands turning the gear around the ring, a colorful looping rosette taking shape",
-        "a second rosette in another color drawn over the first, hands switching markers"
-      ],
       "imagesEtapes": [
         "assets/creations/rosaces-spirographe/etape-1.webp",
         "assets/creations/rosaces-spirographe/etape-2.webp",
@@ -4561,14 +3914,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "No particular risk."
       },
-      "promptImage": "a sheet with big outlined letters filled with black doodle patterns and pastel touches, pinned to a bedroom door, letters not forming a readable word",
-      "promptsEtapes": [
-        "hands drawing big rounded bubble letter outlines in pencil, abstract shapes not readable as a word",
-        "hands tracing the letter outlines with a black fine marker",
-        "hands drawing lines that divide each letter into small sections",
-        "hands filling sections with dots, zigzags and tiny hearts in black marker",
-        "hands adding pastel color to some patterns of the finished doodle letters"
-      ],
       "imagesEtapes": [
         "assets/creations/prenom-doodle/etape-1.webp",
         "assets/creations/prenom-doodle/etape-2.webp",
@@ -4613,14 +3958,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "No particular risk."
       },
-      "promptImage": "colorful puffy bubble letter shapes with shadows and white highlights on a sheet of paper, abstract shapes not forming readable text",
-      "promptsEtapes": [
-        "hands drawing simple thin pencil strokes spaced out on paper, not readable letters",
-        "hands drawing rounded balloon outlines around the pencil strokes",
-        "hands erasing the inner pencil lines and tracing the balloon outlines in black",
-        "hands adding gray shadows on the same side of each shape",
-        "hands coloring the bubble shapes in pastel gradients with white highlights"
-      ],
       "imagesEtapes": [
         "assets/creations/lettres-bulles/etape-1.webp",
         "assets/creations/lettres-bulles/etape-2.webp",
@@ -4668,14 +4005,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Scratch by pulling the toothpick toward you, never pointing it at your eyes."
       },
-      "promptImage": "a black scratch art card with a rainbow-colored owl and stars scratched into it, propped on a desk",
-      "promptsEtapes": [
-        "hands coloring a white card in bright rainbow stripes with oil pastels",
-        "hands mixing black poster paint with a drop of dish soap in a small cup",
-        "hands painting over the rainbow card with black paint",
-        "hands scratching a curvy line with a toothpick revealing rainbow colors",
-        "hands adding fine scratched details to a rainbow owl on the black card"
-      ],
       "imagesEtapes": [
         "assets/creations/carte-gratter-noire/etape-1.webp",
         "assets/creations/carte-gratter-noire/etape-2.webp",
@@ -4721,14 +4050,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Small pieces never go in the mouth: watch out for little ones nearby."
       },
-      "promptImage": "a small colorful house of generic building bricks with a door, a window, a stepped roof and a little garden on a green baseplate",
-      "promptsEtapes": [
-        "hands placing a first row of bricks in a rectangle on a green baseplate",
-        "hands stacking overlapping bricks to build the walls",
-        "walls with a door gap and a window gap, a hand placing a brick",
-        "hands building a stepped red roof on top of the walls",
-        "hands adding a little flower and path in front of the finished brick house"
-      ],
       "imagesEtapes": [
         "assets/creations/briques-maison/etape-1.webp",
         "assets/creations/briques-maison/etape-2.webp",
@@ -4775,14 +4096,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Small pieces and the marble never go in the mouth."
       },
-      "promptImage": "a marble maze made of generic building bricks on a baseplate with a glass marble near the finish",
-      "promptsEtapes": [
-        "hands building a low border wall around a gray baseplate",
-        "hands placing a green start brick and a red finish brick",
-        "hands adding inner walls to form corridors",
-        "a finger pushing a glass marble through a corridor",
-        "hands tilting the finished maze plate so the marble rolls"
-      ],
       "imagesEtapes": [
         "assets/creations/briques-labyrinthe/etape-1.webp",
         "assets/creations/briques-labyrinthe/etape-2.webp",
@@ -4832,14 +4145,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Fold the cardboard along a ruler."
       },
-      "promptImage": "a small cardboard house with drawn windows, an open door and a folded roof, standing on a shelf next to plants",
-      "promptsEtapes": [
-        "hands drawing a house net pattern on thin cardboard with a ruler and pencil",
-        "hands drawing windows, a door and roof tiles with markers on the flat pattern",
-        "hands cutting out the pattern and cutting the door on three sides",
-        "hands folding the walls and gluing the tab to close the house",
-        "hands placing the folded roof onto the finished little house"
-      ],
       "imagesEtapes": [
         "assets/creations/petite-maison-3d/etape-1.webp",
         "assets/creations/petite-maison-3d/etape-2.webp",
@@ -4887,14 +4192,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Launch only pompoms, never at anyone."
       },
-      "promptImage": "a craft stick catapult with a plastic spoon next to colorful pompoms and a paper cup target on a table",
-      "promptsEtapes": [
-        "hands wrapping rubber bands around both ends of a stack of five craft sticks",
-        "hands binding two craft sticks together at one end with a rubber band",
-        "hands sliding the stick stack between the two sticks forming a V",
-        "hands attaching a plastic spoon to the top stick with a rubber band",
-        "a finger pressing the spoon loaded with a pompom, ready to launch"
-      ],
       "imagesEtapes": [
         "assets/creations/catapulte-batonnets/etape-1.webp",
         "assets/creations/catapulte-batonnets/etape-2.webp",
@@ -4943,14 +4240,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Never look at the sun through your kaleidoscope."
       },
-      "promptImage": "a decorated cardboard tube kaleidoscope lying next to a circle showing a colorful symmetric kaleidoscope pattern",
-      "promptsEtapes": [
-        "hands cutting strips of silver mirror card with round-tip scissors",
-        "hands taping three mirror strips into a triangular prism and sliding it into a cardboard tube",
-        "hands placing colorful beads on tracing paper over one end of the tube",
-        "hands taping a second tracing paper circle over the beads",
-        "hands decorating the finished kaleidoscope tube with patterned paper"
-      ],
       "imagesEtapes": [
         "assets/creations/kaleidoscope/etape-1.webp",
         "assets/creations/kaleidoscope/etape-2.webp",
@@ -5001,14 +4290,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "a colorful hand-drawn landscape puzzle almost complete on a table, a few loose pieces beside it",
-      "promptsEtapes": [
-        "hands coloring a bright drawing of a landscape with a sun and a house that fills the sheet",
-        "hands gluing the drawing onto thin cardboard",
-        "hands drawing puzzle piece shapes in pencil on the back of the cardboard",
-        "hands cutting out puzzle pieces with round-tip scissors",
-        "hands fitting the last pieces of the drawing puzzle together"
-      ],
       "imagesEtapes": [
         "assets/creations/puzzle-dessin/etape-1.webp",
         "assets/creations/puzzle-dessin/etape-2.webp",
@@ -5058,14 +4339,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "a fanned hand of handmade illustrated playing cards with colored bands, next to a neat stack of cards on a table, no readable text",
-      "promptsEtapes": [
-        "hands writing an unreadable list on a sheet with seven colored dots",
-        "hands cutting identical rectangles of white card stock along ruler lines",
-        "hands drawing a small cat on a card with a colored band at the top",
-        "hands writing tiny unreadable lines at the bottom of an illustrated card",
-        "hands shuffling the finished stack of illustrated cards"
-      ],
       "imagesEtapes": [
         "assets/creations/sept-familles/etape-1.webp",
         "assets/creations/sept-familles/etape-2.webp",
@@ -5115,14 +4388,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "a handmade memory game laid out face down in a grid with two matching cards turned over showing drawn strawberries",
-      "promptsEtapes": [
-        "hands cutting card stock squares along ruler lines",
-        "hands sketching a strawberry, a cat and a sun on separate small cards",
-        "hands drawing the same strawberry on a second card next to the first",
-        "hands drawing a matching star pattern on the backs of the cards",
-        "hands turning over two matching cards in a face-down grid"
-      ],
       "imagesEtapes": [
         "assets/creations/memory-illustre/etape-1.webp",
         "assets/creations/memory-illustre/etape-2.webp",
@@ -5170,14 +4435,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Ask an adult to staple if needed."
       },
-      "promptImage": "a handmade stapled storybook open on a cozy bed showing colorful drawings and unreadable handwriting",
-      "promptsEtapes": [
-        "hands stapling three folded sheets of paper into a booklet",
-        "hands drawing a small hero character with a cape on a scrap of paper",
-        "hands writing unreadable lines on the first page of the booklet",
-        "hands drawing an adventure scene on an inside page next to unreadable text",
-        "hands coloring the cover drawing of the finished booklet, no readable title"
-      ],
       "imagesEtapes": [
         "assets/creations/histoire-personnalisee/etape-1.webp",
         "assets/creations/histoire-personnalisee/etape-2.webp",
@@ -5223,14 +4480,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "No particular risk."
       },
-      "promptImage": "a finished colorful four-panel comic strip about a cat and a fish on a desk, speech bubbles with unreadable scribbles",
-      "promptsEtapes": [
-        "hands drawing four equal panels with a ruler and pencil",
-        "hands sketching a small cat character in the first panel",
-        "pencil sketches of a cat and a fishbowl in all four panels",
-        "hands inking speech bubbles with unreadable scribbles in black marker",
-        "hands coloring the finished four-panel comic"
-      ],
       "imagesEtapes": [
         "assets/creations/bd-4-cases/etape-1.webp",
         "assets/creations/bd-4-cases/etape-2.webp",
@@ -5280,14 +4529,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Ask before cutting a photo."
       },
-      "promptImage": "a cardboard photo collage of seaside holiday photos cut in circles and hearts with stickers, hung on a bedroom wall, photos showing landscapes only",
-      "promptsEtapes": [
-        "hands spreading printed landscape and beach photos on the table",
-        "hands cutting a printed photo into a heart shape",
-        "hands arranging cut photos on a large pastel cardboard without glue",
-        "hands gluing overlapping photos onto the cardboard",
-        "hands adding star stickers and doodles around the photo collage"
-      ],
       "imagesEtapes": [
         "assets/creations/montage-photo/etape-1.webp",
         "assets/creations/montage-photo/etape-2.webp",
@@ -5337,14 +4578,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. An adult makes the slit in the flap."
       },
-      "promptImage": "a peach felt flat pencil case with a buttoned flap, colored pencils peeking out, on a school desk",
-      "promptsEtapes": [
-        "hands cutting a rectangle of peach felt along a ruler",
-        "hands folding the felt bottom up, leaving a flap at the top",
-        "hands sewing a side seam with a running stitch and a blunt needle",
-        "hands sewing a big button on the front of the felt case",
-        "hands buttoning the flap of the finished pencil case"
-      ],
       "imagesEtapes": [
         "assets/creations/trousse-plate-bouton/etape-1.webp",
         "assets/creations/trousse-plate-bouton/etape-2.webp",
@@ -5392,14 +4625,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "An adult applies the strong glue."
       },
-      "promptImage": "a gold hair clip decorated with white letter beads and pastel beads, lying on a jewelry dish, letters not readable",
-      "promptsEtapes": [
-        "hands picking white letter beads from a small bowl, letters not readable",
-        "hands lining up letter beads with pastel beads on each side",
-        "hands holding a blank gold hair clip next to the bead row to measure",
-        "adult hands applying glue on the clip while child hands place a bead",
-        "the finished bead hair clip drying on a sheet of paper, a hand nearby"
-      ],
       "imagesEtapes": [
         "assets/creations/barrette-prenom/etape-1.webp",
         "assets/creations/barrette-prenom/etape-2.webp",
@@ -5447,14 +4672,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "a sage-green painted shoebox decorated with patterned paper triangles and flowers, lid on, on a bedroom shelf",
-      "promptsEtapes": [
-        "hands peeling a label off a plain shoebox",
-        "hands painting the shoebox sage green with a brush",
-        "hands cutting triangles and flowers from patterned paper",
-        "hands gluing paper shapes onto the painted box lid",
-        "hands placing small treasures into the finished decorated box"
-      ],
       "imagesEtapes": [
         "assets/creations/boite-a-bazar/etape-1.webp",
         "assets/creations/boite-a-bazar/etape-2.webp",
@@ -5503,14 +4720,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Push through the paper over the modeling clay, never over your hand."
       },
-      "promptImage": "the same pastel paper pinwheel on a paper straw standing in a small pot by a sunny window",
-      "promptsEtapes": [
-        "hands cutting a square of pastel patterned paper with round-tip scissors",
-        "hands cutting along pencil diagonals of the square toward the center, stopping before the middle",
-        "hands bringing four alternate points to the center of the square without creasing",
-        "hands pushing a split pin through the gathered center and the top of a paper straw, a ball of modeling clay underneath",
-        "the finished pinwheel held up on its straw, blades slightly blurred as it spins"
-      ],
       "imagesEtapes": [
         "assets/creations/moulin-a-vent/etape-1.webp",
         "assets/creations/moulin-a-vent/etape-2.webp",
@@ -5556,14 +4765,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Only play where there are no cars, with an adult’s okay."
       },
-      "promptImage": "the same colorful chalk hopscotch with flower and planet drawings on a sunny garden path, a small pebble on one box",
-      "promptsEtapes": [
-        "a hand holding a stick of pastel sidewalk chalk above an empty flat paved garden path",
-        "hands drawing the outline of hopscotch boxes in white chalk on the path",
-        "hands decorating hopscotch boxes with chalk flowers and planets in pastel colors",
-        "hands adding small chalk symbols like a foot and a spiral inside some boxes",
-        "a hand tossing a small pebble onto the finished decorated hopscotch"
-      ],
       "imagesEtapes": [
         "assets/creations/marelle-craie/etape-1.webp",
         "assets/creations/marelle-craie/etape-2.webp",
@@ -5611,14 +4812,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Fold the pipe cleaner ends inward so they don’t poke."
       },
-      "promptImage": "the same tissue paper flower crown in pink, peach and lavender with ribbons, resting on a cushion by a window",
-      "promptsEtapes": [
-        "hands twisting two green pipe cleaners into a circle",
-        "hands cutting squares from pastel tissue paper with round-tip scissors",
-        "hands folding a stack of tissue paper squares like a fan and twisting a piece of pipe cleaner around the middle",
-        "hands gently pulling up the layers of a tissue paper flower to open it",
-        "hands attaching a tissue flower to the pipe cleaner crown, several flowers already in place"
-      ],
       "imagesEtapes": [
         "assets/creations/couronne-fleurs/etape-1.webp",
         "assets/creations/couronne-fleurs/etape-2.webp",
@@ -5666,14 +4859,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "An adult checks the rim of the can: it can be sharp. Cut the stems with child-safe garden snips or ask for help."
       },
-      "promptImage": "the same tin can bug hotel full of hollow stems and pine cones hanging from a garden fence in spring sunshine",
-      "promptsEtapes": [
-        "an adult’s hands covering the rim of an empty clean tin can with washi tape",
-        "child hands holding a bundle of hollow bamboo stems cut to the length of the can",
-        "hands sliding a roll of corrugated cardboard into the back of the can",
-        "hands packing hollow stems and small pine cones tightly into the can",
-        "hands tying a string around the filled can to hang it"
-      ],
       "imagesEtapes": [
         "assets/creations/hotel-insectes/etape-1.webp",
         "assets/creations/hotel-insectes/etape-2.webp",
@@ -5722,14 +4907,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Wash your hands after touching soil. Choose local wildflower seeds, not invasive plants."
       },
-      "promptImage": "the same round seed bombs drying on a tray beside a small kraft paper bag ready to give, on a garden table",
-      "promptsEtapes": [
-        "hands mixing potting soil and clay powder in a ceramic bowl",
-        "hands sprinkling tiny wildflower seeds into the soil mixture",
-        "a small cup pouring a little water into the bowl while a hand mixes",
-        "hands rolling a walnut-sized ball of soil",
-        "a row of seed bombs drying on a tray and a hand placing the last one"
-      ],
       "imagesEtapes": [
         "assets/creations/bombes-graines/etape-1.webp",
         "assets/creations/bombes-graines/etape-2.webp",
@@ -5777,14 +4954,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Wash your hands after touching soil."
       },
-      "promptImage": "the same cardboard tube pots on a tray with small green sprouts, on a sunny windowsill",
-      "promptsEtapes": [
-        "hands cutting a cardboard tube in half with round-tip scissors",
-        "hands folding the slit flaps of a cardboard tube to close its bottom",
-        "hands filling cardboard tube pots with potting soil on a tray",
-        "a finger pressing a seed into the soil of a tube pot",
-        "a small watering can gently watering the row of tube pots"
-      ],
       "imagesEtapes": [
         "assets/creations/semis-rouleaux/etape-1.webp",
         "assets/creations/semis-rouleaux/etape-2.webp",
@@ -5833,14 +5002,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Hold the mallet with both hands and keep your fingers away from where you tap. An adult stays nearby."
       },
-      "promptImage": "the same white cotton fabric with colorful hammered flower and leaf prints, framed in an embroidery hoop on a wall",
-      "promptsEtapes": [
-        "hands holding a few freshly picked bright flowers and leaves above the table",
-        "hands arranging flowers and leaves on white cotton fabric laid on a wooden board",
-        "hands laying a sheet of paper towel over the flowers",
-        "child hands holding a wooden mallet and tapping on the paper towel, colors showing through",
-        "hands peeling back the paper towel to reveal the colorful flower prints on the fabric"
-      ],
       "imagesEtapes": [
         "assets/creations/fleurs-martelees/etape-1.webp",
         "assets/creations/fleurs-martelees/etape-2.webp",
@@ -5888,14 +5049,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Keep your fingers away from where the staple comes out."
       },
-      "promptImage": "the same pastel paper plate basket with a paper handle holding a few colorful eggs on a spring table",
-      "promptsEtapes": [
-        "hands painting the back of a paper plate in soft lavender with a brush",
-        "hands cutting slits from the rim toward the center of the painted plate",
-        "hands folding up and overlapping the flaps of the plate into a bowl shape",
-        "hands stapling the overlapping flaps of the paper bowl with a small stapler",
-        "hands stapling a paper strip handle onto the basket"
-      ],
       "imagesEtapes": [
         "assets/creations/panier-paques/etape-1.webp",
         "assets/creations/panier-paques/etape-2.webp",
@@ -5943,14 +5096,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same white cardboard tube bunny with pink ears and a pompom tail standing among small eggs on a table",
-      "promptsEtapes": [
-        "hands wrapping a cardboard tube in white paper with glue",
-        "hands cutting bunny ears from white paper with round-tip scissors",
-        "hands gluing the paper ears inside the top of the covered tube",
-        "hands drawing a nose and whiskers on the tube bunny with a marker",
-        "hands gluing a white pompom tail on the back of the bunny"
-      ],
       "imagesEtapes": [
         "assets/creations/lapin-rouleau/etape-1.webp",
         "assets/creations/lapin-rouleau/etape-2.webp",
@@ -6000,14 +5145,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "The adult handles the needle. Wash your hands after touching raw egg. Hold the egg gently: it’s fragile."
       },
-      "promptImage": "the same painted blown eggs with dots and flowers hanging by ribbons from a branch in a vase",
-      "promptsEtapes": [
-        "an adult’s hands blowing out a pierced white egg over a glass bowl",
-        "child hands rinsing an empty eggshell under water and setting it in an egg cup",
-        "hands painting a pastel base color on the eggshell held in an egg cup",
-        "hands painting small dots and flowers on the egg with a fine brush",
-        "hands threading a ribbon through the decorated egg"
-      ],
       "imagesEtapes": [
         "assets/creations/oeufs-decores/etape-1.webp",
         "assets/creations/oeufs-decores/etape-2.webp",
@@ -6056,14 +5193,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same folded paper plate hen with red comb and feather tail standing next to eggs on a spring table",
-      "promptsEtapes": [
-        "hands folding a paper plate in half",
-        "hands painting the folded plate soft yellow",
-        "hands cutting a red paper comb with round-tip scissors",
-        "hands gluing the comb and an orange beak on the plate hen",
-        "hands adding colorful feathers to the back of the hen"
-      ],
       "imagesEtapes": [
         "assets/creations/poule-assiette/etape-1.webp",
         "assets/creations/poule-assiette/etape-2.webp",
@@ -6111,14 +5240,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same curly brown paper nest with three pastel pompom eggs on a moss-green cloth",
-      "promptsEtapes": [
-        "hands cutting thin strips from brown paper with round-tip scissors",
-        "hands wrapping a paper strip around a pencil to curl it",
-        "hands spreading glue inside a paper cupcake case",
-        "hands pressing curly paper strips around the cupcake case",
-        "hands placing three pastel pompoms inside the paper nest"
-      ],
       "imagesEtapes": [
         "assets/creations/nid-papier/etape-1.webp",
         "assets/creations/nid-papier/etape-2.webp",
@@ -6162,14 +5283,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "No particular hazard."
       },
-      "promptImage": "the same pink origami bunny face with drawn eyes standing on a table next to a small flower pot",
-      "promptsEtapes": [
-        "hands folding a pink origami square into a triangle",
-        "hands folding the bottom corners up to form a diamond",
-        "hands folding two points down to form bunny ears",
-        "hands folding the top and sides back to round the bunny head",
-        "hands drawing eyes and whiskers on the folded origami bunny"
-      ],
       "imagesEtapes": [
         "assets/creations/lapin-origami/etape-1.webp",
         "assets/creations/lapin-origami/etape-2.webp",
@@ -6216,14 +5329,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "No particular hazard."
       },
-      "promptImage": "the same three origami tulips in pink, peach and lavender with green stems glued on a cream card standing on a table",
-      "promptsEtapes": [
-        "hands folding a pink origami square into a triangle",
-        "hands folding the corners of the triangle up into a tulip shape",
-        "hands folding a green square into a thin stem",
-        "hands folding the stem and pulling out a leaf",
-        "hands gluing the tulip flower on top of the stem"
-      ],
       "imagesEtapes": [
         "assets/creations/tulipe-origami/etape-1.webp",
         "assets/creations/tulipe-origami/etape-2.webp",
@@ -6272,14 +5377,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "An adult does the ironing: the iron gets very hot."
       },
-      "promptImage": "the same striped pastel fuse bead eggs hanging by ribbons from a small spring branch",
-      "promptsEtapes": [
-        "hands placing white fuse beads on a pegboard in an egg outline",
-        "hands filling the egg shape with pastel bead stripes",
-        "a finished bead egg on the pegboard with an empty peg at the top",
-        "an adult’s hand ironing baking paper over the bead egg",
-        "child hands threading a ribbon through the fused bead egg"
-      ],
       "imagesEtapes": [
         "assets/creations/oeufs-pixel/etape-1.webp",
         "assets/creations/oeufs-pixel/etape-2.webp",
@@ -6324,14 +5421,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Ask an adult to print the page if you are not used to the printer."
       },
-      "promptImage": "the same mandala coloring page fully colored in soft lavender, peach and sage tones, pinned on a wall above a desk",
-      "promptsEtapes": [
-        "a printer tray with the black and white mandala coloring page just printed, a hand picking it up",
-        "hands choosing four colored pencils above the printed mandala page",
-        "a hand coloring the small center petals of the mandala in lavender",
-        "a hand coloring alternate outer petals in peach, half of the mandala colored",
-        "hands holding up the fully colored mandala page"
-      ],
       "imagesEtapes": [
         "assets/creations/coloriage-mandala/etape-1.webp",
         "assets/creations/coloriage-mandala/etape-2.webp",
@@ -6377,14 +5466,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Ask an adult to print the page if you are not used to the printer."
       },
-      "promptImage": "the same hot air balloon color-by-number page fully colored, pinned on a cork board",
-      "promptsEtapes": [
-        "a hand picking up the printed black and white hot air balloon color-by-number page from a printer tray",
-        "a hand coloring the six key circles at the bottom of the page in different colors",
-        "a hand coloring the stripes of the big balloon in coral and yellow",
-        "a hand coloring the hills in two greens, the balloon already colored",
-        "hands holding the finished colorful balloon page"
-      ],
       "imagesEtapes": [
         "assets/creations/coloriage-numeros/etape-1.webp",
         "assets/creations/coloriage-numeros/etape-2.webp",
@@ -6430,14 +5511,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Ask an adult to print the page if you are not used to the printer."
       },
-      "promptImage": "the same spring garden coloring page fully colored in fresh pastel colors, displayed on a small easel",
-      "promptsEtapes": [
-        "a hand picking up the printed black and white spring garden coloring page from a printer tray",
-        "a hand coloring the birdhouse roof with a colored pencil",
-        "a hand coloring tulips and daisies in pink and yellow",
-        "a hand coloring butterfly wings with patterns in lavender",
-        "hands holding the finished colored garden page"
-      ],
       "imagesEtapes": [
         "assets/creations/coloriage-printemps/etape-1.webp",
         "assets/creations/coloriage-printemps/etape-2.webp",
@@ -6490,14 +5563,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. The hair dryer is used by an adult or with one: no flame or iron to reveal the ink."
       },
-      "promptImage": "the same shoebox treasure chest closed with a ribbon and a small combination lock, the paper cipher wheel and three numbered clue cards laid beside it on a table",
-      "promptsEtapes": [
-        "hands placing a small wrapped surprise into a shoebox, a printed sheet with two paper cipher wheels beside it",
-        "hands joining two cut-out paper cipher wheels with a split pin, a card with coded letter boxes nearby",
-        "a hand writing with a cotton bud dipped in lemon juice on a small white card, a halved lemon on a saucer",
-        "hands cutting a card with a big hand-drawn digit into four puzzle pieces with round-tip scissors",
-        "an adult’s hands warming a white card with a hair dryer as faint brown writing appears, child hands holding the cipher wheel"
-      ],
       "imagesEtapes": [
         "assets/creations/journee-escape-game/etape-1.webp",
         "assets/creations/journee-escape-game/etape-2.webp",
@@ -6547,14 +5612,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "An adult does the ironing: the iron gets very hot."
       },
-      "promptImage": "the same lavender fuse bead bookmark with a pixel cat and ribbon tucked into an open book",
-      "promptsEtapes": [
-        "hands placing lavender fuse beads in a long narrow strip on a pegboard",
-        "hands adding a small pixel cat pattern in the bead strip",
-        "the full bead bookmark on the pegboard with an empty peg at the top",
-        "an adult’s hand ironing baking paper over the bead bookmark",
-        "hands tying a ribbon through the top of the bead bookmark"
-      ],
       "imagesEtapes": [
         "assets/creations/marque-page-pixel/etape-1.webp",
         "assets/creations/marque-page-pixel/etape-2.webp",
@@ -6604,14 +5661,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "An adult does the ironing: the iron gets very hot."
       },
-      "promptImage": "the same fuse bead tic-tac-toe grid with peach X and sage O pieces mid-game next to a small fabric pouch",
-      "promptsEtapes": [
-        "hands placing beads in a tic-tac-toe grid on a square pegboard",
-        "hands making small X pieces in peach beads on a pegboard",
-        "hands checking a bead O piece fits inside a square of the grid",
-        "an adult’s hand ironing the bead pieces under baking paper",
-        "hands putting the bead game pieces into a small fabric pouch"
-      ],
       "imagesEtapes": [
         "assets/creations/morpion-voyage/etape-1.webp",
         "assets/creations/morpion-voyage/etape-2.webp",
@@ -6661,14 +5710,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same quilled paper flowers in pink and lavender glued on a cream card standing on a desk",
-      "promptsEtapes": [
-        "hands cutting long thin strips of pastel paper along a ruler",
-        "hands rolling a paper strip tightly around a toothpick",
-        "hands pinching a loose paper coil into a teardrop petal",
-        "hands gluing teardrop petals in a circle on a cream card",
-        "hands adding a green paper stem and leaves to the quilled flower"
-      ],
       "imagesEtapes": [
         "assets/creations/fleurs-quilling/etape-1.webp",
         "assets/creations/fleurs-quilling/etape-2.webp",
@@ -6716,14 +5757,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Keep the foam away from your eyes and mouth. Protect the table and your clothes."
       },
-      "promptImage": "the same marbled papers with pink, blue and lavender swirls drying side by side on the table",
-      "promptsEtapes": [
-        "hands spreading white shaving foam in a shallow baking dish",
-        "a hand dropping food coloring dots onto the foam",
-        "a hand drawing swirls through the colored foam with a toothpick",
-        "hands laying a sheet of paper on the swirled foam",
-        "hands scraping foam off the paper with a ruler, revealing marbled colors"
-      ],
       "imagesEtapes": [
         "assets/creations/papier-marbre/etape-1.webp",
         "assets/creations/papier-marbre/etape-2.webp",
@@ -6774,14 +5807,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Keep glitter away from your eyes."
       },
-      "promptImage": "the same cream shaker card with a heart window full of pastel confetti standing on a table",
-      "promptsEtapes": [
-        "hands cutting a heart-shaped window in the front of a folded cream card",
-        "hands gluing clear plastic behind the heart window",
-        "hands gluing thin cardboard strips around the window on the inside",
-        "hands pouring pastel confetti into the cardboard frame",
-        "hands decorating the front of the finished shaker card with a marker"
-      ],
       "imagesEtapes": [
         "assets/creations/carte-a-secouer/etape-1.webp",
         "assets/creations/carte-a-secouer/etape-2.webp",
@@ -6830,14 +5855,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "No particular hazard."
       },
-      "promptImage": "the same symmetrical butterfly drawing colored in pastels on a desk next to a small mirror",
-      "promptsEtapes": [
-        "hands drawing a straight middle line on a folded sheet with a ruler",
-        "a hand drawing half of a butterfly on one side of the line",
-        "a hand drawing the matching second half of the butterfly",
-        "a small mirror standing on the middle line of the drawing, a hand holding it",
-        "a hand coloring both wings of the butterfly in matching colors"
-      ],
       "imagesEtapes": [
         "assets/creations/dessin-symetrique/etape-1.webp",
         "assets/creations/dessin-symetrique/etape-2.webp",
@@ -6884,14 +5901,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "No particular hazard."
       },
-      "promptImage": "the same low-poly geometric fox drawing in shades of orange and cream on a desk with colored pencils",
-      "promptsEtapes": [
-        "a hand drawing the simple outline of a fox head in pencil",
-        "a hand placing dots along and inside the fox outline",
-        "a hand joining dots with a ruler into triangles",
-        "a hand coloring triangles in shades of orange with colored pencils",
-        "a hand erasing extra pencil lines around the finished geometric fox"
-      ],
       "imagesEtapes": [
         "assets/creations/animal-geometrique/etape-1.webp",
         "assets/creations/animal-geometrique/etape-2.webp",
@@ -6938,14 +5947,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Flick the paint toward the paper, away from your face. Wear an old T-shirt."
       },
-      "promptImage": "the same purple and pink sponge-painted galaxy with white stars on black paper pinned on a wall",
-      "promptsEtapes": [
-        "hands pouring purple, pink and blue paint onto a plate",
-        "a hand dabbing a sponge in a spiral on black paper",
-        "a hand blending sponge-painted colors on the black paper",
-        "a thumb flicking white paint from an old toothbrush onto the galaxy",
-        "a hand adding big stars with a fine brush on the galaxy painting"
-      ],
       "imagesEtapes": [
         "assets/creations/galaxie-eponge/etape-1.webp",
         "assets/creations/galaxie-eponge/etape-2.webp",
@@ -6988,14 +5989,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Keep small bricks away from little brothers and sisters."
       },
-      "promptImage": "the same small yellow brick duck with orange beak standing on blue bricks on a desk",
-      "promptsEtapes": [
-        "hands stacking two yellow plain building bricks slightly offset",
-        "hands adding a small yellow brick for the neck",
-        "hands adding a yellow brick head",
-        "hands clicking a small orange brick on as a beak",
-        "hands adding small wing bricks to the brick duck"
-      ],
       "imagesEtapes": [
         "assets/creations/briques-canard/etape-1.webp",
         "assets/creations/briques-canard/etape-2.webp",
@@ -7046,14 +6039,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "The adult pokes the caps and cuts the skewer tips. Don’t blow the balloon up too much."
       },
-      "promptImage": "the same cardboard balloon car with bottle cap wheels and a pink balloon on a wooden floor",
-      "promptsEtapes": [
-        "hands cutting a cardboard rectangle with round-tip scissors",
-        "hands threading bottle caps onto a wooden skewer axle with blunt cut ends",
-        "hands taping straw pieces under the cardboard and sliding the axles in",
-        "hands taping a balloon onto a straw on top of the car",
-        "a hand letting go of the car as the balloon deflates, the car rolling on the floor"
-      ],
       "imagesEtapes": [
         "assets/creations/voiture-ballon/etape-1.webp",
         "assets/creations/voiture-ballon/etape-2.webp",
@@ -7102,14 +6087,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Make the hole over modeling clay, never over your hand."
       },
-      "promptImage": "the same colorful cardboard spinning top on a short pencil spinning on a table, colors blurred",
-      "promptsEtapes": [
-        "hands tracing around a glass on cardboard with a pencil",
-        "hands dividing the cardboard circle into six parts with a ruler",
-        "a hand coloring the parts of the disc in rainbow pastel colors",
-        "a hand making a small hole in the center of the disc with a pencil, modeling clay underneath",
-        "hands pushing a short pencil through the disc to make a top"
-      ],
       "imagesEtapes": [
         "assets/creations/toupie-carton/etape-1.webp",
         "assets/creations/toupie-carton/etape-2.webp",
@@ -7160,14 +6137,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Keep magnets away from small children and screens."
       },
-      "promptImage": "the same colorful cardboard fish with paper clips spread on a blue cloth with a stick fishing rod and magnet",
-      "promptsEtapes": [
-        "hands cutting fish shapes out of cardboard with round-tip scissors",
-        "hands coloring the cardboard fish with markers",
-        "hands sliding a paper clip onto the nose of a cardboard fish",
-        "hands tying a magnet to a string on a wooden stick",
-        "a magnet on a string lifting a cardboard fish by its paper clip"
-      ],
       "imagesEtapes": [
         "assets/creations/peche-aimants/etape-1.webp",
         "assets/creations/peche-aimants/etape-2.webp",
@@ -7214,14 +6183,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Keep your fingers away from where the staple comes out."
       },
-      "promptImage": "the same small handmade gratitude notebook with a decorated cover and a ribbon on a bedside table",
-      "promptsEtapes": [
-        "hands folding sheets of paper in half and nesting them",
-        "hands stapling the folded sheets along the spine",
-        "hands decorating the notebook cover with stickers and abstract marker patterns",
-        "hands drawing short lines and a small box on a notebook page",
-        "hands tying a ribbon around the closed notebook"
-      ],
       "imagesEtapes": [
         "assets/creations/carnet-gratitude/etape-1.webp",
         "assets/creations/carnet-gratitude/etape-2.webp",
@@ -7270,14 +6231,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "No particular hazard."
       },
-      "promptImage": "the same hand-drawn imaginary island map with mountains, forests and a compass rose, colored in soft tones, on a desk",
-      "promptsEtapes": [
-        "a hand drawing the outline of an island in pencil on paper",
-        "a hand drawing small mountains and trees on the island map",
-        "a hand drawing a tiny castle and a cave on the map",
-        "a hand drawing a compass rose in the corner of the map, place names as abstract marks",
-        "a hand coloring the sea around the island in light blue"
-      ],
       "imagesEtapes": [
         "assets/creations/carte-monde-imaginaire/etape-1.webp",
         "assets/creations/carte-monde-imaginaire/etape-2.webp",
@@ -7328,14 +6281,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same cardboard photo board with three strings, pastel clothespins and photos hanging on a bedroom wall",
-      "promptsEtapes": [
-        "hands decorating the border of a cardboard rectangle with marker patterns",
-        "hands punching holes along the sides of the cardboard with a hole punch",
-        "hands threading string across the cardboard through the holes",
-        "hands wrapping washi tape around wooden clothespins",
-        "hands clipping printed photos onto the strings with decorated clothespins"
-      ],
       "imagesEtapes": [
         "assets/creations/pele-mele-pinces/etape-1.webp",
         "assets/creations/pele-mele-pinces/etape-2.webp",
@@ -7383,14 +6328,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same lavender and peach flat macramé bracelet with a wooden bead lying on a small dish",
-      "promptsEtapes": [
-        "hands cutting cotton threads with round-tip scissors",
-        "hands taping the knotted threads to the table",
-        "hands making a square knot around the core threads",
-        "hands sliding a wooden bead onto the core threads in the middle of the braid",
-        "hands tying the finished macramé bracelet ends"
-      ],
       "imagesEtapes": [
         "assets/creations/bracelet-macrame/etape-1.webp",
         "assets/creations/bracelet-macrame/etape-2.webp",
@@ -7438,14 +6375,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "The adult cuts the wire and folds the ends so they don’t scratch."
       },
-      "promptImage": "the same thin wire ring with a pastel bead resting on a small ceramic dish",
-      "promptsEtapes": [
-        "an adult’s hands cutting soft craft wire with pliers",
-        "child hands threading a pastel bead onto the middle of the wire",
-        "hands wrapping the wire around a thick marker with the bead on top",
-        "hands winding the wire ends around the base of the bead",
-        "an adult’s hands pressing the wire ends flat with pliers"
-      ],
       "imagesEtapes": [
         "assets/creations/bague-fil-perle/etape-1.webp",
         "assets/creations/bague-fil-perle/etape-2.webp",
@@ -7495,14 +6424,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. The needle has a rounded tip; put it back in its box afterward."
       },
-      "promptImage": "the same sage green felt coin purse with a peach button closed on a table beside a few coins",
-      "promptsEtapes": [
-        "hands cutting a felt rectangle with a rounded end with round-tip scissors",
-        "hands folding the felt and holding it with small clips",
-        "hands sewing the side of the felt pouch with running stitch and a blunt needle",
-        "hands sewing a button on the front of the felt pouch",
-        "hands buttoning the flap of the finished felt purse"
-      ],
       "imagesEtapes": [
         "assets/creations/porte-monnaie-feutrine/etape-1.webp",
         "assets/creations/porte-monnaie-feutrine/etape-2.webp",
@@ -7551,14 +6472,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Wash your hands after modeling and painting."
       },
-      "promptImage": "the same painted clay succulents in a small terracotta pot on a sunny windowsill",
-      "promptsEtapes": [
-        "hands pressing a ball of white air-dry clay into a small terracotta pot",
-        "hands rolling and flattening small drops of clay into leaves",
-        "hands arranging clay leaves in a rosette in the pot",
-        "hands marking lines on a small clay cactus with a toothpick",
-        "hands painting the dried clay succulent in soft green with pink tips"
-      ],
       "imagesEtapes": [
         "assets/creations/succulentes-argile/etape-1.webp",
         "assets/creations/succulentes-argile/etape-2.webp",
@@ -7604,14 +6517,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Wash your hands after modeling and painting."
       },
-      "promptImage": "the same painted clay snails with pastel spiral shells sitting on the rim of a plant pot",
-      "promptsEtapes": [
-        "hands rolling a long coil of white air-dry clay",
-        "hands rolling the thin end of the coil into a spiral shell",
-        "hands shaping the snail body and lifting its head",
-        "hands adding small antennae with a toothpick",
-        "hands painting the dried snail shell in lavender and peach"
-      ],
       "imagesEtapes": [
         "assets/creations/escargots-argile/etape-1.webp",
         "assets/creations/escargots-argile/etape-2.webp",
@@ -7661,14 +6566,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same pastel greeting card standing half open on the table, a paper bouquet of pink, lavender and peach flowers popping up from the fold, next to a small vase",
-      "promptsEtapes": [
-        "hands folding a sheet of white card stock in half and pressing the crease",
-        "hands cutting two short parallel slits in the middle of the fold with round-tip scissors, then pushing the small tab inside the card",
-        "hands cutting paper flowers and leaves from pink, lavender, peach and sage paper",
-        "hands gluing a strip of paper flowers onto the front of the pop-up tab inside the open card",
-        "hands drawing small hearts and dots on the front of the closed card with a marker"
-      ],
       "imagesEtapes": [
         "assets/creations/carte-bouquet-3d/etape-1.webp",
         "assets/creations/carte-bouquet-3d/etape-2.webp",
@@ -7722,14 +6619,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "An adult does the oven baking. Wash your hands after painting."
       },
-      "promptImage": "the same painted salt dough handprint medallion in soft pastel colors hanging from a ribbon on a wall hook",
-      "promptsEtapes": [
-        "hands kneading a ball of pale salt dough in a mixing bowl, flour and salt nearby",
-        "hands rolling the dough into a thick disc on baking paper with a rolling pin",
-        "a child's hand pressing flat into the dough disc, fingers spread",
-        "a hand making a hole at the top of the handprint disc with a toothpick and drawing small dots around it",
-        "hands painting the baked handprint medallion in lavender and peach, the ribbon ready beside it"
-      ],
       "imagesEtapes": [
         "assets/creations/empreinte-main-pate-sel/etape-1.webp",
         "assets/creations/empreinte-main-pate-sel/etape-2.webp",
@@ -7778,14 +6667,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Ask an adult to print the page if you are not used to the printer."
       },
-      "promptImage": "the same small stapled coupon booklet with a pastel card cover, a few coupons fanned out showing colored hearts, stars, flowers and suns, tied with a ribbon",
-      "promptsEtapes": [
-        "a hand picking up the printed black and white sheet of eight dashed coupons from a printer tray",
-        "a hand writing on the lines of one coupon with a fine marker, the writing shown as abstract unreadable marks",
-        "a hand drawing a small picture in the dotted circle of a coupon and coloring the little heart in pink",
-        "hands cutting out a coupon along its outer dashed line with round-tip scissors",
-        "hands stapling the stack of coupons under a lavender card cover"
-      ],
       "imagesEtapes": [
         "assets/creations/carnet-bons-pour/etape-1.webp",
         "assets/creations/carnet-bons-pour/etape-2.webp",
@@ -7837,14 +6718,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same bouquet of five layered fabric flowers with button centers on green pipe cleaner stems, standing in a small terracotta pot by a window",
-      "promptsEtapes": [
-        "hands cutting three circles of different sizes from floral cotton fabric with round-tip scissors",
-        "hands snipping small cuts around the edge of a fabric circle to make petals",
-        "hands stacking three fabric circles and gluing a button in the center",
-        "hands wrapping the end of a green pipe cleaner behind the fabric flower",
-        "hands pushing the fabric flowers into modeling clay inside a small terracotta pot"
-      ],
       "imagesEtapes": [
         "assets/creations/bouquet-tissu/etape-1.webp",
         "assets/creations/bouquet-tissu/etape-2.webp",
@@ -7895,14 +6768,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Point the needle away from your fingers and put it back in its box afterwards."
       },
-      "promptImage": "the same small striped felt tie key ring with a metal ring and a set of keys, lying on the table",
-      "promptsEtapes": [
-        "hands cutting a small tie shape from navy felt with round-tip scissors, a pencil outline visible",
-        "hands cutting thin peach felt stripes and a tiny rectangle",
-        "hands sewing the felt stripes onto the navy tie with a blunt needle and cotton thread",
-        "hands sewing around the edge of two stacked felt ties with a ribbon loop at the top",
-        "hands threading a metal key ring through the ribbon loop of the finished tie"
-      ],
       "imagesEtapes": [
         "assets/creations/porte-cles-cravate/etape-1.webp",
         "assets/creations/porte-cles-cravate/etape-2.webp",
@@ -7955,14 +6820,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Cover the table with newspaper. Wash your hands after the glue and paint."
       },
-      "promptImage": "the same gold painted papier-mache trophy cup with two handles and a star-decorated base, standing on a shelf",
-      "promptsEtapes": [
-        "hands taping a cardboard tube upright onto a square piece of cardboard",
-        "hands taping a flattened ball of scrunched newspaper on top of the tube and adding two cardboard strip handles",
-        "hands laying glue-soaked newspaper strips over the trophy shape, a bowl of glue mixture beside it",
-        "the newspaper-covered trophy drying on the table, a hand placing it near a window",
-        "hands painting the dry trophy gold with a brush and adding small stars on the base"
-      ],
       "imagesEtapes": [
         "assets/creations/trophee-papier-mache/etape-1.webp",
         "assets/creations/trophee-papier-mache/etape-2.webp",
@@ -8010,14 +6867,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same blue paper corner bookmark with a white collar and a small patterned tie, slipped over the corner of an open book",
-      "promptsEtapes": [
-        "hands folding a blue paper square into a triangle",
-        "hands bringing the two bottom points of the triangle up to the top point",
-        "hands tucking the points into the pocket of the folded corner bookmark",
-        "hands cutting two small white collar triangles and a patterned paper tie",
-        "hands gluing the collar and tie onto the corner bookmark and drawing button dots"
-      ],
       "imagesEtapes": [
         "assets/creations/marque-page-cravate/etape-1.webp",
         "assets/creations/marque-page-cravate/etape-2.webp",
@@ -8068,14 +6917,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "An adult checks that the rim of the can is not sharp before you start. Use round-tip scissors."
       },
-      "promptImage": "the same tin can pencil pot wrapped in decorated paper with string at top and bottom, filled with colored pencils on a desk",
-      "promptsEtapes": [
-        "hands covering the rim of a clean empty tin can with a strip of tape",
-        "hands cutting a long strip of paper as tall as the can",
-        "hands decorating the paper strip with markers, drawing little balls, stars and stripes",
-        "hands wrapping and gluing the decorated strip around the can",
-        "hands winding string around the top of the pot and placing pencils inside"
-      ],
       "imagesEtapes": [
         "assets/creations/pot-crayons-perso/etape-1.webp",
         "assets/creations/pot-crayons-perso/etape-2.webp",
@@ -8123,14 +6964,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same light blue origami shirt with a small patterned paper tie, lying on a pastel greeting card",
-      "promptsEtapes": [
-        "hands folding a light blue paper rectangle in half lengthwise",
-        "hands folding both long edges of the paper to the middle crease",
-        "hands folding the top corners down to form a shirt collar",
-        "hands folding the bottom of the paper up and tucking it under the collar points",
-        "hands slipping a small patterned paper tie under the collar of the origami shirt"
-      ],
       "imagesEtapes": [
         "assets/creations/chemise-cravate-origami/etape-1.webp",
         "assets/creations/chemise-cravate-origami/etape-2.webp",
@@ -8179,14 +7012,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Wash your hands after painting."
       },
-      "promptImage": "the same card standing on a desk, its cover full of fingerprint balloons, ladybugs and flowers drawn with fine lines",
-      "promptsEtapes": [
-        "hands folding a sheet of white card stock in half",
-        "a hand squeezing three dots of pastel paint onto a paper plate",
-        "a fingertip pressing paint fingerprints onto the front of the card",
-        "a hand drawing balloon strings and ladybug legs around the dry fingerprints with a fine black marker",
-        "a hand writing inside the open card, the writing shown as abstract unreadable marks"
-      ],
       "imagesEtapes": [
         "assets/creations/carte-merci-empreintes/etape-1.webp",
         "assets/creations/carte-merci-empreintes/etape-2.webp",
@@ -8239,14 +7064,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Wear the medal during the game, never to sleep."
       },
-      "promptImage": "the same three cardboard medals painted gold, silver and bronze with stars, on colorful ribbons, laid out on the table",
-      "promptsEtapes": [
-        "hands tracing circles around a glass on a sheet of cardboard",
-        "hands painting cardboard circles gold and silver with a brush",
-        "a hand drawing a star on a dry gold cardboard medal with a black marker",
-        "hands punching a hole at the top of a cardboard medal",
-        "hands threading a lavender ribbon through the medal and tying a knot"
-      ],
       "imagesEtapes": [
         "assets/creations/medaille-champion/etape-1.webp",
         "assets/creations/medaille-champion/etape-2.webp",
@@ -8297,14 +7114,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Play with water with an adult nearby."
       },
-      "promptImage": "the same cork raft with a peach paper sail floating in a basin of water on the table",
-      "promptsEtapes": [
-        "hands lining up four wine corks side by side on the table",
-        "hands stretching two rubber bands around the corks",
-        "hands cutting a small triangle sail from peach paper with round-tip scissors",
-        "hands threading the paper sail onto a toothpick and pushing it into the middle cork",
-        "hands placing the cork raft in a basin of water, ripples around it"
-      ],
       "imagesEtapes": [
         "assets/creations/bateau-bouchons/etape-1.webp",
         "assets/creations/bateau-bouchons/etape-2.webp",
@@ -8352,14 +7161,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Never look straight at the sun."
       },
-      "promptImage": "the same sheet of paper in sunlight with colorful patterned shadow drawings of toy animal figures, the figures standing at the edge",
-      "promptsEtapes": [
-        "hands laying a big sheet of white paper on the sunny table by the window",
-        "hands placing small toy animal figures at the edge of the paper, their shadows falling across it",
-        "a hand tracing the outline of a toy giraffe shadow in pencil",
-        "a hand filling the traced shadow shape with stripes and dots in marker",
-        "a hand tracing the moved shadow in a second color beside the first drawing"
-      ],
       "imagesEtapes": [
         "assets/creations/ombres-jouets/etape-1.webp",
         "assets/creations/ombres-jouets/etape-2.webp",
@@ -8404,14 +7205,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Only draw where an adult allows it, away from cars."
       },
-      "promptImage": "the same finished chalk drawing of a deep dark hole with a brown earthy rim and pebbles on light gray pavement, seen from above in sunlight",
-      "promptsEtapes": [
-        "a hand holding a stick of sidewalk chalk above a clean patch of light gray pavement",
-        "a hand drawing a big uneven white chalk oval on the pavement",
-        "hands coloring the inside of the oval dark blue and black with chalk, darker in the middle",
-        "a hand adding a brown chalk rim and small drawn pebbles around the hole",
-        "two child's hands gripping the edge of the chalk hole drawing as if holding on, seen from above, only hands and sleeves"
-      ],
       "imagesEtapes": [
         "assets/creations/trou-trompe-oeil-craie/etape-1.webp",
         "assets/creations/trou-trompe-oeil-craie/etape-2.webp",
@@ -8455,14 +7248,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Play with water with an adult nearby."
       },
-      "promptImage": "the same paper boat decorated with small waves and dots, floating in a shallow basin of water on the table",
-      "promptsEtapes": [
-        "hands folding a sheet of pastel paper in half across its width",
-        "hands folding the two top corners down to the middle to make a triangle",
-        "hands folding the bottom strip up to make a paper hat",
-        "hands opening the paper hat into a square and folding the bottom points up",
-        "hands pulling the two top points outward as the paper boat opens"
-      ],
       "imagesEtapes": [
         "assets/creations/bateau-origami/etape-1.webp",
         "assets/creations/bateau-origami/etape-2.webp",
@@ -8507,14 +7292,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Ask an adult to print the page if you are not used to the printer."
       },
-      "promptImage": "the same beach coloring page fully colored in soft blues, sand yellow and bright parasol stripes, pinned on a cork board",
-      "promptsEtapes": [
-        "a hand picking up the printed black and white beach coloring page from a printer tray",
-        "a hand coloring the sky and sea of the beach page in several soft blues",
-        "a hand coloring the sand and the sandcastle in pale yellow and beige",
-        "a hand coloring the parasol and striped towel in coral, lavender and mint",
-        "hands holding up the fully colored beach page"
-      ],
       "imagesEtapes": [
         "assets/creations/coloriage-vacances/etape-1.webp",
         "assets/creations/coloriage-vacances/etape-2.webp",
@@ -8566,14 +7343,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "An adult does the ironing: the iron gets very hot. An adult uses the strong glue."
       },
-      "promptImage": "the same three fuse bead animal magnets, a fox, a cat and a bee, stuck on a white fridge door",
-      "promptsEtapes": [
-        "hands choosing orange, white and black fuse beads from small pots beside a square pegboard",
-        "hands placing fuse beads on the pegboard to outline a small fox",
-        "hands adding dark beads for the eyes and nose of the bead fox",
-        "an adult's hands ironing baking paper over the bead fox on the pegboard",
-        "an adult's hands gluing a small round magnet on the back of the cooled bead fox"
-      ],
       "imagesEtapes": [
         "assets/creations/aimants-animaux-perles/etape-1.webp",
         "assets/creations/aimants-animaux-perles/etape-2.webp",
@@ -8616,14 +7385,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "No dangerous tools."
       },
-      "promptImage": "the same pink and lavender origami butterfly with raised wings sitting on a wrapped gift box",
-      "promptsEtapes": [
-        "hands creasing a pink origami paper square along its diagonals",
-        "hands collapsing the creased square into a two-layer triangle",
-        "hands folding the two top-layer points up to the top of the triangle",
-        "hands folding the top point down past the edge and folding the tip back",
-        "hands folding the butterfly in half and lifting its wings"
-      ],
       "imagesEtapes": [
         "assets/creations/papillon-origami/etape-1.webp",
         "assets/creations/papillon-origami/etape-2.webp",
@@ -8667,14 +7428,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "No dangerous tools."
       },
-      "promptImage": "the same small blue origami whale with a drawn eye and water spout, sitting on the table beside a few shells",
-      "promptsEtapes": [
-        "hands folding a blue origami square into a triangle and opening it again",
-        "hands folding two edges of the square to the diagonal to make a kite shape",
-        "hands folding the wide point of the kite backward",
-        "hands folding the whale shape in half lengthwise",
-        "hands lifting the thin point of the whale to form the tail"
-      ],
       "imagesEtapes": [
         "assets/creations/baleine-origami/etape-1.webp",
         "assets/creations/baleine-origami/etape-2.webp",
@@ -8719,14 +7472,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Separate the sheets gently: tissue paper tears easily."
       },
-      "promptImage": "the same three fluffy tissue paper pom-poms in peach, lavender and mint hanging from the ceiling by a window",
-      "promptsEtapes": [
-        "hands stacking sheets of peach tissue paper on the table",
-        "hands folding the stack of tissue paper into an accordion",
-        "hands tying a thread tightly around the middle of the folded stack",
-        "hands rounding the ends of the folded tissue paper with round-tip scissors",
-        "hands gently separating the tissue paper layers into a fluffy pom-pom"
-      ],
       "imagesEtapes": [
         "assets/creations/pompons-papier-soie/etape-1.webp",
         "assets/creations/pompons-papier-soie/etape-2.webp",
@@ -8774,14 +7519,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same black-framed butterfly suncatcher filled with pastel tissue paper glowing in a sunny window",
-      "promptsEtapes": [
-        "a hand drawing a butterfly with inner windows on black paper with a white pencil",
-        "hands cutting out the windows of the black paper butterfly with round-tip scissors",
-        "hands laying the black butterfly frame on the sticky side of clear contact paper",
-        "hands filling the windows with small pieces of pink, lavender and mint tissue paper",
-        "hands hanging the finished suncatcher in a window with a string"
-      ],
       "imagesEtapes": [
         "assets/creations/attrape-soleil-vitrail/etape-1.webp",
         "assets/creations/attrape-soleil-vitrail/etape-2.webp",
@@ -8829,14 +7566,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same paper doll chain of six colorful characters holding hands, standing in a zigzag on a shelf",
-      "promptsEtapes": [
-        "hands cutting a long strip of cream paper",
-        "hands folding the paper strip into an accordion",
-        "a hand drawing a simple character on the folded paper, hands and feet touching the edges",
-        "hands cutting around the character outline through all layers with round-tip scissors",
-        "hands coloring the outfits of the unfolded paper doll chain"
-      ],
       "imagesEtapes": [
         "assets/creations/chaine-personnages/etape-1.webp",
         "assets/creations/chaine-personnages/etape-2.webp",
@@ -8885,14 +7614,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same pastel movie-ticket invitations fanned out next to a striped paper bowl of popcorn",
-      "promptsEtapes": [
-        "hands cutting rectangles from peach card stock with round-tip scissors",
-        "hands cutting small half circles at the corners of a card rectangle",
-        "a hand drawing a dotted line near one end of the ticket with a ruler",
-        "a hand writing on the ticket with a marker, the writing shown as abstract unreadable marks",
-        "a hand drawing little popcorn and stars on the ticket invitations"
-      ],
       "imagesEtapes": [
         "assets/creations/invitation-cinema/etape-1.webp",
         "assets/creations/invitation-cinema/etape-2.webp",
@@ -8938,14 +7659,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "No dangerous tools."
       },
-      "promptImage": "the same optical illusion drawing of a hand made of colorful curved lines that appears 3D, lying on the table",
-      "promptsEtapes": [
-        "a child's hand flat on white paper while the other hand traces around it in pencil",
-        "a hand drawing a straight horizontal line with a ruler and marker up to the hand outline",
-        "a hand drawing a curved arch inside the hand outline, joining two straight lines",
-        "a hand continuing the straight line on the other side of the hand outline",
-        "a hand drawing the last colored lines, the hand now looking 3D on the page"
-      ],
       "imagesEtapes": [
         "assets/creations/main-3d/etape-1.webp",
         "assets/creations/main-3d/etape-2.webp",
@@ -8992,14 +7705,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "No dangerous tools."
       },
-      "promptImage": "the same finished colored drawing of a friendly manga-style face with big shiny eyes and lavender spiky hair, on a sketchbook page",
-      "promptsEtapes": [
-        "a hand drawing a light pencil circle with a soft pointed chin on white paper",
-        "a hand drawing a light guide cross on the face shape",
-        "a hand drawing big manga eyes with white highlights on the guide line",
-        "a hand drawing big spiky locks of hair over the head",
-        "a hand coloring the inked manga face with colored pencils, an eraser beside the paper"
-      ],
       "imagesEtapes": [
         "assets/creations/personnage-manga/etape-1.webp",
         "assets/creations/personnage-manga/etape-2.webp",
@@ -9046,14 +7751,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Keep salt away from your eyes and mouth. Wash your hands afterwards."
       },
-      "promptImage": "the same watercolor painting of a deep blue and violet sky with star-like salt crystal textures, propped against a wall",
-      "promptsEtapes": [
-        "a hand painting a wide wet wash of blue watercolor on white card stock",
-        "a hand adding violet watercolor that blends into the wet blue",
-        "fingers sprinkling a pinch of salt over the wet watercolor",
-        "the painting drying flat on the table beside the paints, salt grains visible",
-        "a hand gently brushing the dry salt off the painting, star patterns appearing"
-      ],
       "imagesEtapes": [
         "assets/creations/aquarelle-sel/etape-1.webp",
         "assets/creations/aquarelle-sel/etape-2.webp",
@@ -9103,14 +7800,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "An adult uses the knife. Wash your hands after painting."
       },
-      "promptImage": "the same sheet of kraft paper printed with rows of pastel heart and star potato stamps, the stamps resting beside it",
-      "promptsEtapes": [
-        "an adult's hands cutting a potato in half on a cutting board",
-        "hands pressing a heart cookie cutter into the cut side of the potato",
-        "an adult's hands trimming the potato around the cookie cutter with a knife",
-        "a hand brushing peach paint onto the potato heart stamp",
-        "hands pressing the potato stamp onto kraft paper, a row of printed hearts visible"
-      ],
       "imagesEtapes": [
         "assets/creations/tampons-pomme-de-terre/etape-1.webp",
         "assets/creations/tampons-pomme-de-terre/etape-2.webp",
@@ -9156,14 +7845,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Keep small bricks away from little children."
       },
-      "promptImage": "the same small mint and white brick robot with an antenna and round eyes standing on a baseplate",
-      "promptsEtapes": [
-        "hands sorting mint and white plain building bricks on the table",
-        "hands building two short brick legs on a baseplate",
-        "hands adding a wider brick body and arms to the legs",
-        "hands placing a square brick head with round eyes and an antenna",
-        "hands adding a small screen tile and boosters to the robot"
-      ],
       "imagesEtapes": [
         "assets/creations/briques-robot/etape-1.webp",
         "assets/creations/briques-robot/etape-2.webp",
@@ -9213,14 +7894,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Always pierce over the modeling clay, never over your hand."
       },
-      "promptImage": "the same colorful cardboard jumping jack puppet with split pin joints, arms and legs raised, hanging on a wall",
-      "promptsEtapes": [
-        "a hand drawing the separate body, arm and leg pieces of a puppet on white card stock",
-        "a hand coloring the puppet pieces in pastel markers",
-        "hands piercing a hole in a puppet arm with a toothpick over a ball of modeling clay",
-        "hands joining an arm to the body with a split pin",
-        "hands tying strings behind the puppet, then pulling the middle string as the arms lift"
-      ],
       "imagesEtapes": [
         "assets/creations/pantin-articule/etape-1.webp",
         "assets/creations/pantin-articule/etape-2.webp",
@@ -9270,14 +7943,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Always pierce over the modeling clay, never over your hand. Play away from faces and breakable things."
       },
-      "promptImage": "the same decorated paper cup with a big peach pom-pom on a string, lying on the table",
-      "promptsEtapes": [
-        "a hand decorating a white paper cup with colored stripes and dots",
-        "hands piercing a small hole in the bottom of the cup with a toothpick over modeling clay",
-        "hands threading a knotted string through the hole in the cup",
-        "hands tying the end of the string around a big peach pom-pom",
-        "a hand holding the cup with the pom-pom flying up above it"
-      ],
       "imagesEtapes": [
         "assets/creations/bilboquet/etape-1.webp",
         "assets/creations/bilboquet/etape-2.webp",
@@ -9329,14 +7994,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Thick cardboard is cut with an adult."
       },
-      "promptImage": "the same shoebox shadow theater standing on its side, a glowing tracing paper screen showing the shadows of a cat and a tree",
-      "promptsEtapes": [
-        "an adult's and a child's hands cutting a rectangle out of the bottom of a shoebox",
-        "hands taping tracing paper tightly over the opening of the box",
-        "hands cutting a cat silhouette out of black paper with round-tip scissors",
-        "hands taping the black paper cat to a wooden craft stick",
-        "hands holding the stick puppet behind the glowing screen, a flashlight shining from behind"
-      ],
       "imagesEtapes": [
         "assets/creations/theatre-ombres/etape-1.webp",
         "assets/creations/theatre-ombres/etape-2.webp",
@@ -9382,14 +8039,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same small folded zine booklet with a doodled cover, standing slightly open on the table beside markers",
-      "promptsEtapes": [
-        "hands folding a sheet of white paper into eighths and creasing it",
-        "hands cutting a slit in the middle of the folded paper with round-tip scissors",
-        "hands pushing the ends of the paper together so the slit opens into a booklet",
-        "hands flattening the folded paper into a small eight-page zine",
-        "a hand drawing doodles on the pages of the zine, any writing shown as abstract unreadable marks"
-      ],
       "imagesEtapes": [
         "assets/creations/fanzine/etape-1.webp",
         "assets/creations/fanzine/etape-2.webp",
@@ -9442,14 +8091,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same row of white instant-photo style frames with colorful landscape photos, hanging on a string with wooden clothespins above a desk",
-      "promptsEtapes": [
-        "hands cutting white card stock rectangles with round-tip scissors, a ruler beside them",
-        "hands gluing a square printed photo of a beach near the top of a white card frame",
-        "a hand smoothing the photo, the wide white strip left free at the bottom",
-        "a hand writing on the bottom strip with a marker, the writing shown as abstract unreadable marks",
-        "hands clipping the photo frames onto a string with wooden clothespins"
-      ],
       "imagesEtapes": [
         "assets/creations/faux-instantanes/etape-1.webp",
         "assets/creations/faux-instantanes/etape-2.webp",
@@ -9496,14 +8137,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Keep beads away from little children."
       },
-      "promptImage": "the same elastic bracelet of small round and long tube beads with colored separator beads, lying in a coil on the table",
-      "promptsEtapes": [
-        "hands choosing small round beads and long tube beads in separate little pots",
-        "hands threading a small round bead and a long tube bead onto elastic cord",
-        "hands adding a coral separator bead between two bead letters",
-        "hands adding plain beads on both sides and measuring the bracelet around a wrist",
-        "hands tying a double knot in the elastic bracelet"
-      ],
       "imagesEtapes": [
         "assets/creations/bracelet-morse/etape-1.webp",
         "assets/creations/bracelet-morse/etape-2.webp",
@@ -9551,14 +8184,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same soft lavender and peach fleece knotted cushion with fringes all around, sitting on a bed",
-      "promptsEtapes": [
-        "hands smoothing two stacked squares of lavender and peach fleece fabric on the table",
-        "hands cutting a small square out of the corner of the stacked fleece with round-tip scissors",
-        "hands cutting fringes along the edge of the fleece",
-        "hands tying the top and bottom fleece fringes together in double knots",
-        "hands pushing stuffing into the open side of the knotted cushion"
-      ],
       "imagesEtapes": [
         "assets/creations/coussin-sans-couture/etape-1.webp",
         "assets/creations/coussin-sans-couture/etape-2.webp",
@@ -9608,14 +8233,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Point the needle away from your fingers and put it back in its box afterwards. Lavender is not for eating."
       },
-      "promptImage": "the same small floral cotton lavender sachet tied with a lavender ribbon bow, resting on folded towels beside lavender sprigs",
-      "promptsEtapes": [
-        "hands cutting two squares of small floral cotton fabric with round-tip scissors",
-        "hands sewing around three sides of the stacked fabric squares with a blunt needle",
-        "hands turning the little fabric pouch right side out",
-        "hands spooning dried lavender buds into the pouch",
-        "hands tying a lavender ribbon bow around the top of the sachet"
-      ],
       "imagesEtapes": [
         "assets/creations/sachet-lavande/etape-1.webp",
         "assets/creations/sachet-lavande/etape-2.webp",
@@ -9663,14 +8280,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Keep sand away from your eyes. Wash your hands afterwards."
       },
-      "promptImage": "the same small wooden tray zen garden with raked wave patterns around three smooth gray pebbles and a tiny rake beside it",
-      "promptsEtapes": [
-        "hands placing a small wooden tray with edges on the table",
-        "hands pouring fine pale sand into the tray and smoothing it",
-        "hands gluing four toothpicks side by side to the end of a wooden craft stick",
-        "hands placing three smooth pebbles in the sand and raking wavy lines around them",
-        "a hand smoothing part of the sand to draw a new pattern"
-      ],
       "imagesEtapes": [
         "assets/creations/jardin-zen/etape-1.webp",
         "assets/creations/jardin-zen/etape-2.webp",
@@ -9718,14 +8327,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "These pastries are not for eating: keep them away from little children. Wash your hands after modeling."
       },
-      "promptImage": "the same tiny painted clay cupcakes and pastel macarons arranged on a small plate on a shelf",
-      "promptsEtapes": [
-        "hands shaping a small cylinder of white air-dry clay",
-        "hands laying a wavy clay frosting disc on top of the little cake",
-        "hands rolling a tiny ball of clay for the cherry",
-        "hands assembling a mini clay macaron from two discs and a thin coil",
-        "hands painting the dry mini pastries in pink, mint and lavender"
-      ],
       "imagesEtapes": [
         "assets/creations/mini-gateaux-argile/etape-1.webp",
         "assets/creations/mini-gateaux-argile/etape-2.webp",
@@ -9777,14 +8378,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Check that both ends are firmly closed before shaking."
       },
-      "promptImage": "the same decorated cardboard rain stick wrapped in pastel patterned paper, lying on the table beside a few grains of rice",
-      "promptsEtapes": [
-        "hands taping a cardboard circle over one end of a long cardboard tube",
-        "hands twisting a long rope of aluminum foil into a spiral",
-        "hands sliding the foil spiral into the cardboard tube",
-        "hands pouring rice into the tube from a small bowl",
-        "hands wrapping the tube in pastel patterned paper"
-      ],
       "imagesEtapes": [
         "assets/creations/baton-de-pluie/etape-1.webp",
         "assets/creations/baton-de-pluie/etape-2.webp",
@@ -9834,14 +8427,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Cover the table with newspaper."
       },
-      "promptImage": "the same black paper sheet covered with colorful stamped firework bursts in pink, gold, lavender and turquoise, sparkling with glitter, propped against a vase on a shelf",
-      "promptsEtapes": [
-        "hands cutting 3 cm fringes all around one end of a cardboard tube with round-tip scissors, then spreading them out like a flower",
-        "hands pouring small puddles of pink, gold and turquoise gouache onto a paper plate",
-        "hands pressing the fringed tube end dipped in pink paint onto black paper, leaving a round burst print",
-        "hands stamping more bursts in gold and turquoise next to the first one, then painting thin trails downward with a fine brush",
-        "a hand sprinkling glitter over the wet painted fireworks on the black sheet"
-      ],
       "imagesEtapes": [
         "assets/creations/feux-artifice-rouleau/etape-1.webp",
         "assets/creations/feux-artifice-rouleau/etape-2.webp",
@@ -9890,14 +8475,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Wear an old T-shirt: acrylic paint will not wash out once dry. Rinse the cups and your hands with water straight away."
       },
-      "promptImage": "the same square cardboard picture covered with swirling poured paint cells in lavender, peach, sage and white, standing on a small wooden easel on a shelf",
-      "promptsEtapes": [
-        "hands placing a square of cardboard on an upside-down paper cup set on a tray, newspaper covering the table",
-        "hands stirring lavender acrylic paint with a little water in a paper cup with a wooden stick, cups of peach, sage and white paint nearby",
-        "hands pouring peach, lavender, sage and white paints one after another into a single paper cup",
-        "hands lifting the overturned cup from the center of the cardboard, layered paint spreading out in rings",
-        "hands gently tilting the cardboard so the swirling paint flows to the edges and drips onto the tray"
-      ],
       "imagesEtapes": [
         "assets/creations/peinture-coulee/etape-1.webp",
         "assets/creations/peinture-coulee/etape-2.webp",
@@ -9950,14 +8527,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same small watercolor postcard of a pastel seaside landscape with a crisp white border, leaning against a seashell and a pair of sunglasses on a windowsill",
-      "promptsEtapes": [
-        "hands taping the four edges of a small rectangle of white card stock onto the table with tape",
-        "a hand lightly sketching a horizon line and a small sailboat in pencil on the taped card",
-        "a hand brushing wet pale blue and pink watercolor across the sky area, colors blending softly",
-        "a hand painting a turquoise sea, a sandy beach and a tiny striped parasol on the postcard",
-        "hands slowly peeling the tape off the painted postcard, revealing a clean white border"
-      ],
       "imagesEtapes": [
         "assets/creations/carte-postale-aquarelle/etape-1.webp",
         "assets/creations/carte-postale-aquarelle/etape-2.webp",
@@ -10007,14 +8576,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same small accordion album standing open in a zigzag on a shelf, its pages showing landscape photos without people, tickets and little drawings, a ribbon trailing from the lavender cover",
-      "promptsEtapes": [
-        "hands cutting a long strip of thick cream paper 10 cm high with round-tip scissors",
-        "hands folding the strip back and forth into an accordion, pressing each crease",
-        "hands gluing a lavender card square onto the first page of the folded strip, a ribbon laid underneath",
-        "hands gluing a small printed beach landscape photo without people and a ticket onto one of the accordion pages",
-        "hands drawing small suns and waves on the album cover with a marker"
-      ],
       "imagesEtapes": [
         "assets/creations/album-vacances-accordeon/etape-1.webp",
         "assets/creations/album-vacances-accordeon/etape-2.webp",
@@ -10059,14 +8620,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Ask an adult to print the page if you are not used to the printer."
       },
-      "promptImage": "the same underwater coloring page fully colored in soft blues, coral pinks and sage greens, pinned on a cork board",
-      "promptsEtapes": [
-        "a hand picking up the printed black and white underwater coloring page from a printer tray",
-        "a hand coloring the water of the page in light and deeper blues with colored pencils",
-        "a hand coloring the seaweed in green and the corals in pink and orange",
-        "a hand coloring the sea turtle and the striped fish in turquoise and coral",
-        "hands holding up the fully colored underwater page"
-      ],
       "imagesEtapes": [
         "assets/creations/coloriage-fonds-marins/etape-1.webp",
         "assets/creations/coloriage-fonds-marins/etape-2.webp",
@@ -10117,14 +8670,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Near the sea or a river, always stay with an adult. Use round-tip scissors."
       },
-      "promptImage": "the same little driftwood raft with a white and peach striped cloth sail floating in a shallow basin of water on the table, a few shells beside it",
-      "promptsEtapes": [
-        "hands laying out four pieces of pale driftwood of similar length side by side on the table",
-        "hands tying the driftwood pieces together with string in figure-eight loops at one end",
-        "hands gluing the long edge of a triangular peach striped cloth sail along a straight stick",
-        "hands pushing the stick mast into a ball of modeling clay pressed between the middle driftwood pieces",
-        "hands lowering the driftwood boat into a shallow basin of water"
-      ],
       "imagesEtapes": [
         "assets/creations/bateau-bois-flotte/etape-1.webp",
         "assets/creations/bateau-bois-flotte/etape-2.webp",
@@ -10173,14 +8718,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Only use shells that already have a hole, or ask an adult to pierce them. Use round-tip scissors."
       },
-      "promptImage": "the same driftwood mobile hanging by a bright window, strings of pastel beads, small pierced shells and driftwood pieces at different heights",
-      "promptsEtapes": [
-        "hands tying a string to both ends of a long pale driftwood stick",
-        "hands cutting several pieces of string of different lengths with round-tip scissors",
-        "hands threading pastel beads and a small pierced shell onto a string and tying a knot",
-        "hands knotting the decorated strings along the driftwood stick, alternating short and long",
-        "hands holding up the driftwood mobile by its hanging string and sliding a knot to balance it"
-      ],
       "imagesEtapes": [
         "assets/creations/mobile-bois-flotte/etape-1.webp",
         "assets/creations/mobile-bois-flotte/etape-2.webp",
@@ -10230,14 +8767,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Food coloring stains: wear an old T-shirt and wash your hands afterwards. Cover the table with newspaper."
       },
-      "promptImage": "the same cardboard picture of a fish made of colored sand in turquoise, coral and yellow, propped against a wall on a shelf next to a small bowl of leftover sand",
-      "promptsEtapes": [
-        "hands stirring fine sand with a few drops of blue food coloring in a small bowl, bowls of pink and yellow sand drying on newspaper nearby",
-        "a hand drawing a simple fish outline in pencil on a piece of cardboard",
-        "a hand spreading white glue inside the tail of the drawn fish",
-        "a hand sprinkling turquoise sand with a plastic spoon over the glued tail, then tilting the card so the extra sand falls onto newspaper",
-        "hands sprinkling coral sand on the fish body, the tail already turquoise"
-      ],
       "imagesEtapes": [
         "assets/creations/tableau-sable-colore/etape-1.webp",
         "assets/creations/tableau-sable-colore/etape-2.webp",
@@ -10286,14 +8815,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Pick safe hiding places: nothing high up, nowhere near the oven or electrical outlets."
       },
-      "promptImage": "the same small decorated treasure box tied with a ribbon, open to show little wrapped surprises, next to a hand-drawn treasure map and folded clue papers on a rug",
-      "promptsEtapes": [
-        "a hand writing a short list as unreadable marks on a sheet of paper, a pencil case nearby",
-        "hands drawing small picture clues on little squares of paper with markers",
-        "hands slipping a folded paper clue under a flowerpot on a shelf",
-        "hands placing small wrapped surprises into a decorated shoebox",
-        "hands drawing a treasure map with a dotted path and a cross on paper with tea-colored edges"
-      ],
       "imagesEtapes": [
         "assets/creations/chasse-au-tresor/etape-1.webp",
         "assets/creations/chasse-au-tresor/etape-2.webp",
@@ -10342,14 +8863,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same two matching braided friendship bracelets in lavender, peach and sage thread lying side by side on a folded cotton napkin",
-      "promptsEtapes": [
-        "hands measuring and cutting lengths of lavender, peach and sage cotton thread with round-tip scissors",
-        "hands tying a knot at the top of six threads and taping it to the table",
-        "hands braiding three colored groups of threads, the braid already a few centimeters long",
-        "hands tying a knot at the end of the finished braid and trimming the threads",
-        "hands holding two matching braided bracelets side by side"
-      ],
       "imagesEtapes": [
         "assets/creations/bracelet-amitie-double/etape-1.webp",
         "assets/creations/bracelet-amitie-double/etape-2.webp",
@@ -10393,14 +8906,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "No particular danger: fold on a flat table."
       },
-      "promptImage": "the same three small turquoise, coral and lavender origami fish swimming across a pale blue card propped on a shelf, little drawn bubbles around them",
-      "promptsEtapes": [
-        "hands folding a square of turquoise origami paper in half along the diagonal to mark the middle crease, then unfolding it",
-        "hands folding the two top edges of the paper diamond to the center line, making a kite shape",
-        "hands folding the long bottom point of the kite up to the top",
-        "hands folding the point back down so it sticks out below the edge as a tail",
-        "a hand drawing an eye and scales on the finished paper fish with a marker"
-      ],
       "imagesEtapes": [
         "assets/creations/poisson-origami/etape-1.webp",
         "assets/creations/poisson-origami/etape-2.webp",
@@ -10445,14 +8950,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "No particular danger: take your time to crease each fold well."
       },
-      "promptImage": "the same pink and lavender origami lotus flower with open layered petals sitting in a shallow ceramic dish on a bedside table",
-      "promptsEtapes": [
-        "hands folding the four corners of a large pink paper square to the center",
-        "hands folding the four corners of the smaller square to the center a second time",
-        "hands pressing the creases after folding the corners to the center a third time",
-        "hands folding the four corners to the center on the back of the square, a finger holding the middle",
-        "hands pulling a pointed flap from underneath outward, the first lotus petals opening"
-      ],
       "imagesEtapes": [
         "assets/creations/fleur-lotus-origami/etape-1.webp",
         "assets/creations/fleur-lotus-origami/etape-2.webp",
@@ -10497,14 +8994,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "No particular danger: put the caps back on the markers."
       },
-      "promptImage": "the same peach origami cat face with drawn eyes and whiskers glued on a lavender greeting card standing open on a desk",
-      "promptsEtapes": [
-        "hands folding a square of peach origami paper in half diagonally into a triangle",
-        "hands folding the triangle in half and unfolding it to mark the middle crease",
-        "hands folding the two bottom corners up at an angle so they stick out like ears above the top",
-        "hands folding the top point and the bottom point backward to shape the cat head",
-        "a hand drawing eyes and whiskers on the paper cat face with a fine marker"
-      ],
       "imagesEtapes": [
         "assets/creations/chat-origami/etape-1.webp",
         "assets/creations/chat-origami/etape-2.webp",
@@ -10556,14 +9045,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. An adult does the ironing."
       },
-      "promptImage": "the same white T-shirt hanging on a wooden hanger against a pale wall, a lavender sponge-printed star on the chest",
-      "promptsEtapes": [
-        "hands sliding a piece of cardboard inside a flat white T-shirt on the table",
-        "a hand drawing half a star against the fold of a folded sheet of thick paper",
-        "hands unfolding the paper after cutting, showing a star-shaped hole in the middle",
-        "a hand dabbing lavender fabric paint with a small sponge through the paper stencil laid on the T-shirt",
-        "hands lifting the paper stencil off the T-shirt, revealing a crisp lavender star"
-      ],
       "imagesEtapes": [
         "assets/creations/tee-shirt-pochoir/etape-1.webp",
         "assets/creations/tee-shirt-pochoir/etape-2.webp",
@@ -10613,14 +9094,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Fold the wire ends in well so they do not poke. Use round-tip scissors."
       },
-      "promptImage": "the same lavender ribbon-wrapped headband with a cluster of pink, peach and cream tissue paper flowers on one side, resting on a folded scarf on a dresser",
-      "promptsEtapes": [
-        "hands wrapping a lavender ribbon tightly around a plain headband",
-        "hands folding a stack of pink tissue paper squares together into an accordion",
-        "hands fluffing the layers of a tissue paper flower apart, a small wire twisted around its middle",
-        "several finished tissue paper flowers in pink, peach and cream lined up on the table next to the headband",
-        "hands twisting the wire of a tissue flower around the side of the headband"
-      ],
       "imagesEtapes": [
         "assets/creations/serre-tete-fleuri/etape-1.webp",
         "assets/creations/serre-tete-fleuri/etape-2.webp",
@@ -10670,14 +9143,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Keep small beads away from toddlers."
       },
-      "promptImage": "the same bag charm with a key ring, pastel ribbons, beads and a fluffy peach pompom hanging from the zipper of a canvas backpack",
-      "promptsEtapes": [
-        "hands cutting three lengths of pastel ribbon with round-tip scissors",
-        "hands pulling ribbons through a key ring in a lark's head knot",
-        "hands threading pastel beads onto one of the ribbon strands",
-        "hands tying a fluffy peach pompom to the end of a strand",
-        "hands clipping the finished bag charm onto the zipper of a canvas backpack"
-      ],
       "imagesEtapes": [
         "assets/creations/bijou-de-sac/etape-1.webp",
         "assets/creations/bijou-de-sac/etape-2.webp",
@@ -10724,14 +9189,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "No danger: put the caps back on the markers."
       },
-      "promptImage": "the same two funny one-line blind contour portrait drawings, one colored with pencils, pinned side by side on a cork board",
-      "promptsEtapes": [
-        "two sheets of paper and two markers laid out on opposite sides of the table, two hands ready",
-        "a hand starting a small kitchen timer on the table next to a sheet of paper",
-        "a hand drawing a continuous wobbly line portrait on paper, the marker never lifting",
-        "two hands holding up their funny one-line portrait drawings side by side",
-        "a hand coloring one of the line portraits with colored pencils"
-      ],
       "imagesEtapes": [
         "assets/creations/portrait-aveugle/etape-1.webp",
         "assets/creations/portrait-aveugle/etape-2.webp",
@@ -10782,14 +9239,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Ask the adults first before inviting anyone."
       },
-      "promptImage": "the same pajama-top shaped invitation cards in lavender and pale blue with drawn stars and moons, one standing half open next to an envelope decorated with a moon",
-      "promptsEtapes": [
-        "hands cutting a pajama top shape from folded lavender card stock, the shoulders on the fold",
-        "hands gluing a small white paper collar at the top of the pajama-shaped card",
-        "a hand drawing buttons, a pocket and little stars on the card with markers",
-        "a hand writing unreadable marks inside the opened pajama card",
-        "hands slipping the folded invitation into an envelope decorated with a drawn moon"
-      ],
       "imagesEtapes": [
         "assets/creations/invitation-pyjama/etape-1.webp",
         "assets/creations/invitation-pyjama/etape-2.webp",
@@ -10838,14 +9287,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same white kirigami pop-up city card standing half open on a desk, a row of buildings of different heights with drawn windows and a yellow paper moon",
-      "promptsEtapes": [
-        "hands folding a sheet of white card stock in half",
-        "a hand drawing pairs of parallel lines of different heights along the fold with a ruler and pencil",
-        "hands cutting along the drawn lines from the fold with round-tip scissors",
-        "hands pushing the cut strips inside the half-open card, little buildings popping up",
-        "a hand drawing small windows on the pop-up buildings with a fine marker"
-      ],
       "imagesEtapes": [
         "assets/creations/ville-kirigami/etape-1.webp",
         "assets/creations/ville-kirigami/etape-2.webp",
@@ -10894,14 +9335,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same giant peach crepe paper flower with cupped curled petals and a yellow fringed center standing in a tall vase on a dresser",
-      "promptsEtapes": [
-        "hands cutting petal shapes from peach crepe paper with round-tip scissors",
-        "hands stretching the middle of a crepe paper petal with the thumbs and curling its top around a pencil",
-        "hands rolling a fringed strip of yellow crepe paper around the end of a stick",
-        "hands taping peach petals one by one around the yellow center",
-        "hands wrapping a strip of green crepe paper around the base of the flower and the stick"
-      ],
       "imagesEtapes": [
         "assets/creations/fleur-geante-crepon/etape-1.webp",
         "assets/creations/fleur-geante-crepon/etape-2.webp",
@@ -10949,14 +9382,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Cover the table with newspaper. Slip the sheet into a plastic sleeve before putting the book on it."
       },
-      "promptImage": "the same white sheet with a symmetrical feathery pulled-string painting in lavender and coral, pinned on a cork board",
-      "promptsEtapes": [
-        "hands folding a white sheet of paper in half and opening it flat",
-        "hands dipping a piece of string into lavender gouache on a paper plate, one end held clean",
-        "hands laying the painted string in loops on one half of the sheet, the clean end sticking out",
-        "hands pressing a book on the closed sheet while pulling the string out from the bottom",
-        "hands opening the sheet to reveal a symmetrical feathery lavender pattern"
-      ],
       "imagesEtapes": [
         "assets/creations/peinture-ficelle/etape-1.webp",
         "assets/creations/peinture-ficelle/etape-2.webp",
@@ -11004,14 +9429,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Only blow, never suck through the straw. Take a break if you feel dizzy."
       },
-      "promptImage": "the same white sheet with a straw-blown brown tree covered in dabbed pink blossoms, in a simple wooden frame on a shelf",
-      "promptsEtapes": [
-        "a hand stirring brown gouache with water in a small cup with a brush",
-        "a hand dropping a big blob of runny brown paint at the bottom of a white sheet",
-        "a paper straw blowing the brown paint upward into thin branching lines on the sheet, only the hands holding the straw and the sheet visible",
-        "the sheet drying flat on the table with a finished brown straw-blown tree",
-        "a hand dabbing pink blossoms on the branches with a cotton swab"
-      ],
       "imagesEtapes": [
         "assets/creations/arbres-paille/etape-1.webp",
         "assets/creations/arbres-paille/etape-2.webp",
@@ -11060,14 +9477,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Cover the table with newspaper."
       },
-      "promptImage": "the same card stock painting with crisp white crossing lines between bright patches of lavender, peach, coral, sage and yellow, displayed on a small easel",
-      "promptsEtapes": [
-        "hands sticking strips of masking tape across a white card in crossing lines",
-        "a fingernail pressing down the edge of a masking tape strip on the card",
-        "a hand painting the areas between the tape strips in lavender, peach and coral gouache",
-        "the painted card drying flat on the table, tape still on it",
-        "hands peeling a strip of masking tape off the dry painting, revealing a crisp white line"
-      ],
       "imagesEtapes": [
         "assets/creations/tableau-ruban-masquage/etape-1.webp",
         "assets/creations/tableau-ruban-masquage/etape-2.webp",
@@ -11116,14 +9525,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Dry spaghetti snaps into small sharp splinters: do not put it in your mouth and pick up the pieces."
       },
-      "promptImage": "the same spaghetti and clay truss bridge spanning two stacks of books, a small pile of coins resting in the middle of the deck",
-      "promptsEtapes": [
-        "hands setting two stacks of books 15 cm apart on the table, measured with a ruler",
-        "hands rolling small balls of pastel modeling clay, dry spaghetti laid beside them",
-        "hands joining spaghetti strands into triangles with small clay balls, a flat triangle truss growing on the table",
-        "hands connecting two spaghetti trusses with crosswise strands, forming a 3D bridge",
-        "a hand placing coins one by one in the middle of the spaghetti bridge resting on the books"
-      ],
       "imagesEtapes": [
         "assets/creations/pont-spaghettis/etape-1.webp",
         "assets/creations/pont-spaghettis/etape-2.webp",
@@ -11171,14 +9572,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same tall white paper tower made of rolled tubes and paper strips standing on the floor next to a ruler laid against it",
-      "promptsEtapes": [
-        "hands counting a stack of ten white sheets next to a roll of tape",
-        "hands rolling a sheet of paper into a tight tube and taping it closed",
-        "hands linking three standing paper tubes with strips of paper to make a wide base",
-        "hands adding a second floor of rolled tubes on top of the paper tower",
-        "a hand holding a ruler against the side of the tall paper tower"
-      ],
       "imagesEtapes": [
         "assets/creations/tour-papier/etape-1.webp",
         "assets/creations/tour-papier/etape-2.webp",
@@ -11228,14 +9621,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. An adult starts the windows with a small slit. Never look at the sun through the periscope."
       },
-      "promptImage": "the same tall periscope made of two milk cartons covered in lavender paper with drawn stars, standing upright on a desk, a square window at the top and one at the bottom on opposite sides",
-      "promptsEtapes": [
-        "hands taping two rinsed milk cartons end to end to make a long tube",
-        "hands cutting a square window near the bottom of the carton tube with round-tip scissors",
-        "hands gluing shiny mirror paper onto a cardboard square",
-        "hands sliding a slanted mirror card into the top of the tube through the open end",
-        "hands drawing stars on the lavender paper covering the finished periscope"
-      ],
       "imagesEtapes": [
         "assets/creations/periscope/etape-1.webp",
         "assets/creations/periscope/etape-2.webp",
@@ -11287,14 +9672,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same pair of maracas made from cardboard tubes covered in peach and lavender patterned paper with ribbons at the ends, lying crossed on a wooden table next to a small speaker",
-      "promptsEtapes": [
-        "hands gluing a paper circle with cut tabs over one end of a cardboard tube",
-        "hands pouring a spoonful of rice into the open cardboard tube",
-        "hands taping a paper circle tightly over the other end of the tube",
-        "hands wrapping peach patterned paper around the closed tube",
-        "hands tying a lavender ribbon to the end of the finished maraca"
-      ],
       "imagesEtapes": [
         "assets/creations/maracas-recup/etape-1.webp",
         "assets/creations/maracas-recup/etape-2.webp",
@@ -11345,14 +9722,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Marbles do not go in your mouth: keep them away from toddlers."
       },
-      "promptImage": "the same marble run of zigzagging cardboard tube gutters taped to a large cardboard panel leaning against a wall, a paper cup at the bottom with a glass marble in it",
-      "promptsEtapes": [
-        "hands cutting a cardboard tube in half lengthwise with round-tip scissors",
-        "hands standing a large cardboard panel against a wall",
-        "hands taping a sloping half-tube gutter near the top of the cardboard panel",
-        "hands taping a whole tube as a tunnel and a paper cup at the bottom of the zigzag run",
-        "a hand dropping a glass marble into the top gutter of the finished run"
-      ],
       "imagesEtapes": [
         "assets/creations/circuit-billes-mural/etape-1.webp",
         "assets/creations/circuit-billes-mural/etape-2.webp",
@@ -11403,14 +9772,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Ask an adult to print the page if you are not used to the printer."
       },
-      "promptImage": "the same set of handmade picture dominoes with small colorful drawings of suns, fish and flowers laid out in a winding line on a table, a few spare tiles stacked beside",
-      "promptsEtapes": [
-        "a hand picking up the printed black and white domino template page from a printer tray",
-        "a hand drawing a small sun next to the dots in the key at the top of the printed page",
-        "a hand drawing small fish and flowers on the domino halves following the light gray dots",
-        "hands cutting out a strip of dominoes from the sheet glued on card stock",
-        "two hands laying picture dominoes end to end, matching the same pictures"
-      ],
       "imagesEtapes": [
         "assets/creations/dominos-illustres/etape-1.webp",
         "assets/creations/dominos-illustres/etape-2.webp",
@@ -11462,14 +9823,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. An adult makes the hole in the center."
       },
-      "promptImage": "the same paper plate challenge wheel with six colorful slices of little pictograms and a cardboard arrow fixed in the center, lying on a play mat",
-      "promptsEtapes": [
-        "a hand drawing lines across a paper plate with a ruler to divide it into six slices",
-        "a hand drawing small pictograms of a hopping foot, a music note and an animal in the slices",
-        "a hand coloring the slices of the plate in different pastel colors",
-        "hands fixing a cardboard arrow in the center of the plate with a split pin",
-        "a finger spinning the arrow on the finished challenge wheel"
-      ],
       "imagesEtapes": [
         "assets/creations/roue-des-defis/etape-1.webp",
         "assets/creations/roue-des-defis/etape-2.webp",
@@ -11519,14 +9872,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same three handmade paper story dice covered in small colorful drawings of characters, places and objects, rolled on a table",
-      "promptsEtapes": [
-        "a hand drawing a cross-shaped cube net of six squares with tabs on card stock with a ruler",
-        "a hand drawing a small castle, a dragon and a key in the squares of the nets",
-        "hands folding the cut-out net along its lines and gluing a tab to close the cube",
-        "a hand rolling three paper dice onto the table",
-        "three paper dice lying on the table showing a character, a place and an object, a hand pointing at them"
-      ],
       "imagesEtapes": [
         "assets/creations/des-a-raconter/etape-1.webp",
         "assets/creations/des-a-raconter/etape-2.webp",
@@ -11575,14 +9920,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "To cook the recipe, always ask an adult for the oven, the stove and knives."
       },
-      "promptImage": "the same illustrated recipe page with a big drawing of a colorful fruit salad at the top, little ingredient drawings down the side and boxed step drawings, with unreadable handwriting, pinned on a kitchen cork board",
-      "promptsEtapes": [
-        "a hand holding a pencil above a blank sheet of paper next to a bowl of fresh fruit",
-        "a hand drawing a big colorful fruit salad bowl at the top of the sheet",
-        "a hand drawing small strawberries, bananas and kiwis in a column down the side of the page",
-        "a hand drawing little step boxes with a ruler at the bottom of the page, unreadable marks beside them",
-        "a hand coloring the recipe drawings with colored pencils"
-      ],
       "imagesEtapes": [
         "assets/creations/recette-illustree/etape-1.webp",
         "assets/creations/recette-illustree/etape-2.webp",
@@ -11634,14 +9971,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same mini album of four pastel envelopes tied with a lavender ribbon, open to show cards with landscape photos without people and tickets peeking out of the pockets, on a bookshelf",
-      "promptsEtapes": [
-        "hands cutting off the short side of a sealed pastel envelope with round-tip scissors",
-        "hands punching two holes along the side of a stack of envelopes with a hole punch",
-        "hands threading a lavender ribbon through the holes and tying a bow",
-        "hands slipping a card with a small landscape photo without people into an envelope pocket",
-        "a hand drawing little stars and a label on the outside of an envelope"
-      ],
       "imagesEtapes": [
         "assets/creations/mini-album-enveloppes/etape-1.webp",
         "assets/creations/mini-album-enveloppes/etape-2.webp",
@@ -11691,14 +10020,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Hold the toothpick point down, away from your eyes."
       },
-      "promptImage": "the same long round knitted cord in lavender and peach yarn coiled into a spiral next to the homemade cardboard tube knitting spool on a shelf",
-      "promptsEtapes": [
-        "hands taping four wooden craft sticks evenly around a cardboard tube, sticking up at the top",
-        "hands pushing the end of lavender yarn down into the tube, a tail hanging out the bottom",
-        "hands wrapping the yarn once around each of the four sticks",
-        "hands lifting a lower loop over a stick with a toothpick, a short knitted cord coming out under the tube",
-        "hands pulling a long finished knitted cord out of the bottom of the tube"
-      ],
       "imagesEtapes": [
         "assets/creations/cordon-tricotin/etape-1.webp",
         "assets/creations/cordon-tricotin/etape-2.webp",
@@ -11748,14 +10069,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Point the needle away from your fingers and put it back in its box afterwards."
       },
-      "promptImage": "the same small woven rug with lavender, peach, cream and sage stripes and tidy fringes, lying under a little potted plant on a shelf",
-      "promptsEtapes": [
-        "hands cutting small notches every centimeter along the edge of a piece of cardboard",
-        "hands winding cream yarn back and forth between the notches across the cardboard",
-        "hands weaving lavender yarn over and under the warp threads with a large round-tip needle",
-        "hands pushing woven rows down with the fingers, peach stripes forming above the lavender",
-        "hands tying the cut warp threads in pairs at the edge of the finished woven rug"
-      ],
       "imagesEtapes": [
         "assets/creations/petit-tapis-tisse/etape-1.webp",
         "assets/creations/petit-tapis-tisse/etape-2.webp",
@@ -11804,14 +10117,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same peach card door hanger with abstract unreadable lettering and drawn paintbrushes and stars, hanging on a white bedroom door handle",
-      "promptsEtapes": [
-        "hands cutting a long rectangle of peach card stock and rounding the corners with round-tip scissors",
-        "a hand tracing a circle around the rim of a paper cup near the top of the card",
-        "a hand writing big abstract unreadable letters on one side of the card with a marker",
-        "a hand drawing a paintbrush, scissors and stars on the other side of the card",
-        "hands slipping the finished door hanger over a door handle"
-      ],
       "imagesEtapes": [
         "assets/creations/panneau-ne-pas-deranger/etape-1.webp",
         "assets/creations/panneau-ne-pas-deranger/etape-2.webp",
@@ -11861,14 +10166,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Point the needle away from your fingers and put it back in its box afterwards."
       },
-      "promptImage": "the same sage felt glasses case with a sewn coral watermelon slice decoration and visible whipstitches, sunglasses peeking out of the top, lying on a beach towel",
-      "promptsEtapes": [
-        "a hand drawing a rectangle around a pair of sunglasses laid on sage felt",
-        "a hand sewing a small coral felt watermelon slice onto a felt rectangle with a round-tip needle",
-        "hands lining up two identical sage felt rectangles, the decoration on top",
-        "hands whipstitching the side edges of the two felt rectangles together with white thread",
-        "hands sliding a pair of sunglasses into the finished felt case"
-      ],
       "imagesEtapes": [
         "assets/creations/etui-lunettes/etape-1.webp",
         "assets/creations/etui-lunettes/etape-2.webp",
@@ -11914,14 +10211,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Keep the toothpick away from your eyes."
       },
-      "promptImage": "the same small modeling clay beach scene on a cardboard square with a striped parasol, a towel, tiny shells and a blue clay sea strip, on a shelf",
-      "promptsEtapes": [
-        "hands cutting a square of cardboard with round-tip scissors, balls of pastel modeling clay nearby",
-        "hands pressing a thin layer of sand-colored and blue modeling clay over the cardboard square",
-        "hands modeling a small striped parasol from coral and white clay",
-        "a hand drawing stripes on a tiny clay towel with a toothpick, little clay shells beside it",
-        "hands placing the parasol and the towel on the clay beach scene"
-      ],
       "imagesEtapes": [
         "assets/creations/mini-scene-pate/etape-1.webp",
         "assets/creations/mini-scene-pate/etape-2.webp",
@@ -11971,14 +10260,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "This dough is not for eating: it contains a lot of salt. Food coloring stains: wear an apron."
       },
-      "promptImage": "the same four balls of homemade play dough in lavender, peach, sage and yellow, two of them in closed glass jars, on a kitchen counter",
-      "promptsEtapes": [
-        "hands mixing flour and salt in a mixing bowl with a plastic spoon",
-        "hands adding drops of lavender food coloring to a glass of water with a little oil",
-        "hands kneading a soft ball of lavender dough on the table",
-        "a hand sprinkling a little flour on the dough while kneading",
-        "hands placing balls of colored dough into glass jars"
-      ],
       "imagesEtapes": [
         "assets/creations/pate-a-modeler-maison/etape-1.webp",
         "assets/creations/pate-a-modeler-maison/etape-2.webp",
@@ -12024,14 +10305,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Fold on a flat table for crisp creases."
       },
-      "promptImage": "the same small orange origami fox face with pointy ears and drawn black nose, propped against a pencil pot next to autumn leaves",
-      "promptsEtapes": [
-        "hands folding an orange origami square in half into a triangle, point down",
-        "hands folding the triangle in half and opening it to show a center crease",
-        "hands folding the two top corners down so they stick out past the sides as ears",
-        "hands turning the fox over and folding the bottom point backward",
-        "a hand drawing eyes and a black nose on the orange origami fox with a marker"
-      ],
       "imagesEtapes": [
         "assets/creations/renard-origami/etape-1.webp",
         "assets/creations/renard-origami/etape-2.webp",
@@ -12076,14 +10349,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Nothing dangerous: take your time for well-pressed folds."
       },
-      "promptImage": "the same brown origami owl with big white paper eyes and drawn feathers, standing on a desk next to a small stack of books",
-      "promptsEtapes": [
-        "hands folding a brown origami square into a triangle, crease lines visible both ways",
-        "hands folding the left and right corners to the middle to make a kite shape",
-        "hands folding the top point of the kite down to form the head",
-        "hands folding a small beak up and the two top corners backward as ears",
-        "a hand gluing two round white paper eyes on the brown origami owl"
-      ],
       "imagesEtapes": [
         "assets/creations/hibou-origami/etape-1.webp",
         "assets/creations/hibou-origami/etape-2.webp",
@@ -12128,14 +10393,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Ask an adult to print the page if you are not used to the printer."
       },
-      "promptImage": "the same printed forest coloring page, fully colored in autumn oranges and browns, pinned on a cork board above a desk",
-      "promptsEtapes": [
-        "a printed black and white forest animals coloring page coming out of a home printer",
-        "hands laying out orange, rust, yellow and brown colored pencils next to the printed coloring page",
-        "a hand coloring the fox on the printed page with an orange pencil",
-        "a hand coloring the autumn leaves and mushrooms on the page",
-        "a hand going over the outlines with a fine black marker on the colored page"
-      ],
       "imagesEtapes": [
         "assets/creations/coloriage-foret/etape-1.webp",
         "assets/creations/coloriage-foret/etape-2.webp",
@@ -12184,14 +10441,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same garland of orange, yellow and red paper leaves with drawn veins, hanging across a window with soft autumn light",
-      "promptsEtapes": [
-        "a hand drawing an oak leaf and a maple leaf shape on a piece of cardboard",
-        "hands cutting out orange and yellow paper leaves with round-tip scissors",
-        "a hand drawing veins on a paper leaf with a dark brown marker",
-        "hands folding a red paper leaf in half along its middle vein",
-        "hands threading paper leaves onto a string, alternating colors"
-      ],
       "imagesEtapes": [
         "assets/creations/guirlande-feuilles/etape-1.webp",
         "assets/creations/guirlande-feuilles/etape-2.webp",
@@ -12238,14 +10487,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Cover the table with newspaper."
       },
-      "promptImage": "the same sheet with a fork-painted brown and orange hedgehog with marker eye and nose next to a drawn apple, displayed on a shelf",
-      "promptsEtapes": [
-        "a hand drawing a sideways teardrop shape in pencil on a white sheet",
-        "a hand pouring brown and orange gouache onto a paper plate next to a fork",
-        "a hand dabbing brown spines on the hedgehog shape with the back of a fork",
-        "a hand adding orange spines with the fork over the brown ones",
-        "a hand drawing a black eye and nose on the dried hedgehog with a marker"
-      ],
       "imagesEtapes": [
         "assets/creations/herisson-fourchette/etape-1.webp",
         "assets/creations/herisson-fourchette/etape-2.webp",
@@ -12292,14 +10533,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Cover the table with newspaper."
       },
-      "promptImage": "the same sheet with a brown tree covered in dense red orange and yellow cotton swab dots, a few dots falling, in a frame on a desk",
-      "promptsEtapes": [
-        "a hand coloring a pencil-drawn tree trunk and branches in brown",
-        "a paper plate with small puddles of red, orange and yellow gouache and three cotton swabs",
-        "a hand dabbing orange dots around the branches with a cotton swab",
-        "a hand dabbing yellow and red dots between the orange ones to fill the leaves",
-        "a hand dabbing falling dots and a pile of leaves at the foot of the tree"
-      ],
       "imagesEtapes": [
         "assets/creations/arbre-cotons-tiges/etape-1.webp",
         "assets/creations/arbre-cotons-tiges/etape-2.webp",
@@ -12347,14 +10580,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Wash your hands after gathering the leaves."
       },
-      "promptImage": "the same real orange and brown autumn leaves decorated with gold and white dot patterns, arranged in a row on a wooden shelf",
-      "promptsEtapes": [
-        "a child’s hand holding a few dry orange and brown autumn leaves above a wooden table",
-        "hands slipping leaves between sheets of newspaper inside a big open book",
-        "a hand drawing gold dots along the veins of a real orange leaf with a gold marker",
-        "a hand adding small white patterns between the gold dots on the leaf",
-        "hands arranging the decorated leaves side by side on the table"
-      ],
       "imagesEtapes": [
         "assets/creations/feuilles-dorees/etape-1.webp",
         "assets/creations/feuilles-dorees/etape-2.webp",
@@ -12403,14 +10628,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. An adult applies the strong glue."
       },
-      "promptImage": "the same pine cone owl with felt eyes, beak and wings next to a pine cone hedgehog with a pom-pom snout, on a windowsill with autumn leaves",
-      "promptsEtapes": [
-        "hands standing an open pine cone upright on the table",
-        "hands cutting round white and black felt eyes with round-tip scissors",
-        "hands cutting a small orange felt beak and two brown teardrop wings",
-        "adult hands gluing the felt eyes on the pine cone while a child holds it",
-        "hands laying a second pine cone down and adding a brown pom-pom snout"
-      ],
       "imagesEtapes": [
         "assets/creations/animaux-pommes-de-pin/etape-1.webp",
         "assets/creations/animaux-pommes-de-pin/etape-2.webp",
@@ -12459,14 +10676,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "An adult does the ironing: the iron and the beads stay very hot for a few minutes."
       },
-      "promptImage": "the same fused bead orange pumpkin with black face and white bead ghost hanging on strings in a window",
-      "promptsEtapes": [
-        "hands placing orange fuse beads on a round pegboard in a flattened circle with a green stem",
-        "hands placing black beads for triangle eyes and a zigzag mouth inside the orange circle",
-        "hands placing white beads for a ghost with a wavy bottom on a second square pegboard",
-        "adult hands ironing over baking paper laid on the bead designs",
-        "hands threading a string through a top bead of the fused pumpkin"
-      ],
       "imagesEtapes": [
         "assets/creations/citrouille-fantome-perles/etape-1.webp",
         "assets/creations/citrouille-fantome-perles/etape-2.webp",
@@ -12515,14 +10724,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Ask an adult to cut the eyes if the cardboard is thick."
       },
-      "promptImage": "the same black cat mask with pointy ears, pink inner ears and nose and white paper whiskers, lying on a table next to a small pumpkin",
-      "promptsEtapes": [
-        "a hand drawing a mask shape with two pointy ears on cardboard",
-        "hands cutting out the cardboard mask covered with black paper with round-tip scissors",
-        "hands gluing pink triangles inside the ears and a small pink nose",
-        "hands gluing thin white paper whiskers on each side of the nose",
-        "hands tying a thin elastic through holes on each side of the mask"
-      ],
       "imagesEtapes": [
         "assets/creations/masque-chat/etape-1.webp",
         "assets/creations/masque-chat/etape-2.webp",
@@ -12573,14 +10774,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Cover the table with newspaper. Use round-tip scissors."
       },
-      "promptImage": "the same black cardboard tube bat with zigzag paper wings and white eyes hanging upside down from a shelf on a string",
-      "promptsEtapes": [
-        "a hand painting a cardboard tube black with a brush",
-        "hands folding the top of the black tube inward to make two pointy ears",
-        "hands cutting a zigzag wing shape on the fold of a black paper sheet",
-        "hands gluing the black paper wings and white eyes on the tube",
-        "hands tying a string under the tube to hang the bat upside down"
-      ],
       "imagesEtapes": [
         "assets/creations/chauves-souris-rouleaux/etape-1.webp",
         "assets/creations/chauves-souris-rouleaux/etape-2.webp",
@@ -12628,14 +10821,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Only use an LED candle, never a real flame in the jar. Cover the table with newspaper."
       },
-      "promptImage": "the same glass jar wrapped in white gauze with black paper ghost eyes and mouth, glowing softly from an LED candle inside, on a shelf at dusk",
-      "promptsEtapes": [
-        "hands peeling the label off a clean glass jar",
-        "a hand brushing diluted white glue on the outside of the jar",
-        "hands wrapping white gauze around the jar with soft folds",
-        "hands gluing two black paper oval eyes and a round mouth on the gauze",
-        "a hand placing a lit LED tea light inside the gauze ghost jar"
-      ],
       "imagesEtapes": [
         "assets/creations/fantomes-bocal/etape-1.webp",
         "assets/creations/fantomes-bocal/etape-2.webp",
@@ -12685,14 +10870,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same fluffy black wool pom-pom spider with eight bent black pipe cleaner legs and two eyes, hanging from a string by a window",
-      "promptsEtapes": [
-        "hands cutting two cardboard rings with round-tip scissors",
-        "hands winding black wool around the stacked cardboard rings through the center hole",
-        "hands tying a thread tightly between the cardboard rings after cutting the wool",
-        "hands pushing black pipe cleaners through the black pom-pom and bending them as legs",
-        "hands gluing two eyes on the pom-pom spider"
-      ],
       "imagesEtapes": [
         "assets/creations/araignee-pompon/etape-1.webp",
         "assets/creations/araignee-pompon/etape-2.webp",
@@ -12741,14 +10918,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Only use an LED candle, never a real flame in the jar."
       },
-      "promptImage": "the same jar wrapped in crossed cream bandage strips with two big googly paper eyes peeking from a gap, glowing from an LED candle inside",
-      "promptsEtapes": [
-        "hands peeling the label off a clean glass jar",
-        "hands winding strips of cream masking tape around the jar, crossing them",
-        "hands leaving a horizontal gap free in the middle of the wrapped jar",
-        "hands gluing two round white paper eyes with drawn pupils in the gap",
-        "a hand placing a lit LED tea light into the mummy jar"
-      ],
       "imagesEtapes": [
         "assets/creations/momie-bocal/etape-1.webp",
         "assets/creations/momie-bocal/etape-2.webp",
@@ -12797,14 +10966,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same brown paper bag decorated as an orange pumpkin face with ribbon handles, standing by a front door with a few wrapped sweets",
-      "promptsEtapes": [
-        "hands laying out orange, green and black paper next to a plain brown paper bag",
-        "hands gluing a big orange paper rectangle on the front of the bag",
-        "hands gluing black paper triangle eyes and a jagged mouth on the orange paper",
-        "a hand drawing green pumpkin leaves with a marker on the bag",
-        "hands threading a ribbon through punched holes at the top of the bag"
-      ],
       "imagesEtapes": [
         "assets/creations/sac-bonbons/etape-1.webp",
         "assets/creations/sac-bonbons/etape-2.webp",
@@ -12850,14 +11011,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same chain of black paper bats joined at the wing tips with white marker eyes, hanging above a doorway",
-      "promptsEtapes": [
-        "hands folding a long strip of black paper like an accordion",
-        "a hand drawing half a bat shape in white pencil on the folded black paper",
-        "hands cutting the bat shape through all layers with round-tip scissors",
-        "hands gently unfolding a chain of joined black paper bats",
-        "a hand drawing small eyes on the bats with a white marker"
-      ],
       "imagesEtapes": [
         "assets/creations/guirlande-chauves-souris/etape-1.webp",
         "assets/creations/guirlande-chauves-souris/etape-2.webp",
@@ -12902,14 +11055,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Only pick up what has fallen on the ground, and never mushrooms or berries."
       },
-      "promptImage": "the same tape bracelet covered with small autumn leaves, petals and winged seeds, lying open on a notebook page next to a pencil",
-      "promptsEtapes": [
-        "hands wrapping a strip of wide clear tape around a child’s wrist, sticky side out",
-        "hands closing the tape bracelet loosely by sticking one end on the other",
-        "a child’s hand picking up a small yellow leaf from a path, only the hand and arm with the bracelet visible",
-        "hands sticking a small red leaf and a winged seed on the tape bracelet",
-        "hands gently laying the full tape bracelet flat on a notebook page"
-      ],
       "imagesEtapes": [
         "assets/creations/bracelet-promenade/etape-1.webp",
         "assets/creations/bracelet-promenade/etape-2.webp",
@@ -12957,14 +11102,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Wash your hands afterward; do not pick mushrooms or berries."
       },
-      "promptImage": "the same circular nature mandala of rings of red, orange and yellow leaves, acorns and pebbles around a pine cone, seen from above on a wooden deck",
-      "promptsEtapes": [
-        "hands holding a pile of autumn leaves, acorns, pebbles and a pine cone",
-        "hands sorting the leaves, acorns and pebbles into small piles by color",
-        "a hand placing a pine cone in the center of the wooden deck",
-        "hands laying a ring of orange leaves evenly around the pine cone, then a ring of acorns",
-        "hands holding a phone above the finished circular mandala to take a picture, the phone screen dark"
-      ],
       "imagesEtapes": [
         "assets/creations/mandala-nature/etape-1.webp",
         "assets/creations/mandala-nature/etape-2.webp",
@@ -13012,14 +11149,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Ask an adult to start the cut if the cardboard is thick."
       },
-      "promptImage": "the same desk organizer made of a slanted cereal box and three tubes covered in lavender and peach patterned paper, filled with pencils, a ruler and scissors on a desk",
-      "promptsEtapes": [
-        "hands cutting the top of a cereal box at a slant with round-tip scissors",
-        "hands cutting a cardboard tube shorter with round-tip scissors next to two other tubes",
-        "hands wrapping lavender patterned paper around the cereal box and gluing the edges inside",
-        "hands gluing the three covered tubes side by side in front of the box on a cardboard base",
-        "hands placing colored pencils and a ruler into the finished organizer"
-      ],
       "imagesEtapes": [
         "assets/creations/organiseur-bureau/etape-1.webp",
         "assets/creations/organiseur-bureau/etape-2.webp",
@@ -13067,14 +11196,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same cereal box magazine holder cut at a slant, covered in sage green paper with peach paper shapes, holding magazines and comics on a shelf",
-      "promptsEtapes": [
-        "a hand drawing a diagonal pencil line on the side of a cereal box with a ruler",
-        "hands cutting along the diagonal line on the cereal box with round-tip scissors",
-        "hands covering the cut box with sage green paper and folding the edges",
-        "hands gluing peach paper shapes on the covered box",
-        "hands standing a few magazines up inside the finished holder"
-      ],
       "imagesEtapes": [
         "assets/creations/porte-revues/etape-1.webp",
         "assets/creations/porte-revues/etape-2.webp",
@@ -13124,14 +11245,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same notebook covered in a small-flowered lavender cotton fabric with a peach ribbon bookmark hanging out, on a desk next to a pencil",
-      "promptsEtapes": [
-        "hands tracing around an open notebook on the back of lavender flowered fabric with a 2 cm margin",
-        "hands cutting the corners of the fabric at a slant with round-tip scissors",
-        "hands pressing the open notebook covered in glue onto the middle of the fabric",
-        "hands folding the fabric margins inside the cover and gluing them",
-        "hands gluing a peach ribbon inside the spine of the notebook"
-      ],
       "imagesEtapes": [
         "assets/creations/couverture-carnet-tissu/etape-1.webp",
         "assets/creations/couverture-carnet-tissu/etape-2.webp",
@@ -13182,14 +11295,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same perpetual calendar: a decorated cardboard board with three strings holding colored cards with clothespins, on a bedroom wall",
-      "promptsEtapes": [
-        "hands taping three strings across a decorated cardboard rectangle",
-        "hands cutting small rectangles of colored card stock with round-tip scissors and a ruler",
-        "a hand writing on small cards with a marker, the writing shown as abstract unreadable marks, three colored piles of cards",
-        "a hand drawing a small leaf on a month card",
-        "hands clipping three cards onto the strings with wooden clothespins"
-      ],
       "imagesEtapes": [
         "assets/creations/calendrier-perpetuel/etape-1.webp",
         "assets/creations/calendrier-perpetuel/etape-2.webp",
@@ -13239,14 +11344,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. An adult applies the strong glue."
       },
-      "promptImage": "the same memo board covered in peach fabric with crossed lavender ribbons and buttons at the crossings, holding postcards and small drawings, on a bedroom wall",
-      "promptsEtapes": [
-        "hands cutting a piece of peach fabric larger than a cardboard rectangle",
-        "hands folding the fabric edges behind the cardboard and taping them tight",
-        "hands stretching lavender ribbons diagonally across the board in a diamond pattern",
-        "adult hands gluing a button at a ribbon crossing while a child holds the board",
-        "hands tucking a postcard and a small drawing under the ribbons"
-      ],
       "imagesEtapes": [
         "assets/creations/tableau-memo-elastiques/etape-1.webp",
         "assets/creations/tableau-memo-elastiques/etape-2.webp",
@@ -13294,14 +11391,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors."
       },
-      "promptImage": "the same wooden clothespins covered in patterned pastel washi tape, clipping small drawings on a string above a desk",
-      "promptsEtapes": [
-        "hands choosing between four rolls of pastel patterned washi tape next to wooden clothespins",
-        "hands sticking a strip of patterned tape on top of a wooden clothespin",
-        "hands trimming the tape ends at the edge of the clothespin with round-tip scissors",
-        "a hand drawing small dots on the side of a clothespin with a marker",
-        "hands clipping the decorated clothespins on a string with small drawings"
-      ],
       "imagesEtapes": [
         "assets/creations/pinces-washi/etape-1.webp",
         "assets/creations/pinces-washi/etape-2.webp",
@@ -13348,14 +11437,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Ask an adult to make the first cut in the carton."
       },
-      "promptImage": "the same milk carton pencil case covered in lavender and peach patterned tape with a rounded flap closed, a pencil poking out, on a school desk",
-      "promptsEtapes": [
-        "hands rinsing an empty milk carton under a tap, only hands and the carton visible",
-        "hands cutting the sides of the carton leaving one taller side as a flap with round-tip scissors",
-        "hands covering the carton with strips of lavender patterned tape",
-        "hands sticking a small square of hook-and-loop tape under the flap",
-        "hands sliding pencils into the carton pencil case and closing the flap"
-      ],
       "imagesEtapes": [
         "assets/creations/trousse-brique-lait/etape-1.webp",
         "assets/creations/trousse-brique-lait/etape-2.webp",
@@ -13404,14 +11485,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "An adult checks that the edge of the can is smooth or covers it with tape."
       },
-      "promptImage": "the same tin can wrapped in stripes of lavender, peach and sage wool with a pom-pom, filled with markers on a desk",
-      "promptsEtapes": [
-        "adult and child hands checking the smooth rim of a clean tin can",
-        "a hand putting a line of glue at the bottom of the can and starting to wind lavender wool",
-        "hands winding wool tightly up the can in neat rows",
-        "hands starting a new peach wool color right next to the lavender stripe",
-        "hands gluing a small pom-pom on the side of the wool-covered can"
-      ],
       "imagesEtapes": [
         "assets/creations/pot-crayons-laine/etape-1.webp",
         "assets/creations/pot-crayons-laine/etape-2.webp",
@@ -13459,14 +11532,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Nothing dangerous: take your time to find words you like."
       },
-      "promptImage": "the same poster with big decorated letters down the left side and lines of writing as abstract unreadable marks beside them, small doodles around, pinned on a bedroom wall",
-      "promptsEtapes": [
-        "a hand writing big letters one under the other down the left side of a sheet, shown as abstract decorative shapes",
-        "a hand holding a pencil thinking above the sheet next to the big letters",
-        "a hand going over pencil lines with a fine black marker, the writing shown as abstract unreadable marks",
-        "a hand decorating the big letters with stripes and dots in pastel markers",
-        "a hand drawing small stars and leaves around the text"
-      ],
       "imagesEtapes": [
         "assets/creations/acrostiche-prenom/etape-1.webp",
         "assets/creations/acrostiche-prenom/etape-2.webp",
@@ -13516,14 +11581,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. An adult pierces the center."
       },
-      "promptImage": "the same two-layer cardboard code wheel with an outer and inner ring of abstract symbols joined by a brass fastener, next to a folded secret note on a desk",
-      "promptsEtapes": [
-        "hands cutting a large and a small cardboard circle with round-tip scissors",
-        "a hand drawing lines from the center to divide the edge of a cardboard disc into equal slices",
-        "a hand writing small symbols in each slice around the edge, shown as abstract unreadable marks",
-        "adult hands pushing a brass paper fastener through the center of the two stacked discs",
-        "hands turning the inner disc of the code wheel next to a folded note"
-      ],
       "imagesEtapes": [
         "assets/creations/message-code/etape-1.webp",
         "assets/creations/message-code/etape-2.webp",
@@ -13568,14 +11625,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Nothing dangerous: crease every fold well with your fingernail so the units hold."
       },
-      "promptImage": "the same eight-point modular origami star in alternating lavender and peach, hanging in a window",
-      "promptsEtapes": [
-        "hands laying out eight origami squares, four lavender and four peach",
-        "hands folding a square into a kite shape along a center crease",
-        "hands folding the kite in half lengthwise into a pointed unit, with a few finished units nearby",
-        "hands sliding the point of a peach unit into the pocket of a lavender unit",
-        "hands closing the circle of eight units into a star"
-      ],
       "imagesEtapes": [
         "assets/creations/etoile-huit-branches/etape-1.webp",
         "assets/creations/etoile-huit-branches/etape-2.webp",
@@ -13622,14 +11671,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Nothing dangerous: slightly wobbly lines make the drawing more lively."
       },
-      "promptImage": "the same sheet with a sitting cat drawn in one continuous black line, some closed areas colored in pastel, propped on a desk",
-      "promptsEtapes": [
-        "a hand placing the tip of a black marker on a blank sheet next to a small cat figurine as a model",
-        "a hand drawing the outline of a sitting cat in one continuous line",
-        "a hand going back over an existing line with the marker without lifting it",
-        "a hand finishing the line near the starting point of the cat drawing",
-        "a hand coloring closed areas of the one-line cat with pastel pencils"
-      ],
       "imagesEtapes": [
         "assets/creations/dessin-une-ligne/etape-1.webp",
         "assets/creations/dessin-une-ligne/etape-2.webp",
@@ -13675,14 +11716,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Cover the table with newspaper. Wash your hands at the end."
       },
-      "promptImage": "the same black sheet covered with bright creamy wet-chalk flowers in pink, yellow and turquoise, pinned on a cork board",
-      "promptsEtapes": [
-        "a hand pouring water into a small bowl next to sticks of colored sidewalk chalk and black paper",
-        "a hand dipping the end of a pink chalk stick into the bowl of water",
-        "a hand drawing a bright creamy pink flower on black paper with the wet chalk",
-        "a hand adding yellow and turquoise petals with wet chalk next to the pink flower",
-        "the black sheet with bright chalk flowers drying flat on the table, a hand moving the bowl away"
-      ],
       "imagesEtapes": [
         "assets/creations/craie-mouillee/etape-1.webp",
         "assets/creations/craie-mouillee/etape-2.webp",
@@ -13730,14 +11763,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Cover the table with newspaper."
       },
-      "promptImage": "the same white sheet with yellow and orange bubble wrap honeycomb prints and little marker bees flying around, displayed on a shelf",
-      "promptsEtapes": [
-        "hands taping a square of bubble wrap bubbles up onto a small piece of cardboard",
-        "a hand painting the bubbles yellow and orange with a brush",
-        "hands pressing the painted bubble wrap stamp onto a white sheet",
-        "hands lifting the stamp to reveal a honeycomb print next to a second print",
-        "a hand drawing a small bee with black and yellow markers beside the honeycomb"
-      ],
       "imagesEtapes": [
         "assets/creations/nid-abeilles-papier-bulle/etape-1.webp",
         "assets/creations/nid-abeilles-papier-bulle/etape-2.webp",
@@ -13787,14 +11812,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. Keep the marble away from little children, who could swallow it."
       },
-      "promptImage": "the same shoebox lid maze with paper straw walls, a start circle and a finish star, a glass marble inside, on a table",
-      "promptsEtapes": [
-        "a hand drawing a start circle and a finish star inside a shoebox lid",
-        "a hand drawing a winding path with dead ends in pencil inside the lid",
-        "hands gluing pieces of paper straw along the pencil lines as maze walls",
-        "a hand drawing small stars in the corners of the dried maze",
-        "hands tilting the box lid to roll a glass marble through the maze"
-      ],
       "imagesEtapes": [
         "assets/creations/labyrinthe-boite/etape-1.webp",
         "assets/creations/labyrinthe-boite/etape-2.webp",
@@ -13843,14 +11860,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Ask an adult to print the page if you are not used to the printer."
       },
-      "promptImage": "the same printed word search grid filled with small letters shown as abstract unreadable marks, a few lines circled in pastel highlighter, with a pencil, on a table next to a ribbon",
-      "promptsEtapes": [
-        "a printed empty square grid with lines at the bottom coming out of a home printer",
-        "a hand holding a pencil above a small notebook list next to the empty printed grid, the list shown as abstract marks",
-        "a hand writing small letters in some squares of the grid in pencil, shown as abstract unreadable marks",
-        "a hand filling the remaining squares and going over them with a fine marker, all letters shown as abstract marks",
-        "hands placing a pencil on the finished grid and tying a ribbon around it"
-      ],
       "imagesEtapes": [
         "assets/creations/mots-meles-ami/etape-1.webp",
         "assets/creations/mots-meles-ami/etape-2.webp",
@@ -13898,14 +11907,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Keep the beads in a box: they roll away quickly."
       },
-      "promptImage": "the same bracelet of small flat disc beads in a gradient from cream to peach to lavender with a few gold beads, on a small dish",
-      "promptsEtapes": [
-        "hands cutting elastic thread and clipping one end with a clothespin",
-        "hands sorting small flat disc beads by color into a gradient on a tray",
-        "hands stringing flat beads on the elastic following the color gradient",
-        "hands wrapping the strung beads around a wrist to check the size",
-        "hands tying a double knot in the elastic bracelet"
-      ],
       "imagesEtapes": [
         "assets/creations/bracelet-perles-plates/etape-1.webp",
         "assets/creations/bracelet-perles-plates/etape-2.webp",
@@ -13950,14 +11951,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Keep small pieces away from little children."
       },
-      "promptImage": "the same small car built from plain unbranded bricks in lavender and cream with a clear windshield and four wheels, on a table",
-      "promptsEtapes": [
-        "hands placing a narrow building plate on the table next to a pile of plain unbranded bricks",
-        "hands clipping wheel pieces under the front and back of the plate",
-        "hands stacking lavender bricks around the sides of the car body",
-        "hands adding a clear windshield piece and a seat with a steering wheel",
-        "a hand rolling the finished brick car across the table"
-      ],
       "imagesEtapes": [
         "assets/creations/briques-voiture/etape-1.webp",
         "assets/creations/briques-voiture/etape-2.webp",
@@ -14004,14 +11997,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Ask an adult to cut the sticks if they need to be shortened."
       },
-      "promptImage": "the same little cabin made of natural wooden craft sticks with a pointed roof and a door, a small figurine inside, on a table with paper grass",
-      "promptsEtapes": [
-        "hands gluing wooden craft sticks side by side with two sticks across to make a wall panel",
-        "hands removing a short piece of stick to make a door in a wall panel",
-        "hands gluing four wall panels in a square on a cardboard base",
-        "hands placing two sloped stick panels together as the roof",
-        "a hand placing a small figurine in the doorway of the finished cabin"
-      ],
       "imagesEtapes": [
         "assets/creations/cabane-batonnets/etape-1.webp",
         "assets/creations/cabane-batonnets/etape-2.webp",
@@ -14063,14 +12048,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Cover the table with newspaper. An adult cuts the slot."
       },
-      "promptImage": "the same round pink papier-mâché piggy bank with a tube snout, four little legs, cardboard ears and a coin slot on its back, on a shelf next to a few coins",
-      "promptsEtapes": [
-        "hands stirring flour and water paste in a bowl next to a blown-up balloon",
-        "hands laying paste-soaked newspaper strips over the balloon",
-        "hands sticking a cardboard tube snout and little legs onto the covered balloon with more strips",
-        "adult hands cutting a slot in the dried papier-mâché pig with scissors",
-        "a hand painting the papier-mâché pig pink with a brush"
-      ],
       "imagesEtapes": [
         "assets/creations/tirelire-papier-mache/etape-1.webp",
         "assets/creations/tirelire-papier-mache/etape-2.webp",
@@ -14120,14 +12097,6 @@ window.FABRIQUE_CONTENU = {
         ],
         "securite": "Use round-tip scissors. An adult applies the strong glue."
       },
-      "promptImage": "the same striped sock puppet with pom-pom eyes, red felt tongue and wool hair, sitting on a table",
-      "promptsEtapes": [
-        "a child’s hand wearing a striped sock with the heel over the fingers",
-        "hands cutting an oval tongue from red felt with round-tip scissors",
-        "adult hands gluing the red felt tongue at the mouth of the sock",
-        "hands gluing two pom-pom eyes and strands of wool hair on the sock",
-        "a child’s hand inside the finished sock puppet opening its mouth"
-      ],
       "imagesEtapes": [
         "assets/creations/marionnette-chaussette/etape-1.webp",
         "assets/creations/marionnette-chaussette/etape-2.webp",

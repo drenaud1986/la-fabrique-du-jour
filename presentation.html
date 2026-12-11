@@ -226,7 +226,9 @@
       document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===l)));
       shots.setAttribute('aria-label',LABELS[l].shots);document.querySelector('.scroll-btn.prev').setAttribute('aria-label',LABELS[l].prev);document.querySelector('.scroll-btn.next').setAttribute('aria-label',LABELS[l].next);
       document.querySelector('.lang').setAttribute('aria-label',LABELS[l].lang);
-      shots.innerHTML=SHOTS.map(([f,fr,en])=>`<figure role="listitem"><img src="assets/presentation/${l}-${f}.webp" width="585" height="1266" alt="${l==='en'?en:fr}" loading="lazy"><figcaption>${l==='en'?en:fr}</figcaption></figure>`).join('')}
+      shots.innerHTML=SHOTS.map(([f,fr,en])=>`<figure role="listitem"><img src="assets/presentation/${l}-${f}.webp" width="585" height="1266" alt="${l==='en'?en:fr}" loading="lazy"><figcaption>${l==='en'?en:fr}</figcaption></figure>`).join('');
+      // En ligne, les six captures de la langue affichée sont demandées tout de suite : le service worker les garde pour le hors ligne.
+      if(navigator.serviceWorker?.controller&&navigator.onLine)SHOTS.forEach(([f])=>fetch(`assets/presentation/${l}-${f}.webp`).catch(()=>{}))}
     document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{apply(b.dataset.lang);try{localStorage.setItem('fdj-language',JSON.stringify(b.dataset.lang))}catch{}}));
     document.querySelectorAll('[data-scroll]').forEach(b=>b.addEventListener('click',()=>shots.scrollBy({left:Number(b.dataset.scroll)*shots.clientWidth*.8,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})));
     apply(lang);

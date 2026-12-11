@@ -37,7 +37,7 @@ Puis ouvrir `http://127.0.0.1:4174/`. L’ouverture directe de `index.html` fonc
 
 ## Images générées par l’IA
 
-Chaque création a un prompt (en anglais) pour la photo du résultat et un par étape. Ils sont dans `creations.js` (`promptImage`, `promptsEtapes`) et rassemblés dans `outils/prompts-images.txt`.
+Chaque création a un prompt (en anglais) pour la photo du résultat et un par étape. Ils sont dans `outils/prompts-creations.json` (`promptImage`, `promptsEtapes`, rangés par id d’atelier; l’application ne télécharge pas ce fichier) et rassemblés dans `outils/prompts-images.txt` (`node outils/regenerer-prompts.js`).
 
 1. Pour chaque création, dans une même conversation avec l’outil d’IA : **une seule planche** paysage 2:1, grille de 3 colonnes × 2 rangées séparées par de fines lignes blanches : les cinq étapes, puis le résultat final (sans mains) dans la sixième case. Le fichier de prompts donne les consignes générales et le texte exact de chaque étape.
 2. L’enregistrer dans `images-a-importer/` sous le nom `id-atelier-6.png`.
@@ -50,7 +50,7 @@ Tant qu’une image manque, l’application affiche une vignette pastel avec l�
 
 1. Ouvrir `creations.js` et copier un bloc de la liste `creations`.
 2. Lui donner un `id` unique (minuscules, chiffres, tirets), remplir le texte français, puis la partie `en`.
-3. Écrire un prompt pour la photo du résultat (`promptImage`) et un par étape (`promptsEtapes`), puis importer les images avec l’outil (section précédente).
+3. Écrire dans `outils/prompts-creations.json`, sous l’id de l’atelier, un prompt pour la photo du résultat (`promptImage`) et un par étape (`promptsEtapes`), puis importer les images avec l’outil (section précédente).
 4. Dans `calendrier`, associer des dates `"AAAA-MM-JJ"` à cet `id`. Un jour absent du calendrier reçoit une création par rotation.
 5. Changer l’identifiant `CACHE` dans `sw.js`, pour que les téléphones reçoivent la mise à jour.
 
@@ -59,7 +59,7 @@ Une fiche retirée ne casse rien : les favoris, la progression et les imports qu
 ## Structure
 
 - `index.html` contient les écrans, styles et comportements du prototype.
-- `creations.js` contient les 60 fiches (français et anglais, prompts d’images) et le calendrier de la création du jour. Son en-tête explique comment ajouter une création ou planifier un jour.
+- `creations.js` contient les fiches (français et anglais ; les prompts d’images sont dans `outils/prompts-creations.json`) et le calendrier de la création du jour. Son en-tête explique comment ajouter une création ou planifier un jour.
 - `outils/importer-images.html` importe les images générées; `outils/prompts-images.txt` liste tous les prompts. `images-a-importer/` (non versionné) reçoit les images à importer.
 - `assets/` contient les photos de démonstration en WebP.
 - `assets/icons/` contient les icônes PNG tirées de l’illustration choisie par la testeuse (`assets/icons/source/icone-source-512.png`) : 192 et 512 px à coins transparents, versions « maskable » à fond plein pour Android, et `apple-touch-icon.png` (180 px, iPhone/iPad). `favicon.ico` est à la racine. Régénérer ces tailles depuis la source si l’icône change.
@@ -67,7 +67,7 @@ Une fiche retirée ne casse rien : les favoris, la progression et les imports qu
 - `sw.js` met en cache la coque du prototype et les images. Une nouvelle version s’installe en arrière-plan et l’application l’applique toute seule au prochain moment sans risque (lancement, retour à l’accueil) (changer l’identifiant `CACHE` à chaque modification des fichiers hors ligne).
 
 Pendant le développement, le service worker sert la version en cache : après une modification, changer `CACHE` dans `sw.js`, ou désinscrire le service worker dans les outils du navigateur.
-- `serve.js` sert les fichiers statiques en local sur `127.0.0.1`.
+- `serve.js` sert les fichiers statiques en local sur `127.0.0.1` (jamais les fichiers cachés comme `.git`).
 - `outils/creer-coloriages.js` crée les PDF à imprimer (coloriages, modèles) depuis les dessins de `outils/coloriages/dessins.js`, avec Edge ou Chrome sans fenêtre : `node outils/creer-coloriages.js`.
 - `presentation.html` est la page de présentation façon store (captures, résumé, fonctions, vie privée, installation), en français et en anglais; elle est reliée depuis Réglages → Installer l’application. Ses captures sont dans `assets/presentation/` (aussi déclarées dans `manifest.webmanifest` pour la fenêtre d’installation).
 - `outils/creer-captures.js` refait ces captures avec un profil de démonstration (prénom d’exemple, quatre créations dans le carnet) : `node outils/creer-captures.js`. À relancer quand l’apparence des écrans change.

@@ -37,7 +37,9 @@ const ECRANS=[
   const serveur=spawn(process.execPath,[path.join(racine,'serve.js')],{env:{...process.env,PORT:String(PORT)},stdio:'ignore'});
   const profil=fs.mkdtempSync(path.join(os.tmpdir(),'fdj-captures-'));
   const navigateur=spawn(nav,['--headless=new','--disable-gpu','--no-first-run','--no-default-browser-check','--hide-scrollbars',`--remote-debugging-port=${DEBUG}`,`--user-data-dir=${profil}`,'about:blank'],{stdio:'ignore'});
-  const fin=code=>{try{navigateur.kill()}catch{}try{serveur.kill()}catch{}setTimeout(()=>{try{fs.rmSync(profil,{recursive:true,force:true})}catch{}process.exit(code)},800)};
+  // Edge relance parfois son propre processus : on lui demande de se fermer par CDP, puis on arrête le processus lancé.
+  const fermer=async()=>{try{const v=await (await fetch(`http://127.0.0.1:${DEBUG}/json/version`)).json();await new Promise(ok=>{const w=new WebSocket(v.webSocketDebuggerUrl);w.onopen=()=>w.send(JSON.stringify({id:1,method:'Browser.close'}));w.onclose=w.onerror=ok;setTimeout(ok,1500)})}catch{}};
+  const fin=async code=>{await fermer();try{navigateur.kill()}catch{}try{serveur.kill()}catch{}setTimeout(()=>{try{fs.rmSync(profil,{recursive:true,force:true})}catch{}process.exit(code)},800)};
   try{
     let cibles;for(let i=0;i<60&&!cibles;i++){await pause(250);try{cibles=await (await fetch(`http://127.0.0.1:${DEBUG}/json/list`)).json()}catch{}}
     if(!cibles)throw new Error('le navigateur ne répond pas');
